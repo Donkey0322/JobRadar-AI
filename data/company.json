@@ -58462,6 +58462,16 @@
     "urls": []
   },
   {
+    "name": "weworkremotely.com",
+    "ats": "none",
+    "identifier": "weworkremotely.com",
+    "domain": "https://weworkremotely.com",
+    "page": "",
+    "urls": [
+      "https://weworkremotely.com/remote-jobs/pinterest-software-engineer-intern-2027-usa"
+    ]
+  },
+  {
     "name": "wexinc",
     "ats": "workday",
     "identifier": "wexinc-wexinc",
