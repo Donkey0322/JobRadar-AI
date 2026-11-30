@@ -10451,6 +10451,7 @@
     "domain": "https://bmo.wd3.myworkdayjobs.com/privileged",
     "page": "https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/privileged/jobs",
     "urls": [
+      "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860",
       "https://bmo.wd3.myworkdayjobs.com/privileged/job/Toronto-ON-CAN/AI-Developer--Winter-2027--Co-op-Internship----4-months_R260026323",
       "https://bmo.wd3.myworkdayjobs.com/privileged/job/Toronto-ON-CAN/Data-Analyst--Winter-2027--Co-o-Internship----8-months_R260026973",
       "https://bmo.wd3.myworkdayjobs.com/privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Winter-2027--Co-op-Internship----4-Months_R260024650",
@@ -19148,6 +19149,16 @@
     "urls": []
   },
   {
+    "name": "conning",
+    "ats": "workday",
+    "identifier": "conning-conningcareers",
+    "domain": "https://conning.wd503.myworkdayjobs.com/conningcareers",
+    "page": "https://conning.wd503.myworkdayjobs.com/wday/cxs/conning/conningcareers/jobs",
+    "urls": [
+      "https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136"
+    ]
+  },
+  {
     "name": "constantcontact",
     "ats": "greenhouse",
     "identifier": "constantcontact",
@@ -21765,6 +21776,16 @@
     ]
   },
   {
+    "name": "dymonasiacapitalsingaporepteltd",
+    "ats": "greenhouse",
+    "identifier": "dymonasiacapitalsingaporepteltd",
+    "domain": "https://job-boards.anz.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/dymonasiacapitalsingaporepteltd/jobs",
+    "urls": [
+      "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010071201"
+    ]
+  },
+  {
     "name": "e2",
     "ats": "icims",
     "identifier": "e2",
@@ -24088,7 +24109,8 @@
       "https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Business-Controls-Analyst_R74642",
       "https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Data-Scientist---Analytics-Engineer_R74230",
       "https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Data-Scientist_R73982",
-      "https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Mortgage-Systems-Integration-Analyst_R74344"
+      "https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Mortgage-Systems-Integration-Analyst_R74344",
+      "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Data-Scientist--Decision-Sciences-Group--Graduate-Program-_R75599"
     ]
   },
   {
@@ -47547,6 +47569,7 @@
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Systems-Engineer-I--Onsite_01874571",
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Platform-Engineer-I--Onsite-_01886532",
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Platform-Infrastructure-Engineer_01884277",
+      "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492",
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-Developer-I---Onsite-_01879022",
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Engineer-I_01885871-1",
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Systems-Quality-Engineer---Tewksbury--MA_01864969",
@@ -49389,6 +49412,7 @@
       "https://jobs.ashbyhq.com/shield/6b5da15b-b34e-4771-bc6c-a05892ae87e9",
       "https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527",
       "https://jobs.ashbyhq.com/shield/94af2fdc-9b48-4f47-ab34-ac95b0a2ab1b",
+      "https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d",
       "https://jobs.ashbyhq.com/shield/986a26e9-0597-4402-85ee-0f05a6012902",
       "https://jobs.ashbyhq.com/shield/99726ac8-75b2-4719-b0ea-e470cda3148b",
       "https://jobs.ashbyhq.com/shield/a28e047a-ee12-452c-883b-ecd995d1b6b2",
@@ -53826,6 +53850,16 @@
       "https://jobs.lever.co/thinkahead/77117feb-61fa-4195-9097-e34663d0eff8",
       "https://jobs.lever.co/thinkahead/f0072a9c-bdb4-47e5-9fc9-49bd6f35b1e7",
       "https://jobs.lever.co/thinkahead/fd10575a-792d-4074-a131-c380d963cfac"
+    ]
+  },
+  {
+    "name": "thirdbridge",
+    "ats": "greenhouse",
+    "identifier": "thirdbridge",
+    "domain": "https://job-boards.eu.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/thirdbridge/jobs",
+    "urls": [
+      "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/5054904101?gh_jid=5054904101"
     ]
   },
   {
