@@ -9145,6 +9145,7 @@
       "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/DevOps-Platform-Engineer_R0251455",
       "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Software-Engineer_R0247563",
       "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Software-Engineer_R0250618",
+      "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Software-Engineer_R0254410",
       "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Software-Security-Engineer_R0252112",
       "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Tactical-Systems-Engineer_R0251475",
       "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/University--2027-Summer-Games-Data-Scientist-Intern_R0248143",
@@ -10259,6 +10260,16 @@
     ]
   },
   {
+    "name": "Blacksmith",
+    "ats": "ashby",
+    "identifier": "Blacksmith",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/Blacksmith",
+    "urls": [
+      "https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374"
+    ]
+  },
+  {
     "name": "blackstone",
     "ats": "workday",
     "identifier": "blackstone-blackstone_campus_careers",
@@ -10465,6 +10476,7 @@
     "page": "https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/External/jobs",
     "urls": [
       "https://bmo.wd3.myworkdayjobs.com/External/job/Berkeley-Heights-NJ-USA/Software-Developer_R260023733",
+      "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602",
       "https://bmo.wd3.myworkdayjobs.com/external/job/Calgary-AB-CAN/GenAI-Software-Developer_R260018524",
       "https://bmo.wd3.myworkdayjobs.com/external/job/Chicago-IL-USA/Data-Analyst_R260027161",
       "https://bmo.wd3.myworkdayjobs.com/external/job/Irving-TX-USA/Software-Developer----AI---Java---Python--AWS-_R260030751-1",
@@ -12851,7 +12863,8 @@
       "https://joinbytedance.com/search/7709707266300184885",
       "https://joinbytedance.com/search/7710187250387454261",
       "https://joinbytedance.com/search/7711712934350620933",
-      "https://joinbytedance.com/search/7711718495805360437"
+      "https://joinbytedance.com/search/7711718495805360437",
+      "https://joinbytedance.com/search/7713877957139810613"
     ]
   },
   {
@@ -15919,6 +15932,7 @@
     "domain": "https://careers.garmin.com",
     "page": "",
     "urls": [
+      "https://careers.garmin.com/jobs/19887",
       "https://careers.garmin.com/jobs/20081",
       "https://careers.garmin.com/jobs/20177"
     ]
@@ -16312,6 +16326,16 @@
       "https://careers.itw.com/us/en/job/JR9426?ph_id=JR9426",
       "https://careers.itw.com/us/en/job/JR9516?ph_id=JR9516",
       "https://careers.itw.com/us/en/job/JR9697?ph_id=JR9697"
+    ]
+  },
+  {
+    "name": "careers.keysight.com",
+    "ats": "none",
+    "identifier": "careers.keysight.com",
+    "domain": "https://careers.keysight.com",
+    "page": "",
+    "urls": [
+      "https://careers.keysight.com/jobs/54383"
     ]
   },
   {
@@ -17811,6 +17835,7 @@
       "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Leader--Software-Engineering_2030721",
       "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Software-Engineer_2028719",
       "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Milpitas-California-US/Software-Engineering-Technical-Leader---Embedded-Systems_2027138",
+      "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Data-Engineer-I--Intern----United-States_2030131",
       "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Security-Consulting-Engineer-I--Intern----United-States_2024817",
       "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/CX-Machine-Learning-Engineer_2024550",
       "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/San-Jose-California-US/Data-Engineering-Technical-Leader---CX-AI_2030081",
@@ -19069,6 +19094,16 @@
       "https://jobs.comcast.com/job/reston/site-reliability-engineer-data-freewheel/45483/101131870496",
       "https://jobs.comcast.com/job/reston/site-reliability-engineer-streaming-hub-freewheel/45483/96871287424",
       "https://jobs.comcast.com/job/reston/software-engineer-c-python-golang-or-java-onsite-4-days-reston-va-freewheel/45483/100084443488"
+    ]
+  },
+  {
+    "name": "comeet.com",
+    "ats": "none",
+    "identifier": "comeet.com",
+    "domain": "https://www.comeet.com",
+    "page": "",
+    "urls": [
+      "https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer----v-force---rtp/F1.261"
     ]
   },
   {
@@ -21539,6 +21574,7 @@
     "domain": "https://drivetime.wd1.myworkdayjobs.com/drivetime",
     "page": "https://drivetime.wd1.myworkdayjobs.com/wday/cxs/drivetime/drivetime/jobs",
     "urls": [
+      "https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Scientist_R16755-1",
       "https://drivetime.wd1.myworkdayjobs.com/drivetime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Software-Engineer-Intern--Summer-2027-_R16294"
     ]
   },
@@ -40885,6 +40921,7 @@
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/Systems-Engineer--20539_R10258186",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Associate-Cyber-Systems-Engineer---Roy-UT_R10259435",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Associate-Embedded-Software-Engineer---Roy-UT_R10259313-1",
+      "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Associate-Embedded-Software-Engineer---Roy-UT_R10262293-1",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Converting-Associate-Embedded-Software-Engineer---Roy-UT_R10259300",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-Cyber-Systems-Engineer-Intern---Roy-UT_R10249471",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-DevOps-Software-Engineering-Intern---Roy-UT_R10259178",
@@ -40906,6 +40943,7 @@
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/XMLNAME-2027-Associate-Systems-Engineer--AHT----Dulles-VA_R10259487",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/XMLNAME-2027-Systems-Engineer-Intern---Dulles-VA-or-McLean-VA_R10259857",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/Databricks-Data-Governance-Engineer_R10252552",
+      "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Virginia-Dulles/XMLNAME-2027-Software-Engineer-Dulles-VA_R10256306",
       "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-San-Diego/Engineer-Software---Integration---Test-Automation_R10238594",
       "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-San-Diego/Software-Engineer---Embedded_R10236526",
       "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-California-Woodland-Hills/Software-Engineer--C---and-TS-Clearance-_R10236134",
@@ -43504,6 +43542,16 @@
     "urls": []
   },
   {
+    "name": "patientpointinviteonly",
+    "ats": "greenhouse",
+    "identifier": "patientpointinviteonly",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/patientpointinviteonly/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005"
+    ]
+  },
+  {
     "name": "patreon",
     "ats": "ashby",
     "identifier": "patreon",
@@ -45531,7 +45579,8 @@
       "https://qualcomm.eightfold.ai/careers/job/446721876482?domain=qualcomm.com&8fold_id=446721876482",
       "https://qualcomm.eightfold.ai/careers/job/446721898983?domain=qualcomm.com&8fold_id=446721898983",
       "https://qualcomm.eightfold.ai/careers/job/446722005254",
-      "https://qualcomm.eightfold.ai/careers/job/446722176432"
+      "https://qualcomm.eightfold.ai/careers/job/446722176432",
+      "https://qualcomm.eightfold.ai/careers/job/446722433802"
     ]
   },
   {
@@ -45866,6 +45915,8 @@
       "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11231",
       "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11262",
       "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11266",
+      "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320",
+      "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321",
       "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324"
     ]
   },
@@ -46028,7 +46079,8 @@
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4646257",
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648416",
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4663112",
-      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4669574"
+      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4669574",
+      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129"
     ]
   },
   {
@@ -46055,6 +46107,7 @@
       "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=0e5ea52f-9c4b-45f8-9a60-86678d8e3fd8",
       "https://recruiting.ultipro.com/FIN1008FICT/JobBoard/c0ae7303-ee90-41c6-b44a-abf63303ceb4/OpportunityDetail?opportunityId=cf27351e-5100-4731-8882-c7bf9ba1451f",
       "https://recruiting.ultipro.com/GCI1000GCI/JobBoard/09636f6c-2fa1-4a76-adb9-57dea469416b/OpportunityDetail?opportunityId=561ce011-a9e5-4635-b991-2c8abd3d88bf",
+      "https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e",
       "https://recruiting.ultipro.com/TCO1001TCOM/JobBoard/74e57e92-4355-44d7-8471-3c6eecfda9ef/OpportunityDetail?opportunityId=e8df2c4d-5bfd-4b2c-9dc2-d1f4713497f5",
       "https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=12e9e7e7-6a68-4e25-b4ca-f8da4542e4d0",
       "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=6e9432db-e1de-4103-b8dd-5bfd57365e4d",
@@ -47589,10 +47642,12 @@
       "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-MARLBOROUGH-MA3--1001-Boston-Post-Rd--BLDG-3/Software-Engineer-I---Air-Traffic-Solutions--Onsite-_01864077",
       "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-MARLBOROUGH-MA3--1001-Boston-Post-Rd--BLDG-3/Systems-Engineer--ONSITE-_01886366",
       "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MN-BURNSVILLE-NORTH--2900-County-Rd-42-W--NORTH-BLDG/Systems-Engineering-Intern_01881462",
+      "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Software-Engineering-Intern--Summer-2027-_01876065",
       "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513WB--2501-W-University-Dr--WING-B-BLDG/Software-Engineering-Intern--Summer-2027-_01886440",
       "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-REMOTE/SAP-GTS-Systems-Analyst_01850208",
       "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Software-Engineering-Co-op--Summer-Fall-_01884404",
       "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/Warminster-Wiltshire/Principle-Training-Systems-Engineer_01888951",
+      "https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CA-SAN-DIEGO-SD1--8650-Balboa-Ave--SAN-ANTONIO-BLDG/Full-Stack-Software-Engineer-I--Onsite-_01881492",
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/AU-QLD-CANNON-HILL-101--101-Southgate-Ave--SOUTHGATE/Systems-Safety-Engineer_01870026",
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/AU-SA-MAWSON-LAKES-111--1-11-Technology-Dr--BLDG-111/Graduate-DevSecOps-Engineer_01883926",
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/AU-SA-MAWSON-LAKES-111--1-11-Technology-Dr--BLDG-111/ICT-Infrastructure-Engineer_01878757",
@@ -50569,6 +50624,16 @@
     ]
   },
   {
+    "name": "solidigm",
+    "ats": "smartrecruiters",
+    "identifier": "solidigm",
+    "domain": "https://jobs.smartrecruiters.com",
+    "page": "https://api.smartrecruiters.com/v1/companies/solidigm/postings",
+    "urls": [
+      "https://jobs.smartrecruiters.com/solidigm/744000164417609"
+    ]
+  },
+  {
     "name": "Solidigm",
     "ats": "smartrecruiters",
     "identifier": "Solidigm",
@@ -50768,6 +50833,16 @@
     "urls": [
       "https://apply.edisoncareers.com/job/Chino-2027-Summer-Internship-SoftwareData-Engineering-(Chino)-CA-91710/1424663800/?ats=successfactors",
       "https://apply.edisoncareers.com/job/Rosemead-DevOps-Engineer%2C-Advisor-CA-91770-3714/1436526100/"
+    ]
+  },
+  {
+    "name": "southernpovertylawcenter",
+    "ats": "greenhouse",
+    "identifier": "southernpovertylawcenter",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/southernpovertylawcenter/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002"
     ]
   },
   {
@@ -55659,6 +55734,7 @@
       "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Site-Reliability-Engineer_R57303",
       "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Site-Reliability-Engineer_R57473",
       "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---CO-Westminster/Software-Engineering-Intern_R57676",
+      "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965",
       "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---NJ-Princeton/Software-Engineer_R57982",
       "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---OH-Dayton/AI-Developer-Intern_R58195",
       "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---OH-Dayton/Software-Engineer_R57836",
@@ -56143,7 +56219,8 @@
     "domain": "https://job-boards.greenhouse.io",
     "page": "https://boards-api.greenhouse.io/v1/boards/uberfreight/jobs",
     "urls": [
-      "https://job-boards.greenhouse.io/uberfreight/jobs/4528517008"
+      "https://job-boards.greenhouse.io/uberfreight/jobs/4528517008",
+      "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008"
     ]
   },
   {
@@ -59459,6 +59536,16 @@
   {
     "name": "xboxgaming",
     "ats": "workday",
+    "identifier": "xboxgaming-blizzard_external_careers",
+    "domain": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers",
+    "page": "https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/Blizzard_External_Careers/jobs",
+    "urls": [
+      "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Site-Reliability-Engineering_R028427"
+    ]
+  },
+  {
+    "name": "xboxgaming",
+    "ats": "workday",
     "identifier": "xboxgaming-external",
     "domain": "https://xboxgaming.wd1.myworkdayjobs.com/External",
     "page": "https://xboxgaming.wd1.myworkdayjobs.com/wday/cxs/xboxgaming/External/jobs",
@@ -59962,6 +60049,7 @@
       "https://jobs.lever.co/zoox/116fa648-0397-47b5-a7ab-08d7f96594b3",
       "https://jobs.lever.co/zoox/1825c7df-ea96-4a2d-b57b-609a61300382",
       "https://jobs.lever.co/zoox/1d0b857f-cd93-4ba3-a9d2-a23721c4c97c",
+      "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d/apply",
       "https://jobs.lever.co/zoox/2347453a-f11f-4dc2-ad14-572bc1f6247f",
       "https://jobs.lever.co/zoox/254559af-8372-403b-8220-9b49af400361",
       "https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f",
