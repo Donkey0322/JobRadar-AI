@@ -1,1 +1,345 @@
-[]
+[
+  {
+    "name": "batches/gta4hw60awnlk1fodorcs4f9jsluda298k4w",
+    "submittedAt": "2026-12-01T16:02:05.170Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer, Amazon Leo for Government",
+        "link": "https://amazon.jobs/en/jobs/10617773",
+        "location": "US, WA, Redmond",
+        "country": "USA"
+      },
+      {
+        "company": "Amazon",
+        "role": "Systems Development Engineer, Keya",
+        "link": "https://amazon.jobs/en/jobs/10617712",
+        "location": "US, MD, Jessup",
+        "country": "USA"
+      },
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer, Bespoke Solutions; ADC Hardware & Software Team",
+        "link": "https://amazon.jobs/en/jobs/10617618",
+        "location": "US, VA, Arlington",
+        "country": "USA"
+      },
+      {
+        "company": "Arcfield",
+        "role": "System Engineer (Acquisition Support)",
+        "link": "https://careers.arcfield.com/jobs/9124?icims=1",
+        "location": "Chantilly, Virginia",
+        "country": "USA"
+      },
+      {
+        "company": "Arcfield",
+        "role": "System Engineer (Acquisition Support)",
+        "link": "https://careers.arcfield.com/jobs/9123?icims=1",
+        "location": "Chantilly, Virginia",
+        "country": "USA"
+      },
+      {
+        "company": "Bandwidth",
+        "role": "Data Platform Engineer Intern - Summer 2027",
+        "link": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223",
+        "location": "Raleigh, NC",
+        "country": "USA"
+      },
+      {
+        "company": "Barrios",
+        "role": "Systems Engineer",
+        "link": "https://careers-barrios.icims.com/jobs/3114/systems-engineer/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "BTI360 Website",
+        "role": "Full Stack Software Engineer - Polygraph Required",
+        "link": "https://job-boards.greenhouse.io/bti36021/jobs/8431345",
+        "location": "Herndon, VA",
+        "country": "USA"
+      },
+      {
+        "company": "Caci",
+        "role": "Junior Systems Engineer",
+        "link": "https://searchcareers.caci.com/careers/job/1443154857134?domain=caci.com&8fold_id=1443154857134",
+        "location": "Sarasota, FL, US",
+        "country": "USA"
+      },
+      {
+        "company": "Capitalone",
+        "role": "Full-stack Engineer 4",
+        "link": "https://www.capitalonecareers.com/job/mclean/full-stack-engineer-4/1732/104037568368",
+        "location": "McLean, VA",
+        "country": "USA"
+      },
+      {
+        "company": "Cisco",
+        "role": "Software Engineer",
+        "link": "https://careers.cisco.com/global/en/job/2031791?ph_id=2031791",
+        "location": "San Jose, California, United States of America",
+        "country": "USA"
+      },
+      {
+        "company": "Citi",
+        "role": "Banking - Investment Banking, Summer Analyst, Boston Technology Software - US, 2028",
+        "link": "https://jobs.citi.com/job/boston/banking-investment-banking-summer-analyst-boston-technology-software-us-2028/287/104034765216",
+        "location": "Boston, Massachusetts, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Citi",
+        "role": "Java React Full Stack Engineer",
+        "link": "https://jobs.citi.com/job/chennai/java-react-full-stack-engineer/287/104029763024",
+        "location": "Multiple Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "Computer Task Group",
+        "role": "Epic Security/User Provisioning Analyst",
+        "link": "https://careers.ctg.com/jobs/19785?icims=1",
+        "location": "San Mateo, California",
+        "country": "USA"
+      },
+      {
+        "company": "Custom Computer Specialists",
+        "role": "Associate Systems Engineer",
+        "link": "https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4515011009",
+        "location": "Willmington, Delaware",
+        "country": "USA"
+      },
+      {
+        "company": "Exiger",
+        "role": "Front End Developer - Public Sector",
+        "link": "https://www.exiger.com/careers/?gh_jid=6188444004",
+        "location": "Huntsville, Alabama, United States; McLean, Virginia, United States",
+        "country": "USA"
+      },
+      {
+        "company": "EXL Talent Acquisition Team",
+        "role": "Databricks Data Engineer",
+        "link": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/22396",
+        "location": "New York, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Gdms",
+        "role": "Advanced Software Engineer",
+        "link": "https://careers-gdms.icims.com/jobs/85995/advanced-software-engineer/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Google",
+        "role": "Product Quality Engineer, Google Cloud",
+        "link": "https://www.google.com/about/careers/applications/jobs/results/138353834442269382-product-quality-engineer-google-cloud?sort_by=date&page=3",
+        "location": "Sunnyvale, CA, USA",
+        "country": "USA"
+      },
+      {
+        "company": "Google",
+        "role": "UX Researcher, Accounts and Ecosystem",
+        "link": "https://www.google.com/about/careers/applications/jobs/results/125801809699578566-ux-researcher-accounts-and-ecosystem?sort_by=date&page=4",
+        "location": "Mountain View, CA, USA; New York, NY, USA",
+        "country": "USA"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Provider Ecosystem",
+        "link": "https://jobs.lever.co/jobgether/9efaff39-a212-45b0-a57d-fa26d53c7d7a",
+        "location": "US",
+        "country": "USA"
+      },
+      {
+        "company": "Jobgether",
+        "role": "VMware Cloud Engineer",
+        "link": "https://jobs.lever.co/jobgether/9964c3a6-9065-4922-9cf1-0391fba3e21b",
+        "location": "US",
+        "country": "USA"
+      },
+      {
+        "company": "Jobgether",
+        "role": "VMware Cloud Engineer - Remote (Atlanta)",
+        "link": "https://jobs.lever.co/jobgether/b910a3d0-a49b-4a0d-b28d-28319196cfbf",
+        "location": "Atlanta",
+        "country": "USA"
+      },
+      {
+        "company": "Johns Hopkins Applied Physics Laboratory",
+        "role": "Experienced Modeling and Analysis Software Engineer",
+        "link": "https://careers.jhuapl.edu/jobs/59729?icims=1",
+        "location": "Laurel, Maryland",
+        "country": "USA"
+      },
+      {
+        "company": "Lmi",
+        "role": "Software Developer, Applications/AI Automation Engineer",
+        "link": "https://careers-lmi.icims.com/jobs/15249/software-developer%2c-applications-ai-automation-engineer/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Multi Functional Info Systems Analyst - E2",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996477595545?domain=lockheedmartin.com&8fold_id=996477595545",
+        "location": "South Burlington, VT",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Multi Functional Info Systems Analyst Sr",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996477243740?domain=lockheedmartin.com&8fold_id=996477243740",
+        "location": "South Burlington, VT",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Integration/Test Engineer Sr - E3",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478015710?domain=lockheedmartin.com&8fold_id=996478015710",
+        "location": "Huntsville, AL",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Software Engineer Intern - Summer 2027",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996477670567?domain=lockheedmartin.com&8fold_id=996477670567",
+        "location": "Colorado Springs, CO",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer Intern",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996477761097?domain=lockheedmartin.com&8fold_id=996477761097",
+        "location": "Huntsville, AL",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer Asc - E1",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478075641?domain=lockheedmartin.com&8fold_id=996478075641",
+        "location": "Sunnyvale, CA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Software Engineer Stf - E4",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478040021?domain=lockheedmartin.com&8fold_id=996478040021",
+        "location": "Boulder, CO",
+        "country": "USA"
+      },
+      {
+        "company": "Micron",
+        "role": "AI Platform Services Engineer",
+        "link": "https://micron.eightfold.ai/careers/job/45574440?domain=micron.com&8fold_id=45574440",
+        "location": "Boise, Idaho, United States of America",
+        "country": "USA"
+      },
+      {
+        "company": "Microsoft",
+        "role": "Solution Engineer - Innovation Hub - Security",
+        "link": "https://apply.careers.microsoft.com/careers/job/1970393557078547?domain=microsoft.com&8fold_id=1970393557078547",
+        "location": "United States, Illinois, Chicago",
+        "country": "USA"
+      },
+      {
+        "company": "Noblis",
+        "role": "Model-Based Systems Engineer (MBSE)",
+        "link": "https://careers.noblis.org/jobs/28874?icims=1",
+        "location": "Philadelphia, Pennsylvania",
+        "country": "USA"
+      },
+      {
+        "company": "NRG",
+        "role": "AI Engineer",
+        "link": "https://careers.nrgenergy.com/nrg/job/Houston-AI-Engineer-TX-77010/1454742000/",
+        "location": "Houston, TX, US, 77010",
+        "country": "USA"
+      },
+      {
+        "company": "Origamirisk",
+        "role": "Associate Software Development Engineer in Test I",
+        "link": "https://careers-origamirisk.icims.com/jobs/5019/associate-software-development-engineer-in-test-i/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Peraton",
+        "role": "Human Capital Data Analyst",
+        "link": "https://careers-peraton.icims.com/jobs/178929/human-capital-data-analyst/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Redhorsecorp",
+        "role": "AI Engineer",
+        "link": "https://jobs.lever.co/redhorsecorp/caa17b2d-5089-4c3f-9bd7-1c450c828dbb",
+        "location": "Herndon, VA",
+        "country": "USA"
+      },
+      {
+        "company": "SAIC",
+        "role": "ServiceNow Platform Developer",
+        "link": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619566",
+        "location": "Scott Afb, IL, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Schonfeld",
+        "role": "Software Engineer",
+        "link": "https://job-boards.greenhouse.io/schonfeld/jobs/8430252",
+        "location": "Miami, Florida, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Sparksoft Corporation",
+        "role": "Junior Software Engineer",
+        "link": "https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007",
+        "location": "Columbia, Maryland - Hybrid",
+        "country": "USA"
+      },
+      {
+        "company": "Thesilverlining",
+        "role": "Summer 2027 Intern - IT Software Engineer",
+        "link": "https://careers-thesilverlining.icims.com/jobs/3752/summer-2027-intern---it-software-engineer/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "TikTok",
+        "role": "AI Agent Research Engineer Project Intern (TikTok Generalized Arch) - 2027 Start (PhD)",
+        "link": "https://lifeattiktok.com/search/7712474642816764213",
+        "location": "San Jose",
+        "country": "USA"
+      },
+      {
+        "company": "Toshiba Global Commerce Solutions - External",
+        "role": "Software Test Engineer IV",
+        "link": "https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5307163007",
+        "location": "Durham, NC",
+        "country": "USA"
+      }
+    ]
+  },
+  {
+    "name": "batches/8236l6qxyl4fyv1vih8kht5rn3uelpeb3o18",
+    "submittedAt": "2026-12-01T16:02:08.230Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Wyetech",
+        "role": "SWE 1-JavaScript Developer",
+        "link": "https://wyetech.applytojob.com/apply/WY2YWWcM0X",
+        "location": "Annapolis Junction, MD",
+        "country": "USA"
+      },
+      {
+        "company": "Wyetech",
+        "role": "SWE 1-JavaScript Developer",
+        "link": "https://wyetech.applytojob.com/apply/ZMbsTjjQk4",
+        "location": "Annapolis Junction, MD",
+        "country": "USA"
+      }
+    ]
+  }
+]
