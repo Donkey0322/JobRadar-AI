@@ -1236,6 +1236,7 @@
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119880",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119899",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120265",
+      "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120511",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120524",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/128024",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/128598",
@@ -4433,7 +4434,8 @@
       "https://www.amazon.jobs/en/jobs/10502826/post-silicon-systems-validation-engineer-i-annapurna-labs",
       "https://www.amazon.jobs/en/jobs/10557132/security-engineer-2027-us",
       "https://www.amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us",
-      "https://www.amazon.jobs/en/jobs/3101249/software-development-engineer-internship-winter-2026-us"
+      "https://www.amazon.jobs/en/jobs/3101249/software-development-engineer-internship-winter-2026-us",
+      "https://www.amazon.jobs/en/jobs/3136815/robotics-software-development-engineer-intern-2026-toronto"
     ]
   },
   {
@@ -7107,6 +7109,7 @@
       "https://apply.workable.com/falcomm/j/64D0E86EFE/apply",
       "https://apply.workable.com/j/007CBE9F1D",
       "https://apply.workable.com/j/2FB6A93BF6",
+      "https://apply.workable.com/j/36B8626D97",
       "https://apply.workable.com/j/472CF47F60",
       "https://apply.workable.com/j/64D0E86EFE",
       "https://apply.workable.com/j/739753C003",
@@ -26190,6 +26193,7 @@
       "https://careers-gdms.icims.com/jobs/83484/cwl-systems-engineer-%e2%80%93-entry-level/job",
       "https://careers-gdms.icims.com/jobs/83816/systems-cyber-support-engineer/job",
       "https://careers-gdms.icims.com/jobs/83880/advanced-systems-engineer/job",
+      "https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false",
       "https://careers-gdms.icims.com/jobs/84805/systems-engineer/job",
       "https://careers-gdms.icims.com/jobs/85299/undersea-systems-engineer/job",
       "https://careers-gdms.icims.com/jobs/85629/ai-innovation-engineer/job",
@@ -35274,6 +35278,16 @@
     ]
   },
   {
+    "name": "lilly",
+    "ats": "workday",
+    "identifier": "lilly-cmp",
+    "domain": "https://lilly.wd115.myworkdayjobs.com/cmp",
+    "page": "https://lilly.wd115.myworkdayjobs.com/wday/cxs/lilly/cmp/jobs",
+    "urls": [
+      "https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Business-Insights---Analytics-Data-Engineering-Intern_R-110876"
+    ]
+  },
+  {
     "name": "LinkedIn3",
     "ats": "smartrecruiters",
     "identifier": "LinkedIn3",
@@ -40980,6 +40994,8 @@
       "https://explore.jobs.netflix.net/careers/job/790319807227",
       "https://explore.jobs.netflix.net/careers/job/790319816796",
       "https://explore.jobs.netflix.net/careers/job/790319816797",
+      "https://explore.jobs.netflix.net/careers/job/790319819644",
+      "https://explore.jobs.netflix.net/careers/job/790319819645",
       "https://explore.jobs.netflix.net/careers/job/790319836457",
       "https://explore.jobs.netflix.net/careers/job?domain=netflix.com&pid=790313310824&location=any&domain=netflix.com&sort_by=new&job_index=5"
     ]
@@ -45992,6 +46008,7 @@
       "https://qualcomm.eightfold.ai/careers/job/446717819532?domain=qualcomm.com&8fold_id=446717819532",
       "https://qualcomm.eightfold.ai/careers/job/446717826372?domain=qualcomm.com&8fold_id=446717826372",
       "https://qualcomm.eightfold.ai/careers/job/446717830165?domain=qualcomm.com&8fold_id=446717830165",
+      "https://qualcomm.eightfold.ai/careers/job/446717859953",
       "https://qualcomm.eightfold.ai/careers/job/446717981472?domain=qualcomm.com&8fold_id=446717981472",
       "https://qualcomm.eightfold.ai/careers/job/446718040204?8fold_id=446718040204",
       "https://qualcomm.eightfold.ai/careers/job/446718053531?domain=qualcomm.com&8fold_id=446718053531",
@@ -46723,6 +46740,7 @@
       "https://recruiting2.ultipro.com/KIN1010KNGL/JobBoard/f915a6d0-9b98-4b5e-992b-83828a3d66d6/OpportunityDetail?opportunityId=f6072d74-9ed1-4eab-9525-8b0551691787",
       "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=7eb5c04b-2e0c-4485-a005-aacb831a23ba",
       "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=d159c041-eb0e-4505-913f-aa006818d620",
+      "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef",
       "https://recruiting2.ultipro.com/aud1001audv/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=00243c22-9228-4aab-8146-9699c52b1fa0",
       "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=f8490955-c876-418d-9722-254f4c7306d9",
       "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=fcc43164-f08a-4252-aa1b-4707337a92d4",
@@ -47343,6 +47361,16 @@
     ]
   },
   {
+    "name": "Resultant",
+    "ats": "smartrecruiters",
+    "identifier": "Resultant",
+    "domain": "https://jobs.smartrecruiters.com",
+    "page": "https://api.smartrecruiters.com/v1/companies/Resultant/postings",
+    "urls": [
+      "https://jobs.smartrecruiters.com/Resultant/744000164646320"
+    ]
+  },
+  {
     "name": "retell-ai",
     "ats": "ashby",
     "identifier": "retell-ai",
@@ -47570,6 +47598,16 @@
     "domain": "https://job-boards.greenhouse.io",
     "page": "https://boards-api.greenhouse.io/v1/boards/riversidenaturalfoodsltd/jobs",
     "urls": []
+  },
+  {
+    "name": "riversideresearch",
+    "ats": "icims",
+    "identifier": "riversideresearch",
+    "domain": "https://careers-riversideresearch.icims.com",
+    "page": "https://careers-riversideresearch.icims.com/jobs/search",
+    "urls": [
+      "https://careers-riversideresearch.icims.com/jobs/4727/job?mobile=true&needsRedirect=false"
+    ]
   },
   {
     "name": "rivet",
@@ -54110,7 +54148,8 @@
       "https://www.tesla.com/careers/search/job/289480",
       "https://www.tesla.com/careers/search/job/289683",
       "https://www.tesla.com/careers/search/job/289796",
-      "https://www.tesla.com/careers/search/job/290756"
+      "https://www.tesla.com/careers/search/job/290756",
+      "https://www.tesla.com/careers/search/job/291706"
     ]
   },
   {
@@ -58330,6 +58369,7 @@
       "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284629",
       "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284817",
       "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284843",
+      "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865",
       "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284997",
       "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284999",
       "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285195",
@@ -60925,5 +60965,15 @@
     "domain": "https://jobs.lever.co",
     "page": "https://api.lever.co/v0/postings/zushealth?mode=json",
     "urls": []
+  },
+  {
+    "name": "zyngaearlycareers",
+    "ats": "greenhouse",
+    "identifier": "zyngaearlycareers",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/zyngaearlycareers/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004"
+    ]
   }
 ]
