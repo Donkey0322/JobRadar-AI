@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "name": "batches/v0kr26j43nt820lpnsdrp7xmya9iuasz7bgq",
+    "submittedAt": "2026-12-02T19:01:57.057Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "IMC",
+        "role": "2027 Launchpad Software Engineer Program",
+        "link": "https://job-boards.eu.greenhouse.io/imc/jobs/5039502101",
+        "location": "Chicago, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Eli Lilly and Company",
+        "role": "Customer Insights & Analytics Data Engineering Intern",
+        "link": "https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Business-Insights---Analytics-Data-Engineering-Intern_R-110876",
+        "location": "Indianapolis, IN"
+      },
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer Intern, Robotics",
+        "link": "https://www.amazon.jobs/en/jobs/3136815/robotics-software-development-engineer-intern-2026-toronto",
+        "location": "Toronto, Canada"
+      },
+      {
+        "company": "Qualcomm",
+        "role": "Machine Learning Engineer",
+        "link": "https://qualcomm.eightfold.ai/careers/job/446717859953",
+        "location": "San Diego, CA"
+      },
+      {
+        "company": "Aerospace",
+        "role": "New Grad 2027: Information Systems, Cyber Engineer & Data Science 🛂",
+        "link": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120511",
+        "location": "Remote"
+      },
+      {
+        "company": "Vertiv",
+        "role": "Software Engineering Placement Student Intern",
+        "link": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865",
+        "location": "Londonderry, UK"
+      },
+      {
+        "company": "Netflix",
+        "role": "Machine Learning/Artificial Intelligence Scientist Intern 🎓",
+        "link": "https://explore.jobs.netflix.net/careers/job/790319819645",
+        "location": "LALos Gatos, CANYC"
+      },
+      {
+        "company": "Netflix",
+        "role": "Machine Learning Engineer Intern 🎓",
+        "link": "https://explore.jobs.netflix.net/careers/job/790319819644",
+        "location": "LALos Gatos, CANYC"
+      },
+      {
+        "company": "Shamrock Foods Company",
+        "role": "Data Analytics Engineer Intern",
+        "link": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef",
+        "location": "Phoenix, AZ"
+      },
+      {
+        "company": "General Dynamics Mission Systems",
+        "role": "Software Engineer Entry Level",
+        "link": "https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false",
+        "location": "Huntsville, AL"
+      },
+      {
+        "company": "Resultant",
+        "role": "Junior Data Engineer - Databricks",
+        "link": "https://jobs.smartrecruiters.com/Resultant/744000164646320",
+        "location": "Indianapolis, IN"
+      },
+      {
+        "company": "Riverside Research",
+        "role": "Junior Software Engineer",
+        "link": "https://careers-riversideresearch.icims.com/jobs/4727/job?mobile=true&needsRedirect=false",
+        "location": "Beavercreek, OH"
+      }
+    ]
+  }
+]
