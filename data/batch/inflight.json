@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "name": "batches/b2ghedjw0p0n3huwohpvwa9msz2k1kq0bd88",
+    "submittedAt": "2026-12-03T16:22:07.620Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "AJ Bell",
+        "role": "Software Development Apprentice",
+        "link": "https://jobs.smartrecruiters.com/AJBell1/744000165075561",
+        "location": "Manchester, UK"
+      },
+      {
+        "company": "L3Harris Technologies",
+        "role": "Embedded Software Engineering Intern",
+        "link": "https://jobs.l3harris.com/job/Ottawa-Embedded-Software-Engineering-Intern-ON-K2H-9N6/1455570900/?ats=successfactors",
+        "location": "Ottawa, ON, Canada"
+      },
+      {
+        "company": "Red Arch Solutions",
+        "role": "Junior Software Engineer",
+        "link": "https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer",
+        "location": "Annapolis Junction, MD"
+      },
+      {
+        "company": "Honeywell Aerospace",
+        "role": "Software Engineer 1",
+        "link": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/130219",
+        "location": "Tewkesbury, UK"
+      }
+    ]
+  }
+]
