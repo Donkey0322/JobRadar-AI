@@ -7198,6 +7198,7 @@
       "https://apply.workable.com/j/CA15908E0A",
       "https://apply.workable.com/j/E81C7F7D3B",
       "https://apply.workable.com/neurohire-dot-a-i/j/59974A3466",
+      "https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE",
       "https://apply.workable.com/persimmons-ai/j/E8AF3CDFB3",
       "https://apply.workable.com/prolucid-technologies/j/DBA98070BB/apply",
       "https://apply.workable.com/prosync/j/6ECFBED6E7/apply",
@@ -10017,8 +10018,8 @@
     "name": "bcbst",
     "ats": "workday",
     "identifier": "bcbst-external",
-    "domain": "https://bcbst.wd1.myworkdayjobs.com/external",
-    "page": "https://bcbst.wd1.myworkdayjobs.com/wday/cxs/bcbst/external/jobs",
+    "domain": "https://bcbst.wd1.myworkdayjobs.com/External",
+    "page": "https://bcbst.wd1.myworkdayjobs.com/wday/cxs/bcbst/External/jobs",
     "urls": [
       "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187",
       "https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/AI-Workflow-Engineer_R-51154",
@@ -17204,6 +17205,16 @@
       "https://careers.cargill.com/en/job/shanghai/software-engineer-anh/23251/104083183248",
       "https://careers.cargill.com/en/job/shanghai/software-engineering-ag-and-trading/23251/102237360128",
       "https://careers.cargill.com/en/job/wichita/transportation-accountant-and-data-analyst/23251/101763144272"
+    ]
+  },
+  {
+    "name": "cariadinc",
+    "ats": "greenhouse",
+    "identifier": "cariadinc",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/cariadinc/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/cariadinc/jobs/5500380008"
     ]
   },
   {
@@ -33709,6 +33720,16 @@
     ]
   },
   {
+    "name": "JPL",
+    "ats": "jazzhr",
+    "identifier": "jpl.applytojob.com",
+    "domain": "https://jpl.applytojob.com",
+    "page": "https://jpl.applytojob.com/apply/jobs",
+    "urls": [
+      "https://jpl.applytojob.com/apply/ytnDdZoKkO/Interactive-Web-Development-Intern-Summer-2027"
+    ]
+  },
+  {
     "name": "judihealth",
     "ats": "greenhouse",
     "identifier": "judihealth",
@@ -35216,6 +35237,16 @@
       "https://jobs.ashbyhq.com/Lambda/0f94de99-5027-4cae-a6d4-757eef2845b6",
       "https://jobs.ashbyhq.com/Lambda/c0116ab6-9ec2-4189-9f07-e9dd284222b6",
       "https://jobs.ashbyhq.com/Lambda/e5453baf-d2ec-43d1-9d3b-8fb3d5cdc9d1"
+    ]
+  },
+  {
+    "name": "lanl.jobs",
+    "ats": "none",
+    "identifier": "lanl.jobs",
+    "domain": "https://lanl.jobs",
+    "page": "",
+    "urls": [
+      "https://lanl.jobs/search/jobdetails/earth-system-modeling-and-data-analyst-intern/9428eb5c-f46f-4008-9bae-79fc404ff678"
     ]
   },
   {
@@ -41861,6 +41892,7 @@
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Hollywood/Associate-Software-Engineer---Hollywood--MD-_R10258018",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Hollywood/Software-Engineer---Principal-Software-Engineer_R10254398",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Engineer-Pathways-Dulles-VA_R10256499",
+      "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Linthicum-Maryland_R10248910",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Patuxent-River/System-Test-Engineer_R10212036",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Sykesville/XMLNAME-2027-Associate-S-W-Embedded-Engineer---Sykesville-MD_R10258626",
@@ -45569,6 +45601,16 @@
     ]
   },
   {
+    "name": "podium-automation",
+    "ats": "ashby",
+    "identifier": "podium-automation",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/podium-automation",
+    "urls": [
+      "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true"
+    ]
+  },
+  {
     "name": "podium81",
     "ats": "greenhouse",
     "identifier": "podium81",
@@ -47243,7 +47285,8 @@
       "https://recruiting2.ultipro.com/mil1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=4f353716-eb67-4f11-a274-efee2100be07",
       "https://recruiting2.ultipro.com/sor1001sore/JobBoard/1fe5e40e-4e0c-4b11-86e3-9a8e1f396263/OpportunityDetail?opportunityId=06b49418-36cf-4c00-9ff1-e3e181278d25",
       "https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=87bde30a-d527-4d94-880d-db1a93afa941",
-      "https://recruiting2.ultipro.com/sou1052sppi/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=943cabde-fca3-4692-8828-a6afbb7392e1"
+      "https://recruiting2.ultipro.com/sou1052sppi/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=943cabde-fca3-4692-8828-a6afbb7392e1",
+      "https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816"
     ]
   },
   {
@@ -51818,7 +51861,8 @@
     "domain": "https://jobs.smartrecruiters.com",
     "page": "https://api.smartrecruiters.com/v1/companies/solidigm/postings",
     "urls": [
-      "https://jobs.smartrecruiters.com/solidigm/744000164417609"
+      "https://jobs.smartrecruiters.com/solidigm/744000164417609",
+      "https://jobs.smartrecruiters.com/solidigm/744000165085689"
     ]
   },
   {
