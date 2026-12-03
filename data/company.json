@@ -1251,6 +1251,7 @@
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/129960",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/130046",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/130216",
+      "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/130219",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99115397",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99121268",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99123497",
@@ -1709,7 +1710,8 @@
       "https://jobs.smartrecruiters.com/AJBell1/744000163268769",
       "https://jobs.smartrecruiters.com/AJBell1/744000163277029",
       "https://jobs.smartrecruiters.com/AJBell1/744000163406241",
-      "https://jobs.smartrecruiters.com/AJBell1/744000163865709"
+      "https://jobs.smartrecruiters.com/AJBell1/744000163865709",
+      "https://jobs.smartrecruiters.com/AJBell1/744000165075561"
     ]
   },
   {
@@ -7173,6 +7175,7 @@
       "https://apply.workable.com/botpress/j/16C68A50A7/apply",
       "https://apply.workable.com/botpress/j/9B3CB646E8/apply",
       "https://apply.workable.com/cwill-us/j/1BC6285A3C",
+      "https://apply.workable.com/datavisor-jobs/j/26662D53C4/apply",
       "https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6",
       "https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6/apply",
       "https://apply.workable.com/digital-control/j/AB9A181560",
@@ -10017,6 +10020,7 @@
     "domain": "https://bcbst.wd1.myworkdayjobs.com/external",
     "page": "https://bcbst.wd1.myworkdayjobs.com/wday/cxs/bcbst/external/jobs",
     "urls": [
+      "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187",
       "https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/AI-Workflow-Engineer_R-51154",
       "https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/Associate-MLOps-Engineer_R-49811",
       "https://bcbst.wd1.myworkdayjobs.com/external/job/USA-TN-Chattanooga-Remote/Business-Systems-Analyst-Specialist---Member-Extracts-and-Billing_R-51019",
@@ -26207,7 +26211,8 @@
       "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship_RQ228931-2",
       "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ231236",
       "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-NJ-Egg-Harbor-Township/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ230643",
-      "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Financial-Data-Analyst-Intern--Seasonal-_RQ230761"
+      "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Financial-Data-Analyst-Intern--Seasonal-_RQ230761",
+      "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship--_RQ225215-1"
     ]
   },
   {
@@ -35031,6 +35036,7 @@
       "https://jobs.l3harris.com/job/Northampton-Intern,-Software-Engineer-MA-01060/1423745000/?ats=successfactors",
       "https://jobs.l3harris.com/job/Northampton-Intern,-Software-Engineer-MA-01060/1423747400/?ats=successfactors",
       "https://jobs.l3harris.com/job/Orange-Specialist%2C-Propulsion-SystemRocket-Test-Engineer-VA-22701-8963/1388701000/",
+      "https://jobs.l3harris.com/job/Ottawa-Embedded-Software-Engineering-Intern-ON-K2H-9N6/1455570900/?ats=successfactors",
       "https://jobs.l3harris.com/job/Palm-Bay-Associate%2C-Software-Engineer-FL-32905/1455029600/",
       "https://jobs.l3harris.com/job/Palm-Bay-Associate%2C-Systems-Engineer-FL-32905/1422832200/",
       "https://jobs.l3harris.com/job/Palm-Bay-Associate%2C-Systems-Engineering-FL-32905/1422796900/",
@@ -45106,6 +45112,16 @@
     ]
   },
   {
+    "name": "pfizer",
+    "ats": "workday",
+    "identifier": "pfizer-pfizercareers",
+    "domain": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers",
+    "page": "https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs",
+    "urls": [
+      "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/AI-Application-Developer-Undergraduate_4968972"
+    ]
+  },
+  {
     "name": "pg",
     "ats": "workday",
     "identifier": "pg-1000",
@@ -47238,6 +47254,16 @@
     "page": "",
     "urls": [
       "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0958c3c9401959580867801e4&id=8a7883a89881bb7201988638b55055cf&source=&lang=en&source=Indeed.com"
+    ]
+  },
+  {
+    "name": "Red Arch Solutions",
+    "ats": "jazzhr",
+    "identifier": "redarchsolutions.applytojob.com",
+    "domain": "https://redarchsolutions.applytojob.com",
+    "page": "https://redarchsolutions.applytojob.com/apply/jobs",
+    "urls": [
+      "https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer"
     ]
   },
   {
@@ -54682,7 +54708,9 @@
       "https://www.tesla.com/careers/search/job/289683",
       "https://www.tesla.com/careers/search/job/289796",
       "https://www.tesla.com/careers/search/job/290756",
-      "https://www.tesla.com/careers/search/job/291706"
+      "https://www.tesla.com/careers/search/job/291570",
+      "https://www.tesla.com/careers/search/job/291706",
+      "https://www.tesla.com/careers/search/job/291767"
     ]
   },
   {
