@@ -26,6 +26,16 @@
     ]
   },
   {
+    "name": "4AG Robotics Inc.",
+    "ats": "rippling",
+    "identifier": "4ag",
+    "domain": "https://ats.rippling.com",
+    "page": "https://api.rippling.com/platform/api/ats/v1/board/4ag/jobs",
+    "urls": [
+      "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc"
+    ]
+  },
+  {
     "name": "8451university",
     "ats": "greenhouse",
     "identifier": "8451university",
@@ -15793,6 +15803,16 @@
     ]
   },
   {
+    "name": "careers.chick-fil-a.com",
+    "ats": "none",
+    "identifier": "careers.chick-fil-a.com",
+    "domain": "https://careers.chick-fil-a.com",
+    "page": "",
+    "urls": [
+      "https://careers.chick-fil-a.com/api/jobs?limit=100"
+    ]
+  },
+  {
     "name": "careers.cisco.com",
     "ats": "phenom",
     "identifier": "careers.cisco.com",
@@ -30745,6 +30765,16 @@
     "urls": []
   },
   {
+    "name": "Hyundai Motor Company",
+    "ats": "successfactors",
+    "identifier": "careers-americas.hyundai.com",
+    "domain": "https://careers-americas.hyundai.com",
+    "page": "https://careers-americas.hyundai.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors"
+    ]
+  },
+  {
     "name": "hyvee",
     "ats": "workday",
     "identifier": "hyvee-hyveecareers",
@@ -33814,7 +33844,10 @@
     "domain": "https://jobs.nvidia.com",
     "page": "",
     "urls": [
-      "https://jobs.nvidia.com/careers/job/893398824101"
+      "https://jobs.nvidia.com/careers/job/893398824101",
+      "https://jobs.nvidia.com/careers/job/893399093853",
+      "https://jobs.nvidia.com/careers/job/893399093857",
+      "https://jobs.nvidia.com/careers/job/893399096562"
     ]
   },
   {
@@ -44237,6 +44270,7 @@
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351572",
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351690",
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352529",
+      "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642",
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/job/350824"
     ]
   },
@@ -47793,6 +47827,7 @@
       "https://recruiting.ultipro.com/FIN1008FICT/JobBoard/c0ae7303-ee90-41c6-b44a-abf63303ceb4/OpportunityDetail?opportunityId=cf27351e-5100-4731-8882-c7bf9ba1451f",
       "https://recruiting.ultipro.com/GCI1000GCI/JobBoard/09636f6c-2fa1-4a76-adb9-57dea469416b/OpportunityDetail?opportunityId=561ce011-a9e5-4635-b991-2c8abd3d88bf",
       "https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e",
+      "https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=bc026cd3-5093-4037-b912-3e21fda2728a",
       "https://recruiting.ultipro.com/TCO1001TCOM/JobBoard/74e57e92-4355-44d7-8471-3c6eecfda9ef/OpportunityDetail?opportunityId=e8df2c4d-5bfd-4b2c-9dc2-d1f4713497f5",
       "https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=12e9e7e7-6a68-4e25-b4ca-f8da4542e4d0",
       "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=6e9432db-e1de-4103-b8dd-5bfd57365e4d",
@@ -52521,6 +52556,16 @@
     ]
   },
   {
+    "name": "sonatype",
+    "ats": "lever",
+    "identifier": "sonatype",
+    "domain": "https://jobs.lever.co",
+    "page": "https://api.lever.co/v0/postings/sonatype?mode=json",
+    "urls": [
+      "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply"
+    ]
+  },
+  {
     "name": "sonos",
     "ats": "workday",
     "identifier": "sonos-sonos",
@@ -54445,6 +54490,16 @@
     ]
   },
   {
+    "name": "sunday",
+    "ats": "ashby",
+    "identifier": "sunday",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/sunday",
+    "urls": [
+      "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true"
+    ]
+  },
+  {
     "name": "sunlife",
     "ats": "workday",
     "identifier": "sunlife-campus",
@@ -54811,6 +54866,16 @@
       "https://careers.synopsys.com/job/porto-salvo/web-application-engineer-ux-ui/44408/102946018720",
       "https://careers.synopsys.com/job/raanana/applications-engineer-verification-and-ai-solutions/44408/102828337680",
       "https://careers.synopsys.com/job/sunnyvale/summer-2027-ai-engineering-intern/44408/104049576736"
+    ]
+  },
+  {
+    "name": "synopsys.avature.net",
+    "ats": "none",
+    "identifier": "synopsys.avature.net",
+    "domain": "https://synopsys.avature.net",
+    "page": "",
+    "urls": [
+      "https://synopsys.avature.net/careers/JobDetail/19805"
     ]
   },
   {
@@ -55338,7 +55403,8 @@
       "https://www.tesla.com/careers/search/job/290756",
       "https://www.tesla.com/careers/search/job/291570",
       "https://www.tesla.com/careers/search/job/291706",
-      "https://www.tesla.com/careers/search/job/291767"
+      "https://www.tesla.com/careers/search/job/291767",
+      "https://www.tesla.com/careers/search/job/291830"
     ]
   },
   {
@@ -59618,7 +59684,8 @@
       "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284999",
       "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285195",
       "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285199",
-      "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286643"
+      "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286643",
+      "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087"
     ]
   },
   {
@@ -59862,6 +59929,7 @@
       "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Cybersecurity-Engineer_REF087764W-1",
       "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Cybersecurity-Engineer_REF090029W-1",
       "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/ML-Engineer-Sr-Consultant_REF089579W",
+      "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W",
       "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Software-Engineering---Specialist---Associate_REF088773W",
       "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Software-Development-Engineer--Product-Reliability-Engineering_REF081637W",
       "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Software-Engineer--Android---iOS-_REF088446W",
