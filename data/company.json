@@ -27886,6 +27886,16 @@
     ]
   },
   {
+    "name": "glsllc",
+    "ats": "lever",
+    "identifier": "glsllc",
+    "domain": "https://jobs.lever.co",
+    "page": "https://api.lever.co/v0/postings/glsllc?mode=json",
+    "urls": [
+      "https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0"
+    ]
+  },
+  {
     "name": "GM Financial United States",
     "ats": "oraclecloud",
     "identifier": "fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com",
@@ -33931,6 +33941,8 @@
       "https://jobs.jobvite.com/compunetix/job/oMdpAfwI?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/gei-consultants/job/ogR5zfwv?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/laborie/job/oQOXAfwV?nl=1&nl=1&fr=false",
+      "https://jobs.jobvite.com/mckinstry/job/oVobBfwP",
+      "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/metropolitantransportationauthority/job/oOvWAfwz?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/src-inc/job/o8lHAfwu",
       "https://jobs.jobvite.com/tylertech/job/oAVOAfwD?nl=1&nl=1&fr=false",
@@ -38804,6 +38816,16 @@
     "urls": [
       "https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-Remote/Data-Scientist_JR0152158-2",
       "https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-TX-Irving/Graduate-Cyber-Security-Analyst--Cyber-Academy-_JR0152816"
+    ]
+  },
+  {
+    "name": "Mead & Hunt",
+    "ats": "icims",
+    "identifier": "careers.meadhunt.com",
+    "domain": "https://careers.meadhunt.com",
+    "page": "https://careers.meadhunt.com/api/jobs",
+    "urls": [
+      "https://careers.meadhunt.com/jobs/7475?icims=1&lang=en-us"
     ]
   },
   {
@@ -47931,6 +47953,16 @@
     ]
   },
   {
+    "name": "recruiting-gateway-heb",
+    "ats": "icims",
+    "identifier": "recruiting-gateway-heb",
+    "domain": "https://recruiting-gateway-heb.icims.com",
+    "page": "https://recruiting-gateway-heb.icims.com/jobs/search",
+    "urls": [
+      "https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false"
+    ]
+  },
+  {
     "name": "recruiting.paylocity.com",
     "ats": "none",
     "identifier": "recruiting.paylocity.com",
@@ -47959,6 +47991,8 @@
     "domain": "https://recruiting.ultipro.ca",
     "page": "",
     "urls": [
+      "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6",
+      "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5",
       "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=67af442f-ca28-47b2-b86b-eaa3d5192fe0",
       "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/7667adcc-47ae-477a-9183-0d8ef8bc0748/OpportunityDetail?opportunityId=b5aef546-676b-4f7a-8c20-acfa8f25069f",
       "https://recruiting.ultipro.ca/MAW5000MAIM/JobBoard/3f78f9b9-d39a-d361-1db7-d1d2ab5df39b/OpportunityDetail?opportunityId=09d2702a-9b47-440c-be30-f0a46e32a199",
@@ -50034,7 +50068,8 @@
       "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Software-Engineer-Co-Op--Summer-2027-_R-03264-1",
       "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Software-Engineer_R-03210-1",
       "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Software-Engineering-Co-Op--Summer-2027-_R-03237-1",
-      "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineer_R-03059-1"
+      "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineer_R-03059-1",
+      "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1"
     ]
   },
   {
@@ -53601,9 +53636,11 @@
       "https://jobs.lever.co/spotify/71eb64a0-ce99-4166-8462-bad3901a967c",
       "https://jobs.lever.co/spotify/785989a6-b219-43b1-92d9-750a67054f24",
       "https://jobs.lever.co/spotify/7a7d9689-6e59-4d5b-890d-38a6b95a3ee0",
+      "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply",
       "https://jobs.lever.co/spotify/ac433bd4-3e8a-4718-924a-3473204933d1",
       "https://jobs.lever.co/spotify/b6214bce-71f6-4368-b4eb-055ff3742e86",
       "https://jobs.lever.co/spotify/bcd66391-12eb-4b15-b938-2b5b844e4f2b",
+      "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56/apply",
       "https://jobs.lever.co/spotify/cb29d857-395b-401d-9749-367e666ff870"
     ]
   },
@@ -53959,6 +53996,16 @@
       "https://starfish.wd501.myworkdayjobs.com/careers/job/Virginia---Joint-Staff-Complex/Cloud-Simulation-Integration-Engineer_R2182",
       "https://starfish.wd501.myworkdayjobs.com/careers/job/Virginia/Systems-Engineer_R2187",
       "https://starfish.wd501.myworkdayjobs.com/careers/job/Wright-Patterson-AFB-OH/Systems-Engineer--Journeyman_R1197"
+    ]
+  },
+  {
+    "name": "starfish-space-inc",
+    "ats": "ashby",
+    "identifier": "starfish-space-inc",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/starfish-space-inc",
+    "urls": [
+      "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e"
     ]
   },
   {
@@ -55109,6 +55156,16 @@
     "urls": []
   },
   {
+    "name": "tactilemedical",
+    "ats": "greenhouse",
+    "identifier": "tactilemedical",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/tactilemedical/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009"
+    ]
+  },
+  {
     "name": "talentmanagementsolution",
     "ats": "workday",
     "identifier": "talentmanagementsolution-jonassoftwarecanada",
@@ -55481,6 +55538,16 @@
       "https://jobs.ashbyhq.com/terranova/a8e5a8d2-4af3-4736-b66e-e0804447f7a0/application?embed=true",
       "https://jobs.ashbyhq.com/terranova/ab65c694-e140-4efe-b7f7-abca43e48ba7",
       "https://jobs.ashbyhq.com/terranova/b6ce03c4-07b6-45e1-94e9-24b3ec17d942"
+    ]
+  },
+  {
+    "name": "terrapowerllc",
+    "ats": "greenhouse",
+    "identifier": "terrapowerllc",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/terrapowerllc/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009"
     ]
   },
   {
