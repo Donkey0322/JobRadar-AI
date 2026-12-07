@@ -1272,6 +1272,7 @@
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99115397",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99121268",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99121647",
+      "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99122790",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99123497",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99124210",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99124886",
@@ -13763,6 +13764,7 @@
       "https://caci.wd1.myworkdayjobs.com/external/job/High-Point-NC-US/Cybersecurity-Engineer_332466",
       "https://caci.wd1.myworkdayjobs.com/external/job/High-Point-NC-US/Linux-Systems-Engineer_333548",
       "https://caci.wd1.myworkdayjobs.com/external/job/High-Point-NC-US/Linux-Systems-Engineer_334939-1",
+      "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816",
       "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/NASA-Commercial-Spacecraft-Flight-Software-Systems-Engineer_334446",
       "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/NASA-Embedded-Sensor-Software-Development-Engineer_333077",
       "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/NASA-Human-Spaceflight-Artificial-Intelligence--AI--Software-Engineer-and-Data-Scientist_333743-1",
@@ -17428,6 +17430,7 @@
       "https://careersus-shure.icims.com/jobs/4956/job?mobile=true&needsRedirect=false",
       "https://careersus-shure.icims.com/jobs/4964/job?mobile=true&needsRedirect=false",
       "https://careersus-shure.icims.com/jobs/4965/job?mobile=true&needsRedirect=false",
+      "https://careersus-shure.icims.com/jobs/4966/artificial-intelligence-%28ai%29-engineering-intern/job",
       "https://careersus-shure.icims.com/jobs/4976/job?mobile=true&needsRedirect=false",
       "https://careersus-shure.icims.com/jobs/4982/job?mobile=true&needsRedirect=false",
       "https://careersus-shure.icims.com/jobs/5020/job?mobile=true&needsRedirect=false",
@@ -40294,7 +40297,9 @@
       "https://apply.careers.microsoft.com/careers/job/1970393557113765?domain=microsoft.com&8fold_id=1970393557113765",
       "https://apply.careers.microsoft.com/careers/job/1970393557113844?domain=microsoft.com&8fold_id=1970393557113844",
       "https://apply.careers.microsoft.com/careers/job/1970393557114117?domain=microsoft.com&8fold_id=1970393557114117",
-      "https://apply.careers.microsoft.com/careers/job/1970393557114415?domain=microsoft.com&8fold_id=1970393557114415"
+      "https://apply.careers.microsoft.com/careers/job/1970393557114415?domain=microsoft.com&8fold_id=1970393557114415",
+      "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "https://apply.careers.microsoft.com/careers/job/1970393557114914"
     ]
   },
   {
@@ -43810,6 +43815,9 @@
     "domain": "https://oclc.wd1.myworkdayjobs.com/oclc_careers",
     "page": "https://oclc.wd1.myworkdayjobs.com/wday/cxs/oclc/oclc_careers/jobs",
     "urls": [
+      "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003985",
+      "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003986-1",
+      "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987",
       "https://oclc.wd1.myworkdayjobs.com/oclc_careers/job/Dublin-OH--Hybrid/Software-Engineer_R0003911",
       "https://oclc.wd1.myworkdayjobs.com/oclc_careers/job/Dublin-OH--Hybrid/Systems-Engineer_R0003946-1"
     ]
@@ -55819,7 +55827,8 @@
       "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342915",
       "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342935",
       "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=343299",
-      "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=344818"
+      "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=344818",
+      "https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346600"
     ]
   },
   {
@@ -59348,6 +59357,16 @@
     "urls": [
       "https://jobs.ashbyhq.com/Valon/b5a62c0c-823c-42dd-8cb5-e4b1455bcc64/application?embed=true",
       "https://jobs.ashbyhq.com/Valon/e08ad09a-4408-4210-8c1b-da6510f83324/application?embed=true"
+    ]
+  },
+  {
+    "name": "vals-ai",
+    "ats": "ashby",
+    "identifier": "vals-ai",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/vals-ai",
+    "urls": [
+      "https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039ff742"
     ]
   },
   {
