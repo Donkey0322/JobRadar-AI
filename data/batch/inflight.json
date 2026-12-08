@@ -1,1 +1,205 @@
-[]
+[
+  {
+    "name": "batches/xue12p0neyd64tdn1urjt7a46s1ms91jphmd",
+    "submittedAt": "2026-12-08T10:54:46.338Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Citi",
+        "role": "Data Engineer",
+        "link": "https://jobs.citi.com/job/pune/data-engineer/287/104331629920",
+        "location": "Multiple Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "Huntington Ingalls",
+        "role": "AI SOFTWARE ENGINEER/AI ENGINEER",
+        "link": "https://careers.huntingtoningalls.com/job/Newport-News-AI-SOFTWARE-ENGINEERAI-ENGINEER-Virg/1444669100/",
+        "location": "Newport News, Virginia, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Hyundai Motor Company",
+        "role": "IT (AI) Strategy Engineer I",
+        "link": "https://careers-americas.hyundai.com/hatci/job/Superior-Township-IT-%28AI%29-Strategy-Engineer-I-MI-48198/1409559800/",
+        "location": "Superior Township, MI, US, 48198",
+        "country": "USA"
+      },
+      {
+        "company": "Jobgether",
+        "role": "AI/ML Ops Engineer",
+        "link": "https://jobs.lever.co/jobgether/b914dcad-9027-454c-80ae-d80b1f155319",
+        "location": "US",
+        "country": "USA"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Business Systems Analyst",
+        "link": "https://jobs.lever.co/jobgether/e32a6d38-16e6-41fe-9709-0599ff619d33",
+        "location": "US",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478040160?domain=lockheedmartin.com&8fold_id=996478040160",
+        "location": "King of Prussia, PA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer Stf - E4- EXPAT Guam",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478226390?domain=lockheedmartin.com&8fold_id=996478226390",
+        "location": "King of Prussia, PA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Full Stack Engineer Sr Stf - E5",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478362868?domain=lockheedmartin.com&8fold_id=996478362868",
+        "location": "Marietta, GA, Fort Worth, TX",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineering Sr",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478062472?domain=lockheedmartin.com&8fold_id=996478062472",
+        "location": "Herndon, VA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "DevOps Engineering Sr",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478081340?domain=lockheedmartin.com&8fold_id=996478081340",
+        "location": "Herndon, VA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer - E2",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478284832?domain=lockheedmartin.com&8fold_id=996478284832",
+        "location": "Marietta, GA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "A/AI Machine Learning Engineering Stf - E4",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478172614?domain=lockheedmartin.com&8fold_id=996478172614",
+        "location": "Sunnyvale, CA, Virtual Three, CA, Shelton, CT, Orlando, FL, Virtual Three, FL, Bethesda, MD, Fort Worth, TX, Virtual Three, TX",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer Asc - Early Career",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996477989039?domain=lockheedmartin.com&8fold_id=996477989039",
+        "location": "Colorado Springs, CO",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Software Engineer Sr - E3",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478133251?domain=lockheedmartin.com&8fold_id=996478133251",
+        "location": "San Luis Obispo, CA, Palmdale, CA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Cyber Systems Security Engineering Sr - E3",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478014144?domain=lockheedmartin.com&8fold_id=996478014144",
+        "location": "Fort Worth, TX",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer Sr - E3",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478046258?domain=lockheedmartin.com&8fold_id=996478046258",
+        "location": "Sunnyvale, CA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Full Stack Engineer Sr",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478360292?domain=lockheedmartin.com&8fold_id=996478360292",
+        "location": "Virtual Two, TX",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer - E2",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478044972?domain=lockheedmartin.com&8fold_id=996478044972",
+        "location": "Sunnyvale, CA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Software Engineer - E2",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996476763490?domain=lockheedmartin.com&8fold_id=996476763490",
+        "location": "Littleton, CO",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Cyber Systems Security Engineering Sr - E3",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478358345?domain=lockheedmartin.com&8fold_id=996478358345",
+        "location": "Fort Worth, TX",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Software Engineer Stf - E4",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478289228?domain=lockheedmartin.com&8fold_id=996478289228",
+        "location": "Fort Worth, TX",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Cyber Systems Security Engineering Sr - E3",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478357631?domain=lockheedmartin.com&8fold_id=996478357631",
+        "location": "King of Prussia, PA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer Stf - E4",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478037250?domain=lockheedmartin.com&8fold_id=996478037250",
+        "location": "Orlando, FL",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Software Engineer (OOP) - Intern",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478226317?domain=lockheedmartin.com&8fold_id=996478226317",
+        "location": "Huntsville, AL",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer (Modeling & Simulation)",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478247899?domain=lockheedmartin.com&8fold_id=996478247899",
+        "location": "Camden, NJ",
+        "country": "USA"
+      },
+      {
+        "company": "Meta",
+        "role": "Security Engineer, Nation State",
+        "link": "https://www.metacareers.com/profile/job_details/4891941864352534",
+        "location": "Menlo Park, CA, Remote, US",
+        "country": "USA"
+      },
+      {
+        "company": "Microsoft",
+        "role": "Data and Applied Scientist",
+        "link": "https://apply.careers.microsoft.com/careers/job/1970393557114664?domain=microsoft.com&8fold_id=1970393557114664",
+        "location": "United States, Washington, Redmond",
+        "country": "USA"
+      },
+      {
+        "company": "Verizon",
+        "role": "Infrastructure & Cloud Security Engineer",
+        "link": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Chennai-India/Infrastructure---Cloud-Security-Engineer_R-1097660",
+        "location": "2 Locations",
+        "country": "Unsure"
+      }
+    ]
+  }
+]
