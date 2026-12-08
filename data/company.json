@@ -1376,6 +1376,7 @@
       "https://job-boards.greenhouse.io/affirm/jobs/8196691003",
       "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
       "https://job-boards.greenhouse.io/affirm/jobs/8201471003",
+      "https://job-boards.greenhouse.io/affirm/jobs/8208526003",
       "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
       "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
       "https://job-boards.greenhouse.io/affirm/jobs/8222698003"
@@ -7397,6 +7398,7 @@
       "https://apply.workable.com/persimmons-ai/j/E8AF3CDFB3",
       "https://apply.workable.com/prolucid-technologies/j/DBA98070BB/apply",
       "https://apply.workable.com/prosync/j/6ECFBED6E7/apply",
+      "https://apply.workable.com/raveaerospace/j/0BCE5B00A6",
       "https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply"
     ]
   },
@@ -7822,6 +7824,16 @@
       "https://jobs.ashbyhq.com/armadin/571d7673-ce4b-414c-b736-38297d1d2b8b/application?embed=true",
       "https://jobs.ashbyhq.com/armadin/8ddb9c3a-3031-42d4-ad68-adcc865e32cf/application?embed=true",
       "https://jobs.ashbyhq.com/armadin/a9a8c8e2-3b1b-43fc-811a-e54a2a5a8c2b"
+    ]
+  },
+  {
+    "name": "Armstrong World Industries",
+    "ats": "successfactors",
+    "identifier": "jobs.armstrong.com",
+    "domain": "https://jobs.armstrong.com",
+    "page": "https://jobs.armstrong.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.armstrong.com/job/Lancaster-Junior-Data-Analyst-Job-PA-17603/1456600300/?ats=successfactors"
     ]
   },
   {
@@ -8430,6 +8442,16 @@
       "https://jobs.ashbyhq.com/aurora-operations-inc/184a9c82-e6a2-4f8a-b288-f82ab2a53d2a",
       "https://jobs.ashbyhq.com/aurora-operations-inc/b04203d5-7e24-46e3-bbed-908b9ca8aa39",
       "https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e"
+    ]
+  },
+  {
+    "name": "austinsensing",
+    "ats": "ashby",
+    "identifier": "austinsensing",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/austinsensing",
+    "urls": [
+      "https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d"
     ]
   },
   {
@@ -13344,6 +13366,7 @@
       "https://joinbytedance.com/search/7713877957139810613",
       "https://joinbytedance.com/search/7714127041840908549",
       "https://joinbytedance.com/search/7714132455716948277",
+      "https://joinbytedance.com/search/7714139341548554501",
       "https://joinbytedance.com/search/7714218114375764277",
       "https://joinbytedance.com/search/7714376661236402485",
       "https://joinbytedance.com/search/7714804755531155717",
@@ -25426,6 +25449,16 @@
     "urls": []
   },
   {
+    "name": "fireflyspace",
+    "ats": "workday",
+    "identifier": "fireflyspace-firefly",
+    "domain": "https://fireflyspace.wd115.myworkdayjobs.com/Firefly",
+    "page": "https://fireflyspace.wd115.myworkdayjobs.com/wday/cxs/fireflyspace/Firefly/jobs",
+    "urls": [
+      "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491"
+    ]
+  },
+  {
     "name": "firemon",
     "ats": "lever",
     "identifier": "firemon",
@@ -29158,6 +29191,16 @@
     "urls": []
   },
   {
+    "name": "grvty",
+    "ats": "greenhouse",
+    "identifier": "grvty",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/grvty/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/grvty/jobs/4538647009"
+    ]
+  },
+  {
     "name": "gsk-us-earlytalent",
     "ats": "icims",
     "identifier": "gsk-us-earlytalent",
@@ -29702,7 +29745,8 @@
     "urls": [
       "https://job-boards.greenhouse.io/heartflowinc/jobs/6262467004",
       "https://job-boards.greenhouse.io/heartflowinc/jobs/6263395004",
-      "https://job-boards.greenhouse.io/heartflowinc/jobs/6279609004"
+      "https://job-boards.greenhouse.io/heartflowinc/jobs/6279609004",
+      "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004"
     ]
   },
   {
@@ -32475,6 +32519,16 @@
       "https://jobs.smartrecruiters.com/Intuitive/744000141577259",
       "https://jobs.smartrecruiters.com/Intuitive/744000141966694",
       "https://jobs.smartrecruiters.com/Intuitive/744000159218439"
+    ]
+  },
+  {
+    "name": "intuitivemachines",
+    "ats": "workday",
+    "identifier": "intuitivemachines-lanterisspace",
+    "domain": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace",
+    "page": "https://intuitivemachines.wd115.myworkdayjobs.com/wday/cxs/intuitivemachines/lanterisspace/jobs",
+    "urls": [
+      "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--Quality-Engineering---AI-Integration---Data-Analytics_R24590"
     ]
   },
   {
@@ -45779,6 +45833,7 @@
       "https://paypal.eightfold.ai/careers/job/274923558914?domain=paypal.com&8fold_id=274923558914",
       "https://paypal.eightfold.ai/careers/job/274923558924?domain=paypal.com&8fold_id=274923558924",
       "https://paypal.eightfold.ai/careers/job/274923558928?domain=paypal.com&8fold_id=274923558928",
+      "https://paypal.eightfold.ai/careers/job/274923558935",
       "https://paypal.eightfold.ai/careers/job/274923558937?domain=paypal.com&8fold_id=274923558937",
       "https://paypal.eightfold.ai/careers/job/274923558942?domain=paypal.com&8fold_id=274923558942",
       "https://paypal.eightfold.ai/careers/job/274923558944?domain=paypal.com&8fold_id=274923558944",
@@ -47368,6 +47423,7 @@
       "https://job-boards.greenhouse.io/purestorage/jobs/8419938",
       "https://job-boards.greenhouse.io/purestorage/jobs/8420466",
       "https://job-boards.greenhouse.io/purestorage/jobs/8420470",
+      "https://job-boards.greenhouse.io/purestorage/jobs/8442717",
       "https://job-boards.greenhouse.io/purestorage/jobs/8444445"
     ]
   },
@@ -48389,6 +48445,7 @@
       "https://recruiting2.ultipro.com/KIN1010KNGL/JobBoard/f915a6d0-9b98-4b5e-992b-83828a3d66d6/OpportunityDetail?opportunityId=f6072d74-9ed1-4eab-9525-8b0551691787",
       "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=7eb5c04b-2e0c-4485-a005-aacb831a23ba",
       "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=d159c041-eb0e-4505-913f-aa006818d620",
+      "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=dc55a112-5c5a-45ca-aad6-945833ab4143",
       "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef",
       "https://recruiting2.ultipro.com/aud1001audv/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=00243c22-9228-4aab-8146-9699c52b1fa0",
       "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=f8490955-c876-418d-9722-254f4c7306d9",
@@ -52709,6 +52766,28 @@
       "https://slihrms.wd3.myworkdayjobs.com/careers/job/USFLTallahassee3522-Thomasville-Rd/Software-Developer_R-167152",
       "https://slihrms.wd3.myworkdayjobs.com/careers/job/USGAAtlanta2018-Powers-Ferry-Rd/Water-Infrastructure-Engineering-Intern---Summer-2027_R-163480-1",
       "https://slihrms.wd3.myworkdayjobs.com/careers/job/USNVHenderson/Water-Infrastructure-Engineering-Intern---Summer-2027_R-160500-2"
+    ]
+  },
+  {
+    "name": "smartsheetjobads",
+    "ats": "greenhouse",
+    "identifier": "smartsheetjobads",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/smartsheetjobads/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
+      "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665",
+      "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"
+    ]
+  },
+  {
+    "name": "smartsheetur",
+    "ats": "greenhouse",
+    "identifier": "smartsheetur",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/smartsheetur/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811"
     ]
   },
   {
@@ -58165,7 +58244,8 @@
       "https://job-boards.greenhouse.io/trace3/jobs/8386882",
       "https://job-boards.greenhouse.io/trace3/jobs/8439954",
       "https://job-boards.greenhouse.io/trace3/jobs/8440022",
-      "https://job-boards.greenhouse.io/trace3/jobs/8444460?gh_jid=8444460"
+      "https://job-boards.greenhouse.io/trace3/jobs/8444460?gh_jid=8444460",
+      "https://job-boards.greenhouse.io/trace3/jobs/8460690"
     ]
   },
   {
@@ -60055,7 +60135,8 @@
       "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163377969",
       "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164849220",
       "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165077790",
-      "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229"
+      "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229",
+      "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165849499"
     ]
   },
   {
