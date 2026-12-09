@@ -4563,6 +4563,13 @@
       "https://amazon.jobs/en/jobs/10621544",
       "https://amazon.jobs/en/jobs/10621963",
       "https://amazon.jobs/en/jobs/10622064",
+      "https://amazon.jobs/en/jobs/10622148/software-engineering-intern",
+      "https://amazon.jobs/en/jobs/10622149/software-engineering-intern",
+      "https://amazon.jobs/en/jobs/10622150/software-engineering-intern",
+      "https://amazon.jobs/en/jobs/10622151/software-engineering-intern",
+      "https://amazon.jobs/en/jobs/10622152/software-engineering-intern",
+      "https://amazon.jobs/en/jobs/10622153/software-engineering-intern",
+      "https://amazon.jobs/en/jobs/10622155/software-engineering-intern",
       "https://amazon.jobs/en/jobs/10622182",
       "https://amazon.jobs/en/jobs/10622196",
       "https://amazon.jobs/en/jobs/10622197",
@@ -4929,6 +4936,16 @@
       "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017276",
       "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017301",
       "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017682"
+    ]
+  },
+  {
+    "name": "american-housing",
+    "ats": "ashby",
+    "identifier": "american-housing",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/american-housing",
+    "urls": [
+      "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b"
     ]
   },
   {
@@ -7453,6 +7470,7 @@
       "https://apply.workable.com/falcomm/j/41F139E6F7/apply",
       "https://apply.workable.com/falcomm/j/64D0E86EFE",
       "https://apply.workable.com/falcomm/j/64D0E86EFE/apply",
+      "https://apply.workable.com/geoprobe/j/C17B5D6E69",
       "https://apply.workable.com/j/007CBE9F1D",
       "https://apply.workable.com/j/2FB6A93BF6",
       "https://apply.workable.com/j/36B8626D97",
@@ -7473,7 +7491,8 @@
       "https://apply.workable.com/prolucid-technologies/j/DBA98070BB/apply",
       "https://apply.workable.com/prosync/j/6ECFBED6E7/apply",
       "https://apply.workable.com/raveaerospace/j/0BCE5B00A6",
-      "https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply"
+      "https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply",
+      "https://apply.workable.com/thorlabs/j/B8F04DB426/apply"
     ]
   },
   {
@@ -16861,6 +16880,7 @@
     "page": "",
     "urls": [
       "https://careers.hpe.com/us/en/job/1217876",
+      "https://careers.hpe.com/us/en/job/1218395",
       "https://careers.hpe.com/us/en/job/1218679"
     ]
   },
@@ -22527,6 +22547,16 @@
     "urls": []
   },
   {
+    "name": "dodmg",
+    "ats": "lever",
+    "identifier": "dodmg",
+    "domain": "https://jobs.lever.co",
+    "page": "https://api.lever.co/v0/postings/dodmg?mode=json",
+    "urls": [
+      "https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4"
+    ]
+  },
+  {
     "name": "Dominion Energy",
     "ats": "successfactors",
     "identifier": "careers.dominionenergy.com",
@@ -23888,6 +23918,16 @@
       "https://jobs.entergy.com/job/New-Orleans-Student-Intern-AI-Developer-Spring-2027-Loui/1430299700/?ats=successfactors",
       "https://jobs.entergy.com/job/New-Orleans-Student-Intern-AI-Summer-2027-Loui/1430182400/?ats=successfactors",
       "https://jobs.entergy.com/job/The-Woodlands-Data-Engineer-I-SR-Texa/1449560600/"
+    ]
+  },
+  {
+    "name": "enterpriseplatform.dell.com",
+    "ats": "none",
+    "identifier": "enterpriseplatform.dell.com",
+    "domain": "https://enterpriseplatform.dell.com",
+    "page": "",
+    "urls": [
+      "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/297772"
     ]
   },
   {
@@ -36230,6 +36270,7 @@
       "https://jobs.l3harris.com/job/Melbourne-Associate,-Software-Engineer-1-FL-32934/1422829700/?ats=successfactors",
       "https://jobs.l3harris.com/job/Melbourne-Engineering-Leadership-Development-Program-Software-Engineer-%28Various-Locations%29-FL-32919/1426639500/",
       "https://jobs.l3harris.com/job/Melbourne-Intern,-Software-Engineer-FL-32904/1433003500/?ats=successfactors",
+      "https://jobs.l3harris.com/job/Melbourne-Intern,-SoftwareCloud-Engineer-FL-32919/1456927300/?ats=successfactors",
       "https://jobs.l3harris.com/job/Melbourne-Intern-C,-Software-Engineer-FL-32919/1422807400/?ats=successfactors",
       "https://jobs.l3harris.com/job/Melbourne-Scientist%2C-Systems-Engineering-FL-32919/1442025300/",
       "https://jobs.l3harris.com/job/Melbourne-Software-Engineer-Intern-FL-32919/1453684500/",
@@ -36953,7 +36994,8 @@
       "https://jobs.smartrecruiters.com/LinkedIn3/744000163694854",
       "https://jobs.smartrecruiters.com/LinkedIn3/744000164480416",
       "https://jobs.smartrecruiters.com/LinkedIn3/744000164722739",
-      "https://jobs.smartrecruiters.com/LinkedIn3/744000165810835"
+      "https://jobs.smartrecruiters.com/LinkedIn3/744000165810835",
+      "https://jobs.smartrecruiters.com/LinkedIn3/744000166069249"
     ]
   },
   {
@@ -39833,7 +39875,8 @@
       "https://job-boards.greenhouse.io/mercury/jobs/6101145004",
       "https://job-boards.greenhouse.io/mercury/jobs/6150432004",
       "https://job-boards.greenhouse.io/mercury/jobs/6233238004",
-      "https://job-boards.greenhouse.io/mercury/jobs/6233910004"
+      "https://job-boards.greenhouse.io/mercury/jobs/6233910004",
+      "https://job-boards.greenhouse.io/mercury/jobs/6284031004"
     ]
   },
   {
@@ -46082,6 +46125,16 @@
     ]
   },
   {
+    "name": "pathward",
+    "ats": "greenhouse",
+    "identifier": "pathward",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/pathward/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/pathward/jobs/6275418004"
+    ]
+  },
+  {
     "name": "patientpoint",
     "ats": "greenhouse",
     "identifier": "patientpoint",
@@ -48358,6 +48411,16 @@
     "urls": []
   },
   {
+    "name": "quantumspacellc",
+    "ats": "greenhouse",
+    "identifier": "quantumspacellc",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/quantumspacellc/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009"
+    ]
+  },
+  {
     "name": "QuantumWorkplace",
     "ats": "lever",
     "identifier": "QuantumWorkplace",
@@ -48842,6 +48905,7 @@
       "https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=bc026cd3-5093-4037-b912-3e21fda2728a",
       "https://recruiting.ultipro.com/TCO1001TCOM/JobBoard/74e57e92-4355-44d7-8471-3c6eecfda9ef/OpportunityDetail?opportunityId=e8df2c4d-5bfd-4b2c-9dc2-d1f4713497f5",
       "https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=12e9e7e7-6a68-4e25-b4ca-f8da4542e4d0",
+      "https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5",
       "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=6e9432db-e1de-4103-b8dd-5bfd57365e4d",
       "https://recruiting.ultipro.com/afl1002/JobBoard/d535bad2-e3ea-c8c8-2fb2-63621892e293/OpportunityDetail?opportunityId=f8bbce67-bdc3-4356-8e17-d3b6b4e71a80",
       "https://recruiting.ultipro.com/ame1095achm/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f4a85f67-8ec0-4763-89e3-64742aaf23e0",
@@ -48861,6 +48925,7 @@
       "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=7eb5c04b-2e0c-4485-a005-aacb831a23ba",
       "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=d159c041-eb0e-4505-913f-aa006818d620",
       "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=dc55a112-5c5a-45ca-aad6-945833ab4143",
+      "https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338",
       "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef",
       "https://recruiting2.ultipro.com/aud1001audv/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=00243c22-9228-4aab-8146-9699c52b1fa0",
       "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=f8490955-c876-418d-9722-254f4c7306d9",
@@ -51894,6 +51959,7 @@
     "page": "https://api.ashbyhq.com/posting-api/job-board/scout-ai",
     "urls": [
       "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
+      "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292",
       "https://jobs.ashbyhq.com/scout-ai/762dce86-f01a-4ba2-9ea8-518a493a8763",
       "https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897/application?embed=true",
       "https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true",
@@ -56556,6 +56622,8 @@
       "https://www.tesla.com/careers/search/job/289796",
       "https://www.tesla.com/careers/search/job/290756",
       "https://www.tesla.com/careers/search/job/291570",
+      "https://www.tesla.com/careers/search/job/291573",
+      "https://www.tesla.com/careers/search/job/291577",
       "https://www.tesla.com/careers/search/job/291706",
       "https://www.tesla.com/careers/search/job/291767",
       "https://www.tesla.com/careers/search/job/291830"
@@ -61006,6 +61074,7 @@
       "https://careers.viasat.com/jobs/10809?icims=1",
       "https://careers.viasat.com/jobs/10907?icims=1",
       "https://careers.viasat.com/jobs/11402?icims=1",
+      "https://careers.viasat.com/jobs/12557?icims=1&lang=en-us",
       "https://careers.viasat.com/jobs/6032?icims=1",
       "https://careers.viasat.com/jobs/6457?icims=1",
       "https://careers.viasat.com/jobs/6460?icims=1",
