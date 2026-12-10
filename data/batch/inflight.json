@@ -1,1 +1,93 @@
-[]
+[
+  {
+    "name": "batches/1s33e7j0sqwlha3y7mxe7qv1omjguz2atk1s",
+    "submittedAt": "2026-12-10T04:55:45.829Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Tools for Humanity",
+        "role": "Software Engineering Fellow",
+        "link": "https://jobs.ashbyhq.com/Tools%20for%20Humanity/5e076db5-ef04-46d2-a586-dc7675485808",
+        "location": "San Francisco, CA"
+      },
+      {
+        "company": "Schneider Electric",
+        "role": "Firmware/Software Engineer Intern",
+        "link": "https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us",
+        "location": "Cedar Rapids, IA"
+      },
+      {
+        "company": "Jobs.jobvite.com",
+        "role": "Software Engineering Intern",
+        "link": "https://jobs.jobvite.com/nlight/job/ozLbBfwQ",
+        "location": "Camas, WA"
+      },
+      {
+        "company": "Jobs.jobvite.com",
+        "role": "Software Engineer Intern",
+        "link": "https://jobs.jobvite.com/nlight/job/ozLbBfwQ?nl=1&nl=1&fr=false",
+        "location": "Camas, WA"
+      },
+      {
+        "company": "M.C. Dean",
+        "role": "Software Engineer Intern",
+        "link": "https://careers.mcdean.com/jobs/35389?icims=1&lang=en-us",
+        "location": "Tysons, VA"
+      },
+      {
+        "company": "DFX5",
+        "role": "AI Engineer Intern",
+        "link": "https://dfx5hq.bamboohr.com/careers/67",
+        "location": "Toronto, Canada"
+      },
+      {
+        "company": "Systems Planning and Analysis",
+        "role": "Full Stack AI Developer Intern",
+        "link": "https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us",
+        "location": "Alexandria, VA"
+      },
+      {
+        "company": "Spacex",
+        "role": "AI Software Engineer (Starship Launch Engineering)",
+        "link": "https://boards.greenhouse.io/spacex/jobs/8979474002?gh_jid=8979474002",
+        "location": "Starbase, TX"
+      },
+      {
+        "company": "Sinclair",
+        "role": "Associate Engineer - Software Development",
+        "link": "https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757",
+        "location": "Seattle, WA"
+      },
+      {
+        "company": "Standard Aero",
+        "role": "Data Analyst Intern",
+        "link": "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361",
+        "location": "Winnipeg, MB, Canada"
+      },
+      {
+        "company": "Stifel",
+        "role": "Data Analyst Intern - Summer 2027",
+        "link": "https://stifel.jibeapply.com/jobs/11510?icims=1&lang=en-us",
+        "location": "St. Louis, MO"
+      },
+      {
+        "company": "TikTok",
+        "role": "Data Analyst Intern",
+        "link": "https://lifeattiktok.com/search/7717337783493085493",
+        "location": "London, UK"
+      },
+      {
+        "company": "TikTok",
+        "role": "Data Analyst Intern",
+        "link": "https://lifeattiktok.com/search/7717336838855198981",
+        "location": "London, UK"
+      },
+      {
+        "company": "Oracle",
+        "role": "Application Software Engineer 1",
+        "link": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466",
+        "location": "United States"
+      }
+    ]
+  }
+]
