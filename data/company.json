@@ -7563,6 +7563,7 @@
       "https://apply.workable.com/falcomm/j/64D0E86EFE",
       "https://apply.workable.com/falcomm/j/64D0E86EFE/apply",
       "https://apply.workable.com/geoprobe/j/C17B5D6E69",
+      "https://apply.workable.com/hirehawk/j/75F5135280",
       "https://apply.workable.com/j/007CBE9F1D",
       "https://apply.workable.com/j/2FB6A93BF6",
       "https://apply.workable.com/j/36B8626D97",
@@ -7577,6 +7578,7 @@
       "https://apply.workable.com/j/AB9A181560",
       "https://apply.workable.com/j/CA15908E0A",
       "https://apply.workable.com/j/E81C7F7D3B",
+      "https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply",
       "https://apply.workable.com/neurohire-dot-a-i/j/59974A3466",
       "https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE",
       "https://apply.workable.com/persimmons-ai/j/E8AF3CDFB3",
@@ -22413,6 +22415,16 @@
     ]
   },
   {
+    "name": "DFX5",
+    "ats": "bamboohr",
+    "identifier": "dfx5hq",
+    "domain": "https://dfx5hq.bamboohr.com",
+    "page": "https://dfx5hq.bamboohr.com/careers/list",
+    "urls": [
+      "https://dfx5hq.bamboohr.com/careers/67"
+    ]
+  },
+  {
     "name": "dickssportinggoods",
     "ats": "workday",
     "identifier": "dickssportinggoods-dsg",
@@ -32749,6 +32761,7 @@
       "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/CAD-EDA-Tools-Software-Engineer_JR0288234-1",
       "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-PhD-Intern_JR0286730",
       "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/Software-Application-Development-Engineer_JR0288523",
+      "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887",
       "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1",
       "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/System-Technology---Research-Engineer--PhD-Intern-_JR0286791",
       "https://intel.wd1.myworkdayjobs.com/external/job/Costa-Rica-San-Jose/AI-Software-Engineering-Undergraduate-Intern_JR0287583",
@@ -33155,6 +33168,7 @@
     "domain": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace",
     "page": "https://intuitivemachines.wd115.myworkdayjobs.com/wday/cxs/intuitivemachines/lanterisspace/jobs",
     "urls": [
+      "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Intern--300-Flight-Software-Engineering_R24632",
       "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Palo-Alto-CA/Software-Systems-Engineer_R24479",
       "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--Quality-Engineering---AI-Integration---Data-Analytics_R24590"
     ]
@@ -35016,6 +35030,8 @@
       "https://jobs.jobvite.com/mckinstry/job/oVobBfwP",
       "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/metropolitantransportationauthority/job/oOvWAfwz?nl=1&nl=1&fr=false",
+      "https://jobs.jobvite.com/nlight/job/ozLbBfwQ",
+      "https://jobs.jobvite.com/nlight/job/ozLbBfwQ?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/src-inc/job/o8lHAfwu",
       "https://jobs.jobvite.com/tylertech/job/oAVOAfwD?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/tylertech/job/oKQJAfwD?nl=1&nl=1&fr=false",
@@ -39251,6 +39267,16 @@
     "page": "https://api.rippling.com/platform/api/ats/v1/board/lyte/jobs",
     "urls": [
       "https://ats.rippling.com/lyte/jobs/13e9e743-b6bd-4e76-a4ce-27d4dc61c73e"
+    ]
+  },
+  {
+    "name": "M.C. Dean",
+    "ats": "icims",
+    "identifier": "careers.mcdean.com",
+    "domain": "https://careers.mcdean.com",
+    "page": "https://careers.mcdean.com/api/jobs",
+    "urls": [
+      "https://careers.mcdean.com/jobs/35389?icims=1&lang=en-us"
     ]
   },
   {
@@ -45811,6 +45837,7 @@
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350821",
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351046",
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351107",
+      "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466",
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351570",
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351571",
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351572",
@@ -45858,6 +45885,14 @@
     "identifier": "oscar",
     "domain": "https://oscarhealth.com",
     "page": "https://boards-api.greenhouse.io/v1/boards/oscar/jobs",
+    "urls": []
+  },
+  {
+    "name": "oscarhealth",
+    "ats": "greenhouse",
+    "identifier": "oscarhealth",
+    "domain": "https://oscarhealth.com",
+    "page": "https://boards-api.greenhouse.io/v1/boards/oscarhealth/jobs",
     "urls": [
       "https://oscarhealth.com/careers/jobs?gh_jid=8407472"
     ]
@@ -46927,7 +46962,7 @@
     "name": "peakenergy",
     "ats": "greenhouse",
     "identifier": "peakenergy",
-    "domain": "https://peakenergy.com",
+    "domain": "https://job-boards.greenhouse.io",
     "page": "https://boards-api.greenhouse.io/v1/boards/peakenergy/jobs",
     "urls": [
       "https://job-boards.greenhouse.io/peakenergy/jobs/5322141007",
@@ -52351,6 +52386,16 @@
     "urls": []
   },
   {
+    "name": "Schneider Electric",
+    "ats": "icims",
+    "identifier": "se.jibeapply.com",
+    "domain": "https://se.jibeapply.com",
+    "page": "https://se.jibeapply.com/api/jobs",
+    "urls": [
+      "https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us"
+    ]
+  },
+  {
     "name": "schonfeld",
     "ats": "greenhouse",
     "identifier": "schonfeld",
@@ -53660,6 +53705,16 @@
       "https://simventions.jibeapply.com/jobs/1665?icims=1",
       "https://simventions.jibeapply.com/jobs/1737?icims=1",
       "https://simventions.jibeapply.com/jobs/1769?icims=1"
+    ]
+  },
+  {
+    "name": "Sinclair Broadcast Group",
+    "ats": "oraclecloud",
+    "identifier": "edyy.fa.us2.oraclecloud.com",
+    "domain": "https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job",
+    "page": "https://edyy.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_2002%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757"
     ]
   },
   {
@@ -55019,7 +55074,8 @@
       "https://boards.greenhouse.io/spacex/jobs/8973368002?gh_jid=8973368002",
       "https://boards.greenhouse.io/spacex/jobs/8974631002?gh_jid=8974631002",
       "https://boards.greenhouse.io/spacex/jobs/8975108002?gh_jid=8975108002",
-      "https://boards.greenhouse.io/spacex/jobs/8976476002?gh_jid=8976476002"
+      "https://boards.greenhouse.io/spacex/jobs/8976476002?gh_jid=8976476002",
+      "https://boards.greenhouse.io/spacex/jobs/8979474002?gh_jid=8979474002"
     ]
   },
   {
@@ -55445,6 +55501,7 @@
       "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10132",
       "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10241",
       "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10282",
+      "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361",
       "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10922"
     ]
   },
@@ -55864,6 +55921,16 @@
       "https://careers-stifel.icims.com/jobs/11510/data-analyst-intern---summer-2027/job",
       "https://careers-stifel.icims.com/jobs/9794/cloud-engineer/job",
       "https://careers-stifel.icims.com/jobs/9795/cloud-security-engineer/job"
+    ]
+  },
+  {
+    "name": "Stifel",
+    "ats": "icims",
+    "identifier": "stifel.jibeapply.com",
+    "domain": "https://stifel.jibeapply.com",
+    "page": "https://stifel.jibeapply.com/api/jobs",
+    "urls": [
+      "https://stifel.jibeapply.com/jobs/11510?icims=1&lang=en-us"
     ]
   },
   {
@@ -56718,6 +56785,16 @@
     "page": "https://boards-api.greenhouse.io/v1/boards/syskahennessy/jobs",
     "urls": [
       "https://job-boards.greenhouse.io/syskahennessy/jobs/8177938"
+    ]
+  },
+  {
+    "name": "Systems Planning and Analysis",
+    "ats": "icims",
+    "identifier": "spa.jibeapply.com",
+    "domain": "https://spa.jibeapply.com",
+    "page": "https://spa.jibeapply.com/api/jobs",
+    "urls": [
+      "https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us"
     ]
   },
   {
@@ -59062,7 +59139,9 @@
       "https://lifeattiktok.com/search/7712474642816764213",
       "https://lifeattiktok.com/search/7714180602812221701",
       "https://lifeattiktok.com/search/7714527106076543285",
-      "https://lifeattiktok.com/search/7715583830782019893"
+      "https://lifeattiktok.com/search/7715583830782019893",
+      "https://lifeattiktok.com/search/7717336838855198981",
+      "https://lifeattiktok.com/search/7717337783493085493"
     ]
   },
   {
@@ -59218,6 +59297,16 @@
     "domain": "https://jobs.ashbyhq.com",
     "page": "https://api.ashbyhq.com/posting-api/job-board/tonal",
     "urls": []
+  },
+  {
+    "name": "Tools%20for%20Humanity",
+    "ats": "ashby",
+    "identifier": "Tools%20for%20Humanity",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/Tools%20for%20Humanity",
+    "urls": [
+      "https://jobs.ashbyhq.com/Tools%20for%20Humanity/5e076db5-ef04-46d2-a586-dc7675485808"
+    ]
   },
   {
     "name": "torcrobotics",
