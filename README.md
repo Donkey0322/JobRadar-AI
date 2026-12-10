@@ -795,7 +795,7 @@ Each category page shows up to 300 of the latest opportunities.
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-10T04:59:05.584Z</code>
+      🕒 Last updated <code>2026-12-10T14:25:40.657Z</code>
     </span>
   </p>
 </div>
