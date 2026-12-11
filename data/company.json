@@ -17617,6 +17617,16 @@
     "urls": []
   },
   {
+    "name": "careers.mantech.com",
+    "ats": "none",
+    "identifier": "careers.mantech.com",
+    "domain": "https://careers.mantech.com",
+    "page": "",
+    "urls": [
+      "https://careers.mantech.com/en_US/careers/JobDetail/Junior-Data-Analyst/67459"
+    ]
+  },
+  {
     "name": "careers.medpace.com",
     "ats": "none",
     "identifier": "careers.medpace.com",
@@ -59546,6 +59556,7 @@
       "https://lifeattiktok.com/search/7714180602812221701",
       "https://lifeattiktok.com/search/7714527106076543285",
       "https://lifeattiktok.com/search/7715583830782019893",
+      "https://lifeattiktok.com/search/7716921021072296245",
       "https://lifeattiktok.com/search/7717336838855198981",
       "https://lifeattiktok.com/search/7717337783493085493"
     ]
@@ -60972,6 +60983,16 @@
       "https://jobs.ulalaunch.com/job/IT-Systems-Engineer-TM/1447723400/",
       "https://jobs.ulalaunch.com/job/Pueblo-Systems-Test-Engineer-1-CO-81001/1436247500/",
       "https://jobs.ulalaunch.com/job/Pueblo-Systems-Test-Engineer-1-CO-81001/1453418900/"
+    ]
+  },
+  {
+    "name": "unitededucators",
+    "ats": "greenhouse",
+    "identifier": "unitededucators",
+    "domain": "https://www.ue.org",
+    "page": "https://boards-api.greenhouse.io/v1/boards/unitededucators/jobs",
+    "urls": [
+      "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5323026007"
     ]
   },
   {
@@ -63677,6 +63698,16 @@
       "https://wing.com/careers/8872477002?gh_jid=8872477002",
       "https://wing.com/careers/8872479002?gh_jid=8872479002",
       "https://wing.com/careers/8872482002?gh_jid=8872482002"
+    ]
+  },
+  {
+    "name": "winklevosscapital",
+    "ats": "ashby",
+    "identifier": "winklevosscapital",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/winklevosscapital",
+    "urls": [
+      "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28"
     ]
   },
   {
