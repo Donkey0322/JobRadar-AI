@@ -1,1 +1,40 @@
-[]
+[
+  {
+    "name": "batches/lzd84jkgkgfdsrgvjl37axa0hc3tul0s5mk2",
+    "submittedAt": "2026-12-11T06:59:26.297Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Winklevoss Capital",
+        "role": "Software Engineering Intern",
+        "link": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28",
+        "location": "New York, NY"
+      },
+      {
+        "company": "United Educators",
+        "role": "Data Scientist Intern",
+        "link": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5323026007",
+        "location": "Bethesda, MD"
+      },
+      {
+        "company": "ManTech",
+        "role": "Junior Data Analyst 🇺🇸",
+        "link": "https://careers.mantech.com/en_US/careers/JobDetail/Junior-Data-Analyst/67459",
+        "location": "Remote"
+      }
+    ]
+  },
+  {
+    "name": "batches/b8nahxtva1ifted1g8dkk73eqpw4qu5ohjqz",
+    "submittedAt": "2026-12-11T06:59:29.852Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "TikTok",
+        "role": "Machine Learning Engineer Intern, Global Monetization Product and Technology",
+        "link": "https://lifeattiktok.com/search/7716921021072296245",
+        "location": "San Jose, CA"
+      }
+    ]
+  }
+]
