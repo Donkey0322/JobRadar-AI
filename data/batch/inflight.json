@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "name": "batches/4qz1oj9c35zoyns3la15xkq3681c73wzem0s",
+    "submittedAt": "2026-12-12T12:00:02.213Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Newmark Group",
+        "role": "Real Estate Data Analyst Intern",
+        "link": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250889",
+        "location": "London, UK"
+      }
+    ]
+  }
+]
