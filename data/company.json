@@ -9227,6 +9227,16 @@
     ]
   },
   {
+    "name": "AZGROUPPROD",
+    "ats": "successfactors",
+    "identifier": "internal-careers.allianz.com",
+    "domain": "https://internal-careers.allianz.com",
+    "page": "https://internal-careers.allianz.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors"
+    ]
+  },
+  {
     "name": "babelstreet",
     "ats": "greenhouse",
     "identifier": "babelstreet",
@@ -22182,6 +22192,16 @@
     ]
   },
   {
+    "name": "Dana Incorporated",
+    "ats": "successfactors",
+    "identifier": "jobs.dana.com",
+    "domain": "https://jobs.dana.com",
+    "page": "https://jobs.dana.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.dana.com/job/Boucherville-Electrical-Design-and-Embedded-Software-Engineering-Intern-Queb-Canada/1444676400/?ats=successfactors"
+    ]
+  },
+  {
     "name": "danaher",
     "ats": "workday",
     "identifier": "danaher-danaherjobs",
@@ -22243,6 +22263,16 @@
       "https://job-boards.greenhouse.io/darkwolfsolutions/jobs/8199769003",
       "https://job-boards.greenhouse.io/darkwolfsolutions/jobs/8200827003",
       "https://job-boards.greenhouse.io/darkwolfsolutions/jobs/8231716003"
+    ]
+  },
+  {
+    "name": "Data Theorem",
+    "ats": "jazzhr",
+    "identifier": "datatheorem.applytojob.com",
+    "domain": "https://datatheorem.applytojob.com",
+    "page": "https://datatheorem.applytojob.com/apply/jobs",
+    "urls": [
+      "https://datatheorem.applytojob.com/apply/QzuL5nyiT2/Associate-Application-Security-Analyst-ISO"
     ]
   },
   {
@@ -23114,6 +23144,21 @@
       "https://dmainc.wd5.myworkdayjobs.com/dma/job/Fort-Wayne-IN/Data-Engineer_REQ779",
       "https://dmainc.wd5.myworkdayjobs.com/dma/job/Fort-Wayne-IN/Software-Engineer_REQ568",
       "https://dmainc.wd5.myworkdayjobs.com/dma/job/Fort-Wayne-IN/Software-QA-Engineer_REQ678-1"
+    ]
+  },
+  {
+    "name": "dmcengineering_campus",
+    "ats": "greenhouse",
+    "identifier": "dmcengineering_campus",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/dmcengineering_campus/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008",
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008",
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008",
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008",
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509055008",
+      "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008"
     ]
   },
   {
@@ -44243,6 +44288,16 @@
     ]
   },
   {
+    "name": "Newmark",
+    "ats": "oraclecloud",
+    "identifier": "hdow.fa.us6.oraclecloud.com",
+    "domain": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job",
+    "page": "https://hdow.fa.us6.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1001%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250889"
+    ]
+  },
+  {
     "name": "newrez",
     "ats": "workday",
     "identifier": "newrez-nrz",
@@ -47363,6 +47418,16 @@
     "urls": [
       "https://jobs.ashbyhq.com/parspec/0a897c21-0df7-40ba-85f2-694bf6678504",
       "https://jobs.ashbyhq.com/parspec/33854703-7d89-4bf1-9a08-9555f22cd21b"
+    ]
+  },
+  {
+    "name": "passivelogic.teamtailor.com",
+    "ats": "none",
+    "identifier": "passivelogic.teamtailor.com",
+    "domain": "https://passivelogic.teamtailor.com",
+    "page": "",
+    "urls": [
+      "https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product?ats=teamtailor"
     ]
   },
   {
@@ -55296,6 +55361,17 @@
       "https://spacedynamicslaboratory.applytojob.com/apply/kExXacaEt3",
       "https://spacedynamicslaboratory.applytojob.com/apply/lyGLfHnIwb",
       "https://spacedynamicslaboratory.applytojob.com/apply/qi2jNoCwKX"
+    ]
+  },
+  {
+    "name": "spacekinetic",
+    "ats": "greenhouse",
+    "identifier": "spacekinetic",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/spacekinetic/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008",
+      "https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008"
     ]
   },
   {
@@ -65230,6 +65306,16 @@
       "https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08",
       "https://jobs.lever.co/zoox/ea3fbfaf-588b-434a-9a5a-c61edc731a40",
       "https://jobs.lever.co/zoox/fe41af48-f0ec-46ec-b840-00f9d9f872de"
+    ]
+  },
+  {
+    "name": "Zotec Partners",
+    "ats": "jazzhr",
+    "identifier": "zotecpartners.applytojob.com",
+    "domain": "https://zotecpartners.applytojob.com",
+    "page": "https://zotecpartners.applytojob.com/apply/jobs",
+    "urls": [
+      "https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I"
     ]
   },
   {
