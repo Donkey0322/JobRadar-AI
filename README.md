@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/AI%20Parsed-google%20%2F%20gemini--2.5--flash-blue" />
   <img src="https://img.shields.io/badge/Countries-USA-green" />
-  <img src="https://img.shields.io/badge/Updated-2026--12--14-orange" />
+  <img src="https://img.shields.io/badge/Updated-2026--12--15-orange" />
   <img src="https://img.shields.io/badge/License-MIT-yellow" />
 </p>
 
@@ -89,7 +89,7 @@
 
 Each category page shows up to 300 of the latest opportunities.
 
-- [2027 Summer Intern](./job-postings/summer-intern.md) — 2,550 opportunities
+- [2027 Summer Intern](./job-postings/summer-intern.md) — 2,549 opportunities
 - [Off Season Intern](./job-postings/off-season-intern.md) — 2,024 opportunities
 - [Entry Level](./job-postings/entry-level.md) — 4,224 opportunities
 
@@ -322,7 +322,7 @@ Each category page shows up to 300 of the latest opportunities.
     </tr>
   </tbody>
 </table>
-<p><sub>Showing 30 of 2,550 opportunities in this section.</sub></p>
+<p><sub>Showing 30 of 2,549 opportunities in this section.</sub></p>
 
 ### Off Season Intern
 
@@ -795,7 +795,7 @@ Each category page shows up to 300 of the latest opportunities.
     <span style="color:#374151;">
       📦 Generated from <code>opportunities.ndjson</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-14T04:51:44.539Z</code>
+      🕒 Last updated <code>2026-12-15T03:32:03.545Z</code>
     </span>
   </p>
 </div>
