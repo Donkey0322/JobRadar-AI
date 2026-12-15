@@ -1,1 +1,2137 @@
-[]
+[
+  {
+    "name": "batches/41cpcouxj1citsmh979ztbo8xzyb0ysrp070",
+    "submittedAt": "2026-12-15T20:02:09.025Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Adyen",
+        "role": "Java Software Engineer - Payments",
+        "link": "https://job-boards.greenhouse.io/adyen/jobs/7369512",
+        "location": "Amsterdam",
+        "country": "Unsure"
+      },
+      {
+        "company": "Agile-defense",
+        "role": "Data Engineer (Various Locations)",
+        "link": "https://jobs.lever.co/agile-defense/3afa7fe3-4fde-4e8b-b9c3-81b7c0565669",
+        "location": "Omaha, NE",
+        "country": "Unsure"
+      },
+      {
+        "company": "Airspace-intelligence.com",
+        "role": "Software Engineer Intern (Summer '27)",
+        "link": "https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018",
+        "location": "Boston, US",
+        "country": "Unsure"
+      },
+      {
+        "company": "Akamai",
+        "role": "Software Engineer",
+        "link": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505",
+        "location": "United States",
+        "country": "Unsure"
+      },
+      {
+        "company": "Akamai",
+        "role": "Software Engineer",
+        "link": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4756",
+        "location": "India",
+        "country": "Unsure"
+      },
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer (open-source)",
+        "link": "https://amazon.jobs/en/jobs/10442033",
+        "location": "IE, D, Dublin",
+        "country": "Unsure"
+      },
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer - 2026",
+        "link": "https://amazon.jobs/en/jobs/10477396",
+        "location": "DE, BE, Berlin",
+        "country": "Unsure"
+      },
+      {
+        "company": "Amazon",
+        "role": "Critical Infrastructure Engineer Intern, Fielding Engineering",
+        "link": "https://amazon.jobs/en/jobs/10616252",
+        "location": "ID, Jakarta",
+        "country": "Unsure"
+      },
+      {
+        "company": "Amazon",
+        "role": "Sr AI Strategist, Frontier Services, Quick Deployment Engineering",
+        "link": "https://amazon.jobs/en/jobs/10630181",
+        "location": "US, WA, Seattle",
+        "country": "Unsure"
+      },
+      {
+        "company": "Amazon",
+        "role": "Systems Development Engineer, AI/ML Amazon Dedicated Cloud",
+        "link": "https://amazon.jobs/en/jobs/10452965",
+        "location": "US, MD, Jessup",
+        "country": "Unsure"
+      },
+      {
+        "company": "Amazon",
+        "role": "Systems Development Engineer, AI/ML Amazon Dedicated Cloud",
+        "link": "https://amazon.jobs/en/jobs/10499158",
+        "location": "US, VA, Herndon",
+        "country": "Unsure"
+      },
+      {
+        "company": "Amazon",
+        "role": "Data Center Chief Engineer",
+        "link": "https://amazon.jobs/en/jobs/10584075",
+        "location": "US, OR, Boardman",
+        "country": "Unsure"
+      },
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer, AI/ML",
+        "link": "https://amazon.jobs/en/jobs/10630095",
+        "location": "US, NJ, Newark",
+        "country": "Unsure"
+      },
+      {
+        "company": "Amazon",
+        "role": "System Integration & Test Engineer, Amazon Leo for Government (ALG), SEIT | MFG",
+        "link": "https://amazon.jobs/en/jobs/10510091",
+        "location": "US, CA, Northridge",
+        "country": "Unsure"
+      },
+      {
+        "company": "Amazon",
+        "role": "System Development Engineer, Astra ADC",
+        "link": "https://amazon.jobs/en/jobs/10551907",
+        "location": "US, VA, Arlington",
+        "country": "Unsure"
+      },
+      {
+        "company": "American Express",
+        "role": "Data Engineer I",
+        "link": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016777",
+        "location": "Gurugram, HR, India",
+        "country": "Unsure"
+      },
+      {
+        "company": "Anduril Industries",
+        "role": "Chief Engineer, Radar Systems",
+        "link": "https://boards.greenhouse.io/andurilindustries/jobs/5327440007?gh_jid=5327440007",
+        "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+        "country": "Unsure"
+      },
+      {
+        "company": "Anduril Industries",
+        "role": "Software Engineer, Radar",
+        "link": "https://boards.greenhouse.io/andurilindustries/jobs/5327747007?gh_jid=5327747007",
+        "location": "Broomfield, Colorado, United States; Fort Collins, Colorado, United States",
+        "country": "Unsure"
+      },
+      {
+        "company": "Anduril Industries",
+        "role": "System Safety Engineer",
+        "link": "https://boards.greenhouse.io/andurilindustries/jobs/5327004007?gh_jid=5327004007",
+        "location": "Mountain View, California, United States",
+        "country": "Unsure"
+      },
+      {
+        "company": "Anduril Industries",
+        "role": "System Safety Engineer",
+        "link": "https://boards.greenhouse.io/andurilindustries/jobs/5327005007?gh_jid=5327005007",
+        "location": "Atlanta, Georgia, United States; Broomfield, Colorado, United States; Huntsville, Alabama, United States",
+        "country": "Unsure"
+      },
+      {
+        "company": "Anduril Industries",
+        "role": "System Safety Engineer",
+        "link": "https://boards.greenhouse.io/andurilindustries/jobs/5327008007?gh_jid=5327008007",
+        "location": "Bellevue, Washington, United States; Costa Mesa, California, United States; Quincy, Massachusetts, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apexanalytix",
+        "role": "AI Engineer Intern",
+        "link": "https://ats.rippling.com/apexanalytix-careers/jobs/bf0a87a4-6760-454e-adad-3c6164cfacc7",
+        "location": "Greensboro, NC",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apple",
+        "role": "Sr Network Engineer, Infrastructure Services",
+        "link": "https://jobs.apple.com/en-us/details/200698628-0157/sr-network-engineer-infrastructure-services?team=CORSV",
+        "location": "Austin",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apple",
+        "role": "Software Development Engineer in Test",
+        "link": "https://jobs.apple.com/en-us/details/200699875-3543/software-development-engineer-in-test?team=SFTWR",
+        "location": "San Diego",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apple",
+        "role": "Software Data Engineer, Sensing & Connectivity",
+        "link": "https://jobs.apple.com/en-us/details/200699081-0836/software-data-engineer-sensing-connectivity?team=SFTWR",
+        "location": "Cupertino",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apple",
+        "role": "Systems Engineer",
+        "link": "https://jobs.apple.com/en-us/details/200699636-3749/systems-engineer?team=HRDWR",
+        "location": "San Jose",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apple",
+        "role": "AI/ML Engineer",
+        "link": "https://jobs.apple.com/en-us/details/200699236-1052/ai-ml-engineer?team=SFTWR",
+        "location": "Hyderabad",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apple",
+        "role": "Security Engineer, G&A Solutions Engineering",
+        "link": "https://jobs.apple.com/en-us/details/200699494-1052/security-engineer-g-a-solutions-engineering?team=SFTWR",
+        "location": "Hyderabad",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apple",
+        "role": "ML Research Engineer – Q",
+        "link": "https://jobs.apple.com/en-us/details/200699866-0865/ml-research-engineer-q?team=MLAI",
+        "location": "Herzliya",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apple",
+        "role": "Network Engineer, Infrastructure Services",
+        "link": "https://jobs.apple.com/en-us/details/200697255-0670/network-engineer-infrastructure-services?team=CORSV",
+        "location": "Culver City",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apple",
+        "role": "Network Engineer, Infrastructure Services",
+        "link": "https://jobs.apple.com/en-us/details/200684650-3956/network-engineer-infrastructure-services?team=CORSV",
+        "location": "Sunnyvale",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apple",
+        "role": "Machine Learning Engineer, Global Siri",
+        "link": "https://jobs.apple.com/en-us/details/200699568-0215/machine-learning-engineer-global-siri?team=MLAI",
+        "location": "Barcelona",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apple",
+        "role": "Software Quality/Test Engineer, Emerging Technology (Early Careers)",
+        "link": "https://jobs.apple.com/en-us/details/200699747-3278/software-quality-test-engineer-emerging-technology-early-careers?team=SFTWR",
+        "location": "Singapore",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apple",
+        "role": "ML System Software Engineer",
+        "link": "https://jobs.apple.com/en-us/details/200699728-0321/ml-system-software-engineer?team=OPMFG",
+        "location": "Bengaluru",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apple",
+        "role": "Data Engineer - Global Sourcing & Supply Management (GSSM) Solutions",
+        "link": "https://jobs.apple.com/en-us/details/200699730-0321/data-engineer-global-sourcing-supply-management-gssm-solutions?team=OPMFG",
+        "location": "Bengaluru",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apple",
+        "role": "Java Full Stack Developer - AiDP",
+        "link": "https://jobs.apple.com/en-us/details/200698980-1052/java-full-stack-developer-aidp?team=SFTWR",
+        "location": "Hyderabad",
+        "country": "Unsure"
+      },
+      {
+        "company": "Apple",
+        "role": "AI Engineer (Platform Engineering)",
+        "link": "https://jobs.apple.com/en-us/details/200699498-1052/ai-engineer-platform-engineering?team=SFTWR",
+        "location": "Hyderabad",
+        "country": "Unsure"
+      },
+      {
+        "company": "Arcfield",
+        "role": "Systems Engineer",
+        "link": "https://careers.arcfield.com/jobs/9232?icims=1",
+        "location": "Chantilly, Virginia",
+        "country": "Unsure"
+      },
+      {
+        "company": "AZGROUPPROD",
+        "role": "Application Security & Observability Engineer",
+        "link": "https://internal-careers.allianz.com/job/Sofia-Srebarna-16-Application-Security-&-Observability-Engineer/1428629933/",
+        "location": "Sofia- Srebarna 16, BG",
+        "country": "Unsure"
+      },
+      {
+        "company": "Bosch Group",
+        "role": "Full stack developer",
+        "link": "https://jobs.smartrecruiters.com/BoschGroup/744000167289709",
+        "location": "San Luis Potosí, S.L.P., Mexico",
+        "country": "Unsure"
+      },
+      {
+        "company": "Bosch Group",
+        "role": "Data Engineer – Cybersecurity & AI (F/M)",
+        "link": "https://jobs.smartrecruiters.com/BoschGroup/744000167239746",
+        "location": "Warszawa, Województwo mazowieckie, Poland",
+        "country": "Unsure"
+      },
+      {
+        "company": "Bosch Group",
+        "role": "EAD2-JD003 Drive Software Developer",
+        "link": "https://jobs.smartrecruiters.com/BoschGroup/744000167187116",
+        "location": "hosur road bangalore, , India",
+        "country": "Unsure"
+      },
+      {
+        "company": "Bosch Group",
+        "role": "System test Engineer Electrification",
+        "link": "https://jobs.smartrecruiters.com/BoschGroup/744000167191448",
+        "location": "coimbatore, , India",
+        "country": "Unsure"
+      },
+      {
+        "company": "Bosch Group",
+        "role": "JMP-AI Security Engineer（XC）",
+        "link": "https://jobs.smartrecruiters.com/BoschGroup/744000167160895",
+        "location": "Su Zhou Shi, Jiang Su Sheng, China",
+        "country": "Unsure"
+      }
+    ]
+  },
+  {
+    "name": "batches/kldkk0exehw7a4x28mwvazcmeirolwzyl8gc",
+    "submittedAt": "2026-12-15T20:02:13.968Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Aero",
+        "role": "Network Systems Engineer - Space Communications Architecture",
+        "link": "https://aero.wd5.myworkdayjobs.com/External/job/Chantilly-VA/Network-Systems-Engineer---Space-Communications-Architecture_R017483",
+        "location": "Chantilly, VA",
+        "country": "Unsure"
+      },
+      {
+        "company": "Aero",
+        "role": "Digital Systems Engineer",
+        "link": "https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/Digital-Systems-Engineer_R017406",
+        "location": "El Segundo, CA",
+        "country": "Unsure"
+      },
+      {
+        "company": "Baxter",
+        "role": "Sr Site Reliability Engineer - US West Coast",
+        "link": "https://baxter.wd1.myworkdayjobs.com/baxter/job/United-States-of-America---Remote/Sr-Site-Reliability-Engineer---US-West-Coast_JR-214178-1",
+        "location": "United States of America - Remote",
+        "country": "Unsure"
+      },
+      {
+        "company": "Capitalone",
+        "role": "Data Engineer 4 (Python/Scala/AWS/Pyspark/Snowflake/Databricks/Claude)",
+        "link": "https://www.capitalonecareers.com/job/mclean/data-engineer-4-python-scala-aws-pyspark-snowflake-databricks-claude/1732/104644597904",
+        "location": "McLean, VA",
+        "country": "USA"
+      },
+      {
+        "company": "Capitalone",
+        "role": "Full-stack Engineer 4 (EDT)",
+        "link": "https://www.capitalonecareers.com/job/san-francisco/full-stack-engineer-4-edt/1732/104644597872",
+        "location": "San Francisco, CA",
+        "country": "USA"
+      },
+      {
+        "company": "Capitalone",
+        "role": "Full-stack Engineer 5, Shopping Tech",
+        "link": "https://www.capitalonecareers.com/job/mclean/full-stack-engineer-5-shopping-tech/1732/104644597280",
+        "location": "McLean, VA",
+        "country": "USA"
+      },
+      {
+        "company": "Capitalone",
+        "role": "Full Stack Engineer 4 (Java, Python, AWS)",
+        "link": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Francisco--CA/Full-Stack-Engineer-4--Java--Python--AWS-_R1007060-1",
+        "location": "San Francisco,  CA",
+        "country": "USA"
+      },
+      {
+        "company": "Capitalone",
+        "role": "Full-stack Engineer 4",
+        "link": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1007592-2",
+        "location": "3 Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "Capitalone",
+        "role": "Data Engineer 4 (Python/Scala/AWS/Pyspark/Snowflake/Databricks/Claude)",
+        "link": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Data-Engineer-4--Python-Scala-AWS-Pyspark-Snowflake-Databricks-Claude-_R1007510-1",
+        "location": "4 Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "Capitalone",
+        "role": "Full-stack Engineer 4 (EDT)",
+        "link": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Francisco--CA/Full-stack-Engineer-4--EDT-_R1007032-1",
+        "location": "3 Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "Capitalone",
+        "role": "Full-stack Engineer 5, Shopping Tech",
+        "link": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Shopping-Tech_R1007390-1",
+        "location": "2 Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "Careers",
+        "role": "Endpoint Platform Engineer (NJUS)",
+        "link": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Endpoint-Platform-Engineer-%28NJUS%29-OH-43219/1458509900/",
+        "location": "Columbus, OH, US, 43219",
+        "country": "USA"
+      },
+      {
+        "company": "Cisco",
+        "role": "Software Engineering Technical Leader",
+        "link": "https://careers.cisco.com/global/en/job/2030665?ph_id=2030665",
+        "location": "San Jose, California, United States of America",
+        "country": "USA"
+      },
+      {
+        "company": "Cisco",
+        "role": "Software Engineering Technical Leader",
+        "link": "https://careers.cisco.com/global/en/job/2032016?ph_id=2032016",
+        "location": "San Jose, California, United States of America",
+        "country": "USA"
+      },
+      {
+        "company": "HPE",
+        "role": "Software Engineer Next-Gen Tech Accelerator Program",
+        "link": "https://careers.hpe.com/us/en/job/1220209?ph_id=1220209",
+        "location": "San Juan, 00918",
+        "country": "USA"
+      },
+      {
+        "company": "Serco NA",
+        "role": "Data Scientist - Rock Island, IL",
+        "link": "https://careers.serco-na.com/us/en/job/36876?ph_id=36876",
+        "location": "Rock Island, Illinois, US, 61201",
+        "country": "USA"
+      },
+      {
+        "company": "Citi",
+        "role": "Agentic AI Engineer - AVP",
+        "link": "https://jobs.citi.com/job/pune/agentic-ai-engineer-avp/287/104638369792",
+        "location": "Multiple Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "Citi",
+        "role": "Agentic AI Engineer - AVP",
+        "link": "https://jobs.citi.com/job/pune/agentic-ai-engineer-avp/287/104638357072",
+        "location": "Multiple Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "Citi",
+        "role": "Agentic AI Engineer - AVP",
+        "link": "https://jobs.citi.com/job/pune/agentic-ai-engineer-avp/287/104638357056",
+        "location": "Multiple Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "Citi",
+        "role": "Agentic AI Engineer - AVP",
+        "link": "https://jobs.citi.com/job/pune/agentic-ai-engineer-avp/287/104638357040",
+        "location": "Multiple Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "Citi",
+        "role": "Agentic AI Engineer - AVP",
+        "link": "https://jobs.citi.com/job/pune/agentic-ai-engineer-avp/287/104638356896",
+        "location": "Multiple Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "Citi",
+        "role": "Agentic AI Engineer - AVP",
+        "link": "https://jobs.citi.com/job/pune/agentic-ai-engineer-avp/287/104638356720",
+        "location": "Multiple Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "Citi",
+        "role": "Agentic AI Engineer - AVP",
+        "link": "https://jobs.citi.com/job/pune/agentic-ai-engineer-avp/287/104631977968",
+        "location": "Multiple Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "Clera",
+        "role": "Founding Engineer, Recommender Systems",
+        "link": "https://jobs.ashbyhq.com/Clera/b982b485-c98d-46d7-91f4-0dc65c2366df",
+        "location": "San Francisco",
+        "country": "USA"
+      },
+      {
+        "company": "Clera",
+        "role": "Data Infrastructure Engineer (Query Engine)",
+        "link": "https://jobs.ashbyhq.com/Clera/cf0f38fc-756a-4bce-822d-2e259b1d729c",
+        "location": "San Mateo",
+        "country": "USA"
+      },
+      {
+        "company": "Clera",
+        "role": "Platform Engineer (Kubernetes)",
+        "link": "https://jobs.ashbyhq.com/Clera/7fd72e6e-1c0d-45f5-ba63-fb9320d34981",
+        "location": "San Francisco",
+        "country": "USA"
+      },
+      {
+        "company": "Clera",
+        "role": "AI Engineer, Core Product",
+        "link": "https://jobs.ashbyhq.com/Clera/7f9b5b4f-c78f-4309-a9b7-1fef97abab3a",
+        "location": "San Francisco",
+        "country": "USA"
+      },
+      {
+        "company": "Comcast",
+        "role": "Data Solutions Analyst",
+        "link": "https://jobs.comcast.com/job/philadelphia/data-solutions-analyst/45483/104640219840",
+        "location": "Philadelphia, PA",
+        "country": "USA"
+      },
+      {
+        "company": "Corning",
+        "role": "Water Systems Engineer",
+        "link": "https://corningjobs.corning.com/job/Hemlock-Water-Systems-Engineer-MI-48626/1450925500/",
+        "location": "Hemlock, MI, US, 48626",
+        "country": "USA"
+      },
+      {
+        "company": "Dandy",
+        "role": "Inkjet Systems & Application Engineer",
+        "link": "https://jobs.ashbyhq.com/dandy/7ab5bd65-4ada-4cf5-ab0b-b33d31fdf824",
+        "location": "USA - Provo UT",
+        "country": "USA"
+      },
+      {
+        "company": "DMC Engineering - Campus Recruiting",
+        "role": "Entry Level Software Engineer (Texas A&M Spring 2027)",
+        "link": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5511361008",
+        "location": "Chicago (Headquarters); Seattle",
+        "country": "USA"
+      },
+      {
+        "company": "Dropbox",
+        "role": "Backend Product Software Engineer, Product Trust",
+        "link": "https://jobs.dropbox.com/listing/8415561?gh_jid=8415561",
+        "location": "Remote - US: Select locations",
+        "country": "USA"
+      },
+      {
+        "company": "Dropbox",
+        "role": "Business Development Representative, DBX Agent Cloud",
+        "link": "https://jobs.dropbox.com/listing/8457829?gh_jid=8457829",
+        "location": "Remote - US: Select locations",
+        "country": "USA"
+      },
+      {
+        "company": "Ensono",
+        "role": "Associate Mainframe Systems Programmer - z/OS",
+        "link": "https://ensono.com/company/careers/jobs-board/?gh_jid=4757095005",
+        "location": "Remote - United States",
+        "country": "USA"
+      },
+      {
+        "company": "Foot Locker",
+        "role": "Technology, HR Systems Engineering - Intern",
+        "link": "https://careers.footlocker.com/jobs/75799?icims=1",
+        "location": "New York, New York",
+        "country": "USA"
+      },
+      {
+        "company": "Gannettfleming",
+        "role": "Intern - Control Systems Engineering",
+        "link": "https://careers-gannettfleming.icims.com/jobs/16079/intern---control-systems-engineering/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Gdeb",
+        "role": "Engineer I - Systems",
+        "link": "https://careers-gdeb.icims.com/jobs/30686/engineer-i---systems/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Gdms",
+        "role": "Systems Engineer - CA&I",
+        "link": "https://careers-gdms.icims.com/jobs/90121/systems-engineer---ca%26i/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Gdms",
+        "role": "Cybersecurity Engineering Intern",
+        "link": "https://careers-gdms.icims.com/jobs/88665/cybersecurity-engineering-intern/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Gdms",
+        "role": "Systems Engineer | MDA SE&I Tools Developer",
+        "link": "https://careers-gdms.icims.com/jobs/90975/systems-engineer-%7c-mda-se%26i-tools-developer/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Gdms",
+        "role": "Advanced Systems Engineer - AI Reliability Engineering",
+        "link": "https://careers-gdms.icims.com/jobs/87147/advanced-systems-engineer---ai-reliability-engineering/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "GitHub",
+        "role": "Software Engineer I, Managed Identity",
+        "link": "https://githubinc.jibeapply.com/jobs/9615?icims=1",
+        "location": "United States",
+        "country": "USA"
+      }
+    ]
+  },
+  {
+    "name": "batches/aygqjmrzo9mbnj7d48769ly45s5jv2q1t2fp",
+    "submittedAt": "2026-12-15T20:02:21.056Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Caci",
+        "role": "Software Development/Engineer Intern - Summer 2027",
+        "link": "https://searchcareers.caci.com/careers/job/1443154415231?domain=caci.com&8fold_id=1443154415231",
+        "location": "Remote (Any State)",
+        "country": "USA"
+      },
+      {
+        "company": "Caci",
+        "role": "UI Application Engineer-TS/SCI with Poly",
+        "link": "https://searchcareers.caci.com/careers/job/1443155128127?domain=caci.com&8fold_id=1443155128127",
+        "location": "Linthicum, MD, US",
+        "country": "USA"
+      },
+      {
+        "company": "Caci",
+        "role": "Data Analyst",
+        "link": "https://searchcareers.caci.com/careers/job/1443154208781?domain=caci.com&8fold_id=1443154208781",
+        "location": "Fort Bragg, NC, US",
+        "country": "USA"
+      },
+      {
+        "company": "Caci",
+        "role": "Part-Time Submarine Systems Engineer",
+        "link": "https://searchcareers.caci.com/careers/job/1443155098332?domain=caci.com&8fold_id=1443155098332",
+        "location": "Kittery, ME, US",
+        "country": "USA"
+      },
+      {
+        "company": "Caci",
+        "role": "DevOps Software Engineer – Zero Trust ICAM",
+        "link": "https://searchcareers.caci.com/careers/job/1443153758557?domain=caci.com&8fold_id=1443153758557",
+        "location": "Hanover, MD, US",
+        "country": "USA"
+      },
+      {
+        "company": "Google",
+        "role": "Research Scientist, Neutral Atoms, Quantum AI",
+        "link": "https://www.google.com/about/careers/applications/jobs/results/98551419027497670-research-scientist-neutral-atoms-quantum-ai?sort_by=date&page=2",
+        "location": "Boulder, CO, USA",
+        "country": "USA"
+      },
+      {
+        "company": "Google",
+        "role": "Network Security Engineer, Google Enterprise Network",
+        "link": "https://www.google.com/about/careers/applications/jobs/results/77203301262598854-network-security-engineer-google-enterprise-network?sort_by=date&page=3",
+        "location": "Austin, TX, USA",
+        "country": "USA"
+      },
+      {
+        "company": "Google",
+        "role": "Search Design System Data Scientist",
+        "link": "https://www.google.com/about/careers/applications/jobs/results/135133270395232966-search-design-system-data-scientist?sort_by=date&page=5",
+        "location": "Mountain View, CA, USA; New York, NY, USA",
+        "country": "USA"
+      },
+      {
+        "company": "Google",
+        "role": "Customer Solutions Engineer, AI Infrastructure, Google Cloud",
+        "link": "https://www.google.com/about/careers/applications/jobs/results/134024962674434758-customer-solutions-engineer-ai-infrastructure-google-cloud?sort_by=date&page=6",
+        "location": "Kirkland, WA, USA",
+        "country": "USA"
+      },
+      {
+        "company": "Here",
+        "role": "Sr Security Engineer",
+        "link": "https://careers-here.icims.com/jobs/85362/sr-security-engineer/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Hpe",
+        "role": "Presales Systems Engineer",
+        "link": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/All-California-United-States-of-America/Presales-Systems-Engineer_1215909",
+        "location": "All, California, United States of America",
+        "country": "USA"
+      },
+      {
+        "company": "Huntington Ingalls",
+        "role": "ENGINEER SYSTEMS 1",
+        "link": "https://careers.huntingtoningalls.com/job/Newport-News-ENGINEER-SYSTEMS-1-Virg/1450179300/",
+        "location": "Newport News, Virginia, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Ice",
+        "role": "Platform Engineering Analyst",
+        "link": "https://careers-ice.icims.com/jobs/14137/platform-engineering-analyst/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Intercontinental Exchange",
+        "role": "Platform Engineering Analyst",
+        "link": "https://careers.ice.com/jobs/14137?icims=1",
+        "location": "Atlanta, Georgia",
+        "country": "USA"
+      },
+      {
+        "company": "Ipipeline",
+        "role": "Expert Business Systems Analyst",
+        "link": "https://careers-ipipeline.icims.com/jobs/1890/expert-business-systems-analyst/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Ipipeline",
+        "role": "Expert Software Quality Engineer",
+        "link": "https://careers-ipipeline.icims.com/jobs/1889/expert-software-quality-engineer/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "AI Engineer, AI FDE",
+        "link": "https://jobs.lever.co/jobgether/ab4aa767-7f2f-4033-9334-443723132f8c",
+        "location": "India",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "AI Systems & Automation Engineer",
+        "link": "https://jobs.lever.co/jobgether/17c8f66f-37dd-4931-92c0-94b15e9e8896",
+        "location": "Ireland",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "AI Systems & Automation Engineer",
+        "link": "https://jobs.lever.co/jobgether/185ee78f-d66b-4454-b8f5-2d8ab372c082",
+        "location": "France",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "AI Systems & Automation Engineer",
+        "link": "https://jobs.lever.co/jobgether/2ef9c481-4683-4055-b985-9a45e58025e9",
+        "location": "UK",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "AI Systems & Automation Engineer",
+        "link": "https://jobs.lever.co/jobgether/814fecd5-7e02-469c-a8d8-dd1092ba0dbc",
+        "location": "Netherlands",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "AI Systems & Automation Engineer",
+        "link": "https://jobs.lever.co/jobgether/ab09f484-89ab-4755-9aac-3b1508d26617",
+        "location": "Spain",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "AI Systems & Automation Engineer",
+        "link": "https://jobs.lever.co/jobgether/af31cf4d-0bc5-4527-9ed1-807f525a8a05",
+        "location": "Switzerland",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "AI Systems & Automation Engineer",
+        "link": "https://jobs.lever.co/jobgether/d5807c17-e008-4b02-b27b-21f9e1ffdb0a",
+        "location": "Germany",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Audio Engineer, AI Expert",
+        "link": "https://jobs.lever.co/jobgether/aa8ae108-5f3f-4aa6-9519-ecab0c928b9e",
+        "location": "US",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Azure Cloud Engineer",
+        "link": "https://jobs.lever.co/jobgether/03e74f6d-4d83-4a53-81e2-2f2902f63ab0",
+        "location": "US",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Azure Cloud Engineer",
+        "link": "https://jobs.lever.co/jobgether/67f87de7-3d5d-41df-bbe4-22a4b5476bb0",
+        "location": "Brazil",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Data Engineer - Platform",
+        "link": "https://jobs.lever.co/jobgether/6d72df4f-0e97-47b7-bc2d-0e8717d116e6",
+        "location": "Canada",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Data Engineer, Client Pipelines and Onboarding",
+        "link": "https://jobs.lever.co/jobgether/83ab2b3f-1deb-4907-90ac-1bacad3ccfc1",
+        "location": "Brazil",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "DevOps/MLOps Engineer",
+        "link": "https://jobs.lever.co/jobgether/332a62be-7743-4b50-a442-7764f6b01505",
+        "location": "India",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Engineer Software",
+        "link": "https://jobs.lever.co/jobgether/2ce2da3f-741b-46e7-a4ff-fc47cfa28000",
+        "location": "India",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Full-stack Engineer",
+        "link": "https://jobs.lever.co/jobgether/38f891c3-152a-4c2d-9c6e-3f317b9ebf84",
+        "location": "India",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/0cac3941-3acd-4091-84c2-07028ddd9552",
+        "location": "UK",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/27b5a021-13bf-4519-b04b-3c3821b0a175",
+        "location": "Brazil",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/2caa3848-85f7-4706-b156-f2e973773028",
+        "location": "Saudi Arabia",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/30e0d84c-9c3a-49c4-92bf-61bf4921895d",
+        "location": "United Arab Emirates",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/35efb39c-95c4-454d-aae1-57445d2e1653",
+        "location": "Belgium",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/36dede3d-fcf8-4169-817f-a9504b27bdee",
+        "location": "France",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/487383d0-6aaa-47bf-864c-1d3961d98ead",
+        "location": "Germany",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/56647d7d-6df3-4d5e-9f74-def11b016466",
+        "location": "Ireland",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/625f1c98-b6d6-4c50-92a9-e08c30f83674",
+        "location": "Mexico",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/767561d3-c82b-44a1-9dca-595d60611b99",
+        "location": "Australia",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/8cae6ceb-38fd-4893-9b9b-10cad97128f7",
+        "location": "US",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/986f22c7-b83b-43cb-a130-a6b14b53caf4",
+        "location": "Poland",
+        "country": "Unsure"
+      }
+    ]
+  },
+  {
+    "name": "batches/y8pjav7vhou18mtqv8s5uvpb3dlrfdaiaovu",
+    "submittedAt": "2026-12-15T20:02:31.406Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/99b753c6-152f-4c28-90ff-65ba5fe84762",
+        "location": "India",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/9d71c9a6-2e96-4e4b-8634-cb1229d96ad0",
+        "location": "Spain",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/b1be908f-0457-4418-b3bf-82dad7b021e1",
+        "location": "Israel",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/b7446417-562a-4287-96e4-db68eb8c28c6",
+        "location": "Austria",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/bbbb97ec-1db5-45b4-917e-7e170e069a08",
+        "location": "Sweden",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/cc490611-a735-4f70-8b0c-a18633449bfe",
+        "location": "Switzerland",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/d666aa19-e243-4ebc-90cc-64731fa5f7d5",
+        "location": "Romania",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/d6b74f7e-223d-43fd-a4a1-73fb644385e4",
+        "location": "South Africa",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/dd059293-ac9a-4b7f-867d-307b9c748483",
+        "location": "Italy",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/dfeae61b-f476-4117-96b7-003485fdfce1",
+        "location": "Portugal",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/e21dd707-66cf-439f-becd-209d4cbe2a92",
+        "location": "Turkey",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/e769ada0-cc46-49a9-a34e-e2bcf6b86678",
+        "location": "Canada",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/ec5b5ae4-fd58-4cb6-9690-1d2645354e8f",
+        "location": "Netherlands",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Mainframe Systems Engineer",
+        "link": "https://jobs.lever.co/jobgether/f69462cc-7ce8-4366-940f-65a18a723c62",
+        "location": "US",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Privacy Analyst, AI Support",
+        "link": "https://jobs.lever.co/jobgether/42ecaff0-8715-4a55-89de-577e638dfbbe",
+        "location": "US",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/0478b2e4-85ed-4a99-ba51-97279058634d",
+        "location": "France",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/1aa38175-53a2-4f65-8b33-20d4f35b781e",
+        "location": "Norway",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/2063c9e6-3b80-4653-960f-20d5e6b654e7",
+        "location": "Austria",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/25afc658-bfe6-4ae1-947f-3ebe8d645218",
+        "location": "United Arab Emirates",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/2866d942-ae18-450d-80c3-9b7807cfba91",
+        "location": "Israel",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/2bbce608-1ffa-4709-ace8-5b3124a9cf50",
+        "location": "Mexico",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/307a52fb-2e16-4006-b803-e76d7906e74f",
+        "location": "New Zealand",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/3b0101fb-c074-4a8d-945e-531a8d9be82a",
+        "location": "Colombia",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/4aab6ad1-439d-4692-961a-d4948d4f0596",
+        "location": "Switzerland",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/4b5fa38e-90f7-4324-be39-a4f9e32e1813",
+        "location": "Croatia",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/4e123e97-babc-439d-a9a4-2246ab1fe345",
+        "location": "UK",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/4e984fd2-954e-4afb-bbc7-863b87961801",
+        "location": "Belgium",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/570c6830-1033-4561-bb63-d757cf3c6677",
+        "location": "Italy",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/5c97615e-e586-44e2-b74e-bf4c4b96ae31",
+        "location": "Canada",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/61648976-b601-421c-a56a-6a1112f16932",
+        "location": "Greece",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/67e6e7d6-94df-45f7-abef-9abc543f1c88",
+        "location": "Kenya",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/69b447c1-7486-4f9f-80f8-ad2acad8787d",
+        "location": "Spain",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/6aa769f5-4e54-4256-a97b-703eb9bb1c68",
+        "location": "Chile",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/73b083ab-efa6-44ce-9008-4d2558a634e2",
+        "location": "Netherlands",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/7d217070-ffa3-45db-8fd7-2612bfaf377e",
+        "location": "Poland",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/8c2b543b-d6ed-4e39-9497-9296343f81f8",
+        "location": "US",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/94a786f6-91a4-4e32-b7cf-b05818503007",
+        "location": "Hungary",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/981f7b34-d1ce-46bf-a7fe-ef388076b517",
+        "location": "Nigeria",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/9b769649-1ed6-44f1-8d24-71edf97ce35c",
+        "location": "Finland",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/a2ac95bc-77c1-425e-bf33-1ab1e305c67d",
+        "location": "Argentina",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/a32815db-e4f2-406e-ac92-05f8f1bea7ea",
+        "location": "Denmark",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/a825cfa7-cd1a-471c-8d14-4e92b0a90700",
+        "location": "Portugal",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/b0a2a70c-7321-4c12-b86e-0bf93aaf3cb6",
+        "location": "Luxembourg",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/b12e064f-b451-43e0-989b-553f0ea5f996",
+        "location": "Australia",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/b42d1308-82bf-4039-af3b-13aa65db0a76",
+        "location": "Estonia",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/b61ba7f1-7784-48fb-a792-b01a65666d5b",
+        "location": "Sweden",
+        "country": "Unsure"
+      }
+    ]
+  },
+  {
+    "name": "batches/11wul02ny0f3r154hka72tues7xfvtc4ceyw",
+    "submittedAt": "2026-12-15T20:02:38.696Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/bca77abe-d792-4ce6-8def-b5723291bf3c",
+        "location": "Romania",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/bdab1265-ac07-4f68-8d2d-7ccf1ef5fb44",
+        "location": "India",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/d3632fb6-3075-465e-8305-fbc17fa2caef",
+        "location": "Czechia",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/dbcb155c-d1e3-4f81-97bf-ab055bed4a67",
+        "location": "Brazil",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/dfdfc654-59b7-4710-9d7d-e87cd9cb1217",
+        "location": "Turkey",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/e005e5f3-7fc9-4975-97bb-f0f57c345074",
+        "location": "Bulgaria",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/ea53b3d7-bf55-4215-a9b7-d6019371c974",
+        "location": "Ireland",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/ebf8940d-77a3-4e64-81df-2e7b1b1786f7",
+        "location": "Slovenia",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/faf24bf0-16a4-4aeb-8063-b9768827052d",
+        "location": "Saudi Arabia",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/fb858d2f-5f61-461b-a628-969e8dc2f6ae",
+        "location": "South Africa",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Software Engineer, Full-stack (React / TypeScript + Java)",
+        "link": "https://jobs.lever.co/jobgether/fc1eb048-5b90-4971-9f24-07ef171a6bb0",
+        "location": "Germany",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Sr Software Engineer",
+        "link": "https://jobs.lever.co/jobgether/87bafb35-047a-49fe-9bd4-04822e2472d4",
+        "location": "India",
+        "country": "Unsure"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Sr Software Engineer",
+        "link": "https://jobs.lever.co/jobgether/f816f645-53e4-470f-86f4-1d37e4dfd0ea",
+        "location": "India",
+        "country": "Unsure"
+      },
+      {
+        "company": "BAE Systems",
+        "role": "Engineer I – iOS Test",
+        "link": "https://jobs.baesystems.com/global/en/job/133660BR?ph_id=133660BR",
+        "location": "WP AFB, Ohio, United States",
+        "country": "Unsure"
+      },
+      {
+        "company": "BAE Systems",
+        "role": "Automation and Platform Hosting Systems Engineer",
+        "link": "https://jobs.baesystems.com/global/en/job/133937BR?ph_id=133937BR",
+        "location": "Herndon, Virginia, United States",
+        "country": "Unsure"
+      },
+      {
+        "company": "Johns Hopkins Applied Physics Laboratory",
+        "role": "Power Systems Engineer (Temporary)",
+        "link": "https://careers.jhuapl.edu/jobs/61633?icims=1",
+        "location": "Laurel, Maryland",
+        "country": "Unsure"
+      },
+      {
+        "company": "Kaiserpermanente",
+        "role": "IT Applications Engineer IV, Web",
+        "link": "https://www.kaiserpermanentejobs.org/job/pleasanton/it-applications-engineer-iv-web/641/104633313344",
+        "location": "Pleasanton, CA, Flexible, Regular, Full-time, Day shift, 40 hours",
+        "country": "Unsure"
+      },
+      {
+        "company": "Keysight Technologies",
+        "role": "Software Verification Engineering Intern",
+        "link": "https://jobs.keysight.com/jobs/61986?icims=1",
+        "location": "Santa Rosa, California",
+        "country": "Unsure"
+      },
+      {
+        "company": "Keysight Technologies",
+        "role": "Software Platform Engineer – Quantum Platform",
+        "link": "https://jobs.keysight.com/jobs/63571?icims=1",
+        "location": "Singapore, Singapore",
+        "country": "Unsure"
+      },
+      {
+        "company": "Kimley-horn",
+        "role": "Accounting Systems Analyst Intern",
+        "link": "https://careers.kimley-horn.com/jobs/33167?icims=1",
+        "location": "Raleigh, North Carolina",
+        "country": "Unsure"
+      },
+      {
+        "company": "L3harris",
+        "role": "Software Engineering Co-Op (Waterdown, CAN)",
+        "link": "https://careers.l3harris.com/job/waterdown/software-engineering-co-op-waterdown-can/4832/100667892688",
+        "location": "Waterdown, Ontario",
+        "country": "Unsure"
+      },
+      {
+        "company": "L3harris",
+        "role": "Software Quality Engineer",
+        "link": "https://careers.l3harris.com/job/orlando/software-quality-engineer/4832/104644600784",
+        "location": "Orlando, FL",
+        "country": "Unsure"
+      },
+      {
+        "company": "L3harris",
+        "role": "Specialist, Systems Engineer - RC-135 Computer Systems Administrator",
+        "link": "https://careers.l3harris.com/job/offutt-air-force-base/specialist-systems-engineer-rc-135-computer-systems-administrator/4832/104644600720",
+        "location": "Offutt Air Force Base, Sarpy, NE",
+        "country": "Unsure"
+      },
+      {
+        "company": "L3harris",
+        "role": "Specialist, Systems Engineer - RC-135 Computer Systems Administrator",
+        "link": "https://careers.l3harris.com/job/offutt-air-force-base/specialist-systems-engineer-rc-135-computer-systems-administrator/4832/104644600688",
+        "location": "Offutt Air Force Base, Sarpy, NE",
+        "country": "Unsure"
+      },
+      {
+        "company": "L3harris",
+        "role": "Associate, Software Engineer",
+        "link": "https://careers.l3harris.com/job/salt-lake-city/associate-software-engineer/4832/104644600640",
+        "location": "Salt Lake City, UT",
+        "country": "USA"
+      },
+      {
+        "company": "L3harris",
+        "role": "Scientist, Systems Engineering",
+        "link": "https://careers.l3harris.com/job/rochester/scientist-systems-engineering/4832/104644600544",
+        "location": "Rochester, NY",
+        "country": "USA"
+      },
+      {
+        "company": "L3harris",
+        "role": "Specialist, Software Engineering",
+        "link": "https://careers.l3harris.com/job/palm-bay/specialist-software-engineering/4832/104644600448",
+        "location": "Multiple Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "L3harris",
+        "role": "Specialist, Software Engineering",
+        "link": "https://careers.l3harris.com/job/rochester/specialist-software-engineering/4832/104639751200",
+        "location": "Rochester, NY",
+        "country": "USA"
+      },
+      {
+        "company": "L3harris",
+        "role": "Specialist, Software Engineering",
+        "link": "https://careers.l3harris.com/job/los-angeles/specialist-software-engineering/4832/104639750592",
+        "location": "Multiple Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "L3harris",
+        "role": "Specialist, Software Engineering",
+        "link": "https://careers.l3harris.com/job/palm-bay/specialist-software-engineering/4832/104627104224",
+        "location": "Palm Bay, Brevard, FL",
+        "country": "USA"
+      },
+      {
+        "company": "Lila Sciences",
+        "role": "ML Scientist,  Multimodal Scientific Data Extraction & Understanding",
+        "link": "https://job-boards.greenhouse.io/lilasciences/jobs/4477297009",
+        "location": "Cambridge, MA USA; San Francisco, CA USA",
+        "country": "USA"
+      },
+      {
+        "company": "LLNL",
+        "role": "System Engineer",
+        "link": "https://jobs.smartrecruiters.com/LLNL/3743990017461767",
+        "location": "Livermore, CA, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Lmi",
+        "role": "Forward Deployed Data Engineer - Clearance Required",
+        "link": "https://careers-lmi.icims.com/jobs/15744/forward-deployed-data-engineer---clearance-required/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Lmi",
+        "role": "Full Stack Developer - Data",
+        "link": "https://careers-lmi.icims.com/jobs/15678/full-stack-developer---data/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Lmi",
+        "role": "Software Engineer (SPECTR) - Clearance Preferred",
+        "link": "https://careers-lmi.icims.com/jobs/15645/software-engineer-%28spectr%29---clearance-preferred/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer Stf - Level 4 (10K Sign-On)",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996477269210?domain=lockheedmartin.com&8fold_id=996477269210",
+        "location": "Fairfax, VA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer Sr Stf - Level 5 (10K Sign-On)",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996477221180?domain=lockheedmartin.com&8fold_id=996477221180",
+        "location": "Fairfax, VA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer Sr Stf",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996476788144?domain=lockheedmartin.com&8fold_id=996476788144",
+        "location": "Fairfax, VA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer - E2",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478501471?domain=lockheedmartin.com&8fold_id=996478501471",
+        "location": "Fort Worth, TX",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Software Engineer Sr - E3",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478359530?domain=lockheedmartin.com&8fold_id=996478359530",
+        "location": "Tinker AFB, OK",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer Stf - E4",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478433402?domain=lockheedmartin.com&8fold_id=996478433402",
+        "location": "Littleton, CO",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Data Scientist - E2",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478460412?domain=lockheedmartin.com&8fold_id=996478460412",
+        "location": "Littleton, CO",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer Stf - E4",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478527298?domain=lockheedmartin.com&8fold_id=996478527298",
+        "location": "King of Prussia, PA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Software Engineer Stf - E4",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996476184625?domain=lockheedmartin.com&8fold_id=996476184625",
+        "location": "Huntsville, AL",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Forge A/AI Machine Learning Engineering",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478495387?domain=lockheedmartin.com&8fold_id=996478495387",
+        "location": "Chelmsford, MA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer - E2",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478412399?domain=lockheedmartin.com&8fold_id=996478412399",
+        "location": "Littleton, CO",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer Stf",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996476845393?domain=lockheedmartin.com&8fold_id=996476845393",
+        "location": "Fairfax, VA",
+        "country": "USA"
+      }
+    ]
+  },
+  {
+    "name": "batches/chbe6dknf4x6hq2381xd29wqpp2oeapeo3dg",
+    "submittedAt": "2026-12-15T20:02:44.485Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Lockheedmartin",
+        "role": "Software Engineer Stf - E4",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478439436?domain=lockheedmartin.com&8fold_id=996478439436",
+        "location": "Fort Worth, TX",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Software Engineer Sr - E3",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478500513?domain=lockheedmartin.com&8fold_id=996478500513",
+        "location": "Fort Worth, TX",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Software Engineer Sr Stf - E5",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478498825?domain=lockheedmartin.com&8fold_id=996478498825",
+        "location": "Owego, NY",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer Stf - System Integration and Test - E4",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478499704?domain=lockheedmartin.com&8fold_id=996478499704",
+        "location": "Fort Worth, TX",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Data Engineer-Intern",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478360352?domain=lockheedmartin.com&8fold_id=996478360352",
+        "location": "Virtual Two, CO",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Data Engineer- Intern",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478360115?domain=lockheedmartin.com&8fold_id=996478360115",
+        "location": "Colorado Springs, CO, Virtual Two, CO",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineering - Infrastructure Technical Leadership",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478385008?domain=lockheedmartin.com&8fold_id=996478385008",
+        "location": "Moorestown, NJ",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "A/AI Machine Learning Engineering Sr Stf",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478398719?domain=lockheedmartin.com&8fold_id=996478398719",
+        "location": "King of Prussia, PA, Sunnyvale, CA, Orlando, FL, Littleton, CO, Herndon, VA",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Integration/Test Engineer - E2",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478362550?domain=lockheedmartin.com&8fold_id=996478362550",
+        "location": "Grand Prairie, TX",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Software Engineering Asc Mgr - L4",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478500412?domain=lockheedmartin.com&8fold_id=996478500412",
+        "location": "Boulder, CO",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "A/AI Machine Learning Engineering Sr - E3",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478398717?domain=lockheedmartin.com&8fold_id=996478398717",
+        "location": "Grand Prairie, TX, Palmdale, CA, Sunnyvale, CA, Littleton, CO, Virtual Two, CO, Shelton, CT, Orlando, FL, Moorestown, NJ, King of Prussia, PA, Fort Worth, TX",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Software Engineer - E2",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478279520?domain=lockheedmartin.com&8fold_id=996478279520",
+        "location": "Fort Worth, TX",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Software Engineer Sr - E3",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996477239715?domain=lockheedmartin.com&8fold_id=996477239715",
+        "location": "Fort Worth, TX, Orlando, FL",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer - E2",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478503239?domain=lockheedmartin.com&8fold_id=996478503239",
+        "location": "Littleton, CO",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineer - EMI/EMC",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478500771?domain=lockheedmartin.com&8fold_id=996478500771",
+        "location": "Highlands Ranch, CO, Houston, TX",
+        "country": "USA"
+      },
+      {
+        "company": "Meta",
+        "role": "Backend Software Engineer (Technical Leadership), Applied AI",
+        "link": "https://www.metacareers.com/profile/job_details/3752838624853950",
+        "location": "Menlo Park, CA",
+        "country": "USA"
+      },
+      {
+        "company": "Meta",
+        "role": "Software Engineer, Multimedia & Multimodal AI",
+        "link": "https://www.metacareers.com/profile/job_details/2675369806256575",
+        "location": "Menlo Park, CA",
+        "country": "USA"
+      },
+      {
+        "company": "Meta",
+        "role": "Data Engineer, Analytics (Technical Leadership)",
+        "link": "https://www.metacareers.com/profile/job_details/1694966582322720",
+        "location": "Menlo Park, CA",
+        "country": "USA"
+      },
+      {
+        "company": "Metron",
+        "role": "Systems Engineer",
+        "link": "https://job-boards.greenhouse.io/metron/jobs/5327449007",
+        "location": "Reston, VA",
+        "country": "USA"
+      },
+      {
+        "company": "Microsoft",
+        "role": "Digital Solution Engineer - AI & Apps CEMA Market",
+        "link": "https://apply.careers.microsoft.com/careers/job/1970393557132412?domain=microsoft.com&8fold_id=1970393557132412",
+        "location": "Ireland, Dublin, Dublin, Egypt, Cairo, Cairo",
+        "country": "Unsure"
+      },
+      {
+        "company": "Minitab",
+        "role": "AI Security and Assurance Engineer",
+        "link": "https://job-boards.greenhouse.io/minitab/jobs/8235745003",
+        "location": "State College, Pennsylvania, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Nintendo",
+        "role": "Sr Full Stack Software Engineer (DevSecOps)",
+        "link": "https://careers.nintendo.com/?gh_jid=4210908009",
+        "location": "Redmond, WA",
+        "country": "USA"
+      },
+      {
+        "company": "Nwis",
+        "role": "Distributed Systems Engineer (NATS.io",
+        "link": "https://nwis.wd12.myworkdayjobs.com/nw/job/Ft-George-G-Meade-MD/Distributed-Systems-Engineer--NATSio_JR102344",
+        "location": "Ft George G Meade, MD",
+        "country": "USA"
+      },
+      {
+        "company": "Openai",
+        "role": "Software Engineer, Youth Well-Being",
+        "link": "https://jobs.ashbyhq.com/openai/f4e8a433-ae96-44ac-a7f9-97070335395f",
+        "location": "San Francisco",
+        "country": "USA"
+      },
+      {
+        "company": "OSF HealthCare",
+        "role": "Application System Analyst for Inpatient Support",
+        "link": "https://www.osfcareers.org/jobs/114883?icims=1",
+        "location": "Peoria, Illinois",
+        "country": "USA"
+      },
+      {
+        "company": "Panasonic",
+        "role": "IT Security Analyst",
+        "link": "https://careers.na.panasonic.com/jobs/55609?icims=1",
+        "location": "United States",
+        "country": "USA"
+      },
+      {
+        "company": "Paypal",
+        "role": "Sr Data Scientist",
+        "link": "https://paypal.eightfold.ai/careers/job/274923957956?domain=paypal.com&8fold_id=274923957956",
+        "location": "Chicago, Illinois, United States of America",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "Technical Systems Analysis Engineer",
+        "link": "https://careers-peraton.icims.com/jobs/184606/technical-systems-analysis-engineer/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Peraton",
+        "role": "Physical Scientist/Software Developer",
+        "link": "https://careers-peraton.icims.com/jobs/184572/physical-scientist-software-developer/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Peraton",
+        "role": "Software Test Engineer",
+        "link": "https://careers-peraton.icims.com/jobs/184571/software-test-engineer/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Peraton",
+        "role": "DevSecOps Engineer",
+        "link": "https://careers-peraton.icims.com/jobs/184570/devsecops-engineer/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Peraton",
+        "role": "Software Engineer",
+        "link": "https://careers-peraton.icims.com/jobs/184541/software-engineer/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Peraton",
+        "role": "Software Engineer",
+        "link": "https://peraton.jibeapply.com/jobs/184541?icims=1",
+        "location": "San Diego, California",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "Software Test Engineer",
+        "link": "https://peraton.jibeapply.com/jobs/184571?icims=1",
+        "location": "San Diego, California",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "DevSecOps Engineer",
+        "link": "https://peraton.jibeapply.com/jobs/184570?icims=1",
+        "location": "San Diego, California",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "Software / Systems Engineer",
+        "link": "https://peraton.jibeapply.com/jobs/172911?icims=1",
+        "location": "Huntsville, Alabama",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "Technical Systems Analysis Engineer",
+        "link": "https://peraton.jibeapply.com/jobs/184606?icims=1",
+        "location": "McLean, Virginia",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "Systems Engineer",
+        "link": "https://peraton.jibeapply.com/jobs/179168?icims=1",
+        "location": "Springfield, Virginia",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "Systems Engineer",
+        "link": "https://peraton.jibeapply.com/jobs/177673?icims=1",
+        "location": "Chantilly, Virginia",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "Data Scientist",
+        "link": "https://peraton.jibeapply.com/jobs/173591?icims=1",
+        "location": "Washington, D.C.",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "Expert Systems Engineer",
+        "link": "https://peraton.jibeapply.com/jobs/172527?icims=1",
+        "location": "Chantilly, Virginia",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "Model-Based System Engineer (MBSE) - Junior",
+        "link": "https://peraton.jibeapply.com/jobs/171131?icims=1",
+        "location": "Suitland, Maryland",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "Expert Level Systems Engineer",
+        "link": "https://peraton.jibeapply.com/jobs/169825?icims=1",
+        "location": "Chantilly, Virginia",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "Junior Software Engineer - Java - Space Missions",
+        "link": "https://peraton.jibeapply.com/jobs/183654?icims=1",
+        "location": "Herndon, Virginia",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "Software Engineer",
+        "link": "https://peraton.jibeapply.com/jobs/184207?icims=1",
+        "location": "Scott AFB, Illinois",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "AWS Cloud Developer",
+        "link": "https://peraton.jibeapply.com/jobs/182161?icims=1",
+        "location": "Washington, D.C.",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "Full Stack Java Developer",
+        "link": "https://peraton.jibeapply.com/jobs/183778?icims=1",
+        "location": "Fort Detrick, Maryland",
+        "country": "USA"
+      },
+      {
+        "company": "Qualcomm",
+        "role": "#Software Engineer - Modem",
+        "link": "https://careers.qualcomm.com/careers/job/446722548751?domain=qualcomm.com&8fold_id=446722548751",
+        "location": "San Diego, California, United States of America",
+        "country": "USA"
+      },
+      {
+        "company": "Riversideresearch",
+        "role": "Expert Exploitation Scientist / Data Scientist",
+        "link": "https://careers-riversideresearch.icims.com/jobs/4828/expert-exploitation-scientist---data-scientist/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "SAIC",
+        "role": "GEOINT Systems Engineer",
+        "link": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619995",
+        "location": "Chantilly, VA, United States",
+        "country": "USA"
+      }
+    ]
+  },
+  {
+    "name": "batches/ab8xs7r20s3r1ik1xvdy4s2g5ffrplwpcs1k",
+    "submittedAt": "2026-12-15T20:02:48.856Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "SAIC",
+        "role": "Software Developer",
+        "link": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620041",
+        "location": "Fort Belvoir, VA, United States",
+        "country": "USA"
+      },
+      {
+        "company": "SAIC",
+        "role": "AWS Cloud Engineer SME",
+        "link": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620049",
+        "location": "Scott Afb, IL, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Shield",
+        "role": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
+        "link": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333",
+        "location": "Seattle, WA, US",
+        "country": "USA"
+      },
+      {
+        "company": "Silnahealth.com",
+        "role": "Applied AI Engineer Intern",
+        "link": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f",
+        "location": "NYC",
+        "country": "USA"
+      },
+      {
+        "company": "SMX",
+        "role": "Cloud Security Engineer (5914)",
+        "link": "https://www.smxtech.com/careers/?gh_jid=8235648003",
+        "location": "United States",
+        "country": "USA"
+      },
+      {
+        "company": "SMX",
+        "role": "Cloud Security Engineer – Vulnerability Management (5910)",
+        "link": "https://www.smxtech.com/careers/?gh_jid=8234601003",
+        "location": "United States",
+        "country": "USA"
+      },
+      {
+        "company": "SOSi",
+        "role": "Cyber Security Engineer SME",
+        "link": "https://jobs.smartrecruiters.com/sosi1/3743990017451476",
+        "location": "Washington, DC, United States",
+        "country": "USA"
+      },
+      {
+        "company": "SpaceX",
+        "role": "Full Stack Software Engineer (CI/CD)",
+        "link": "https://boards.greenhouse.io/spacex/jobs/8987261002?gh_jid=8987261002",
+        "location": "Hawthorne, CA",
+        "country": "USA"
+      },
+      {
+        "company": "SpaceX",
+        "role": "Software Engineer, Ground Network Systems (Starlink)",
+        "link": "https://boards.greenhouse.io/spacex/jobs/8985662002?gh_jid=8985662002",
+        "location": "Redmond, WA",
+        "country": "USA"
+      },
+      {
+        "company": "Synopsys",
+        "role": "AI Engineering Summer 2027 Internship",
+        "link": "https://careers.synopsys.com/job/sunnyvale/ai-engineering-summer-2027-internship/44408/104627498032",
+        "location": "Sunnyvale, California",
+        "country": "USA"
+      },
+      {
+        "company": "Texas Instruments",
+        "role": "Industrial Systems Engineer, AMA/RTD (SM1)",
+        "link": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020803",
+        "location": "Sherman, TX, United States",
+        "country": "USA"
+      },
+      {
+        "company": "TikTok",
+        "role": "Backend Software Engineer - Data Lifecycle Management",
+        "link": "https://lifeattiktok.com/search/7710030288165996805",
+        "location": "San Jose",
+        "country": "USA"
+      },
+      {
+        "company": "Two Six Technologies",
+        "role": "Software Developer",
+        "link": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/5629972004",
+        "location": "Chantilly, Virginia",
+        "country": "USA"
+      },
+      {
+        "company": "Unitedhealthgroup",
+        "role": "Software Development Test Engineer",
+        "link": "https://careers.unitedhealthgroup.com/job/eden-prairie/software-development-test-engineer/34088/104646099504",
+        "location": "Eden Prairie, Minnesota",
+        "country": "USA"
+      },
+      {
+        "company": "VTG",
+        "role": "Cyber Security Project Engineer",
+        "link": "https://careers.vtgdefense.com/jobs/10180?icims=1",
+        "location": "McLean, Virginia",
+        "country": "USA"
+      },
+      {
+        "company": "VTG",
+        "role": "SME Software Engineer",
+        "link": "https://careers.vtgdefense.com/jobs/10179?icims=1",
+        "location": "Chantilly, Virginia",
+        "country": "USA"
+      },
+      {
+        "company": "VTG",
+        "role": "SME Software Engineer",
+        "link": "https://careers.vtgdefense.com/jobs/10178?icims=1",
+        "location": "Chantilly, Virginia",
+        "country": "USA"
+      },
+      {
+        "company": "Wabtec",
+        "role": "Sr Network Security Engineer",
+        "link": "https://jobs.smartrecruiters.com/Wabtec/3743990017453056",
+        "location": "Pittsburgh, PA, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Wabtec",
+        "role": "Sr Network Security Engineer",
+        "link": "https://jobs.smartrecruiters.com/Wabtec/3743990017452976",
+        "location": "Pittsburgh, PA, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Westinghouse Electric Company, LLC",
+        "role": "Summer Intern - Control Systems Engineering",
+        "link": "http://careers.westinghousenuclear.com/job/Warrendale-Summer-Intern-Control-Systems-Engineering-PA-15086/1437016300/",
+        "location": "Warrendale, PA, US",
+        "country": "USA"
+      },
+      {
+        "company": "Woven-by-toyota",
+        "role": "Machine Learning Platform Engineer (Internship)",
+        "link": "https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c",
+        "location": "Palo Alto, CA",
+        "country": "USA"
+      },
+      {
+        "company": "Wyetech",
+        "role": "SE1/ISSO-System Engineer",
+        "link": "https://wyetech.applytojob.com/apply/wATfbInerf",
+        "location": "Annapolis Junction, MD",
+        "country": "USA"
+      },
+      {
+        "company": "Wyetech",
+        "role": "SE2- System Engineer",
+        "link": "https://wyetech.applytojob.com/apply/AXybLsOHrf",
+        "location": "Annapolis Junction, MD",
+        "country": "USA"
+      },
+      {
+        "company": "Wyetech",
+        "role": "SE2-System Engineer",
+        "link": "https://wyetech.applytojob.com/apply/0hviDuYxBv",
+        "location": "Annapolis Junction, MD",
+        "country": "USA"
+      },
+      {
+        "company": "Wyetech",
+        "role": "SWE2- Software Engineer",
+        "link": "https://wyetech.applytojob.com/apply/O4ej6JcXf3",
+        "location": "Annapolis Junction, MD",
+        "country": "USA"
+      }
+    ]
+  }
+]
