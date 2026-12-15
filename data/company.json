@@ -724,6 +724,16 @@
     "urls": []
   },
   {
+    "name": "Actfore",
+    "ats": "bamboohr",
+    "identifier": "actfore",
+    "domain": "https://actfore.bamboohr.com",
+    "page": "https://actfore.bamboohr.com/careers/list",
+    "urls": [
+      "https://actfore.bamboohr.com/careers/58/"
+    ]
+  },
+  {
     "name": "actian",
     "ats": "lever",
     "identifier": "actian",
@@ -5174,6 +5184,16 @@
     ]
   },
   {
+    "name": "Ametek, Inc.",
+    "ats": "successfactors",
+    "identifier": "jobs.ametek.com",
+    "domain": "https://jobs.ametek.com",
+    "page": "https://jobs.ametek.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors"
+    ]
+  },
+  {
     "name": "amfam",
     "ats": "workday",
     "identifier": "amfam-amfamgroupinterncareers",
@@ -7737,6 +7757,8 @@
       "https://apply.workable.com/bask-health-1/j/F0E122E877",
       "https://apply.workable.com/botpress/j/16C68A50A7/apply",
       "https://apply.workable.com/botpress/j/9B3CB646E8/apply",
+      "https://apply.workable.com/coldquanta/j/762CA7A812/apply",
+      "https://apply.workable.com/coldquanta/j/C9C9A6A200/apply",
       "https://apply.workable.com/cwill-us/j/1BC6285A3C",
       "https://apply.workable.com/datavisor-jobs/j/26662D53C4/apply",
       "https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6",
@@ -8326,6 +8348,16 @@
     "page": "https://ascendanalytics.bamboohr.com/careers/list",
     "urls": [
       "https://ascendanalytics.bamboohr.com/careers/42"
+    ]
+  },
+  {
+    "name": "Ascend Learning, LLC",
+    "ats": "successfactors",
+    "identifier": "ascendlearning.jobs.hr.cloud.sap",
+    "domain": "https://ascendlearning.jobs.hr.cloud.sap",
+    "page": "https://ascendlearning.jobs.hr.cloud.sap/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors"
     ]
   },
   {
@@ -11256,6 +11288,16 @@
     "page": "https://bloomberg.wd1.myworkdayjobs.com/wday/cxs/bloomberg/Bloombergindustrygroup_External_Career_Site/jobs",
     "urls": [
       "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Data-Analyst-Intern_145487"
+    ]
+  },
+  {
+    "name": "bloomberg.avature.net",
+    "ats": "none",
+    "identifier": "bloomberg.avature.net",
+    "domain": "https://bloomberg.avature.net",
+    "page": "",
+    "urls": [
+      "https://bloomberg.avature.net/careers/JobDetail/46587"
     ]
   },
   {
@@ -14475,6 +14517,7 @@
       "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/SME-Software-Developer---REMOTE_334096",
       "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Senior-Business-Systems-Analyst_333509",
       "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Developer_334461",
+      "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752",
       "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Test-Engineer-Intern---Spring-2027_333422",
       "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Systems-Engineer---Data---Automation_334591",
       "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/WebMethods-Systems-Engineer_334827-1",
@@ -15139,6 +15182,7 @@
       "https://careers.capgemini.com/job/New-York%2C-NY-Java-Full-Stack-Engineer-NY-10001/1447806033/",
       "https://careers.capgemini.com/job/New-York%2C-NY-Python-AI-FullStack-Engineer-NY-10001/1453824033/",
       "https://careers.capgemini.com/job/New-York%2C-NY-Software-Engineer-NY-10001/1435972133/",
+      "https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors",
       "https://careers.capgemini.com/job/Pune-Java-Fullstack-Developer-%28Java-%2B-Angular-ReactJS%29/1454524433/",
       "https://careers.capgemini.com/job/Roma-Software-Engineer-C%2B%2BQT/1389219333/",
       "https://careers.capgemini.com/job/SCHILTIGHEIM-Software-Engineer-Java/1282265101/",
@@ -16533,6 +16577,17 @@
       "https://career-schwab.icims.com/jobs/134505/java---python-backend-developer/job",
       "https://career-schwab.icims.com/jobs/134998/java-software-engineer/job",
       "https://career-schwab.icims.com/jobs/134999/full-stack-java-software-engineer/job"
+    ]
+  },
+  {
+    "name": "Careers",
+    "ats": "successfactors",
+    "identifier": "netjets.jobs.hr.cloud.sap",
+    "domain": "https://netjets.jobs.hr.cloud.sap",
+    "page": "https://netjets.jobs.hr.cloud.sap/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors",
+      "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426880100/?ats=successfactors"
     ]
   },
   {
@@ -18796,6 +18851,8 @@
     "domain": "https://careers.celestica.com",
     "page": "https://careers.celestica.com/services/rss/job/?locale=en_US",
     "urls": [
+      "https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors",
+      "https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors",
       "https://careers.celestica.com/job/Guindy%2C-Chennai-Infrastructure-Automation-Engineer-TN/1456660933/",
       "https://careers.celestica.com/job/Johor-Bahru-Shopfloor-System%2C-AI-Engineer-01/1456753133/",
       "https://careers.celestica.com/job/Johor-Bahru-Shopfloor-System-Engineer-01/1456750333/",
@@ -20719,6 +20776,16 @@
     "domain": "https://cnoinc.wd5.myworkdayjobs.com/careers",
     "page": "https://cnoinc.wd5.myworkdayjobs.com/wday/cxs/cnoinc/careers/jobs",
     "urls": []
+  },
+  {
+    "name": "Coats",
+    "ats": "jazzhr",
+    "identifier": "coatscompany.applytojob.com",
+    "domain": "https://coatscompany.applytojob.com",
+    "page": "https://coatscompany.applytojob.com/apply/jobs",
+    "urls": [
+      "https://coatscompany.applytojob.com/apply/xmIXUT9gOS/Embedded-Software-Engineer-I"
+    ]
   },
   {
     "name": "CoBank",
@@ -27123,6 +27190,16 @@
     ]
   },
   {
+    "name": "Foot Locker",
+    "ats": "icims",
+    "identifier": "careers.footlocker.com",
+    "domain": "https://careers.footlocker.com",
+    "page": "https://careers.footlocker.com/api/jobs",
+    "urls": [
+      "https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us"
+    ]
+  },
+  {
     "name": "Ford Global",
     "ats": "oraclecloud",
     "identifier": "efds.fa.em5.oraclecloud.com",
@@ -28353,6 +28430,7 @@
       "https://careers-gdms.icims.com/jobs/89952/software-test-engineering-intern/job",
       "https://careers-gdms.icims.com/jobs/89953/systems-engineering-intern/job",
       "https://careers-gdms.icims.com/jobs/90350/advanced-systems-engineer-%7c-mda-se%26i-tools-integrator/job",
+      "https://careers-gdms.icims.com/jobs/90612/software-intern-engineer/job",
       "https://careers-gdms.icims.com/jobs/90645/intern-engineer--systems/job"
     ]
   },
@@ -40911,7 +40989,8 @@
     "page": "",
     "urls": [
       "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260000AB",
-      "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260001P3"
+      "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260001P3",
+      "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1"
     ]
   },
   {
@@ -41182,6 +41261,16 @@
     "urls": [
       "https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-Remote/Data-Scientist_JR0152158-2",
       "https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-TX-Irving/Graduate-Cyber-Security-Analyst--Cyber-Academy-_JR0152816"
+    ]
+  },
+  {
+    "name": "mdtkangaroo",
+    "ats": "workday",
+    "identifier": "mdtkangaroo-minimedcareers",
+    "domain": "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers",
+    "page": "https://mdtkangaroo.wd108.myworkdayjobs.com/wday/cxs/mdtkangaroo/MiniMedCareers/jobs",
+    "urls": [
+      "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737"
     ]
   },
   {
@@ -43575,6 +43664,7 @@
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/United-Kingdom-Offsite-ZUK99/Systems-Engineer_R68202",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/United-Kingdom-Offsite-ZUK99/Technical-Support-Engineer_R64507",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/United-Kingdom-Offsite-ZUK99/UX-Researcher_R68323",
+      "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Sr-Business-System-Analyst---Supply-Chain--US-Remote-_R66248-1",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-US-Offsite/Software-Engineer--R60390-Copy-_R70008",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Uxbridge-UK-ZUK131/Cloud-Platform-Engineer_R65767",
@@ -48513,6 +48603,16 @@
     ]
   },
   {
+    "name": "Peraton",
+    "ats": "icims",
+    "identifier": "peraton.jibeapply.com",
+    "domain": "https://peraton.jibeapply.com",
+    "page": "https://peraton.jibeapply.com/api/jobs",
+    "urls": [
+      "https://peraton.jibeapply.com/jobs/184572?icims=1&lang=en-us"
+    ]
+  },
+  {
     "name": "Perchwell",
     "ats": "ashby",
     "identifier": "Perchwell",
@@ -50766,7 +50866,8 @@
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648416",
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4663112",
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4669574",
-      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129"
+      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129",
+      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206"
     ]
   },
   {
@@ -50814,12 +50915,16 @@
     "domain": "https://recruiting2.ultipro.com",
     "page": "",
     "urls": [
+      "https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b",
       "https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=63980dd2-ba31-4338-b0a6-2556736485a1",
       "https://recruiting2.ultipro.com/KIN1010KNGL/JobBoard/f915a6d0-9b98-4b5e-992b-83828a3d66d6/OpportunityDetail?opportunityId=f6072d74-9ed1-4eab-9525-8b0551691787",
       "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=7eb5c04b-2e0c-4485-a005-aacb831a23ba",
       "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=d159c041-eb0e-4505-913f-aa006818d620",
       "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=dc55a112-5c5a-45ca-aad6-945833ab4143",
       "https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338",
+      "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc",
+      "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=209c7b7f-cd94-47ce-854c-e9be9df91db1",
+      "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=2b5688b9-4ce8-4da8-9909-5a8c783c9d03",
       "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef",
       "https://recruiting2.ultipro.com/aud1001audv/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=00243c22-9228-4aab-8146-9699c52b1fa0",
       "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=f8490955-c876-418d-9722-254f4c7306d9",
@@ -54761,7 +54866,9 @@
     "identifier": "siemens.avature.net",
     "domain": "https://siemens.avature.net",
     "page": "",
-    "urls": []
+    "urls": [
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/533027"
+    ]
   },
   {
     "name": "Sierra",
@@ -57818,6 +57925,7 @@
       "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1430200500/",
       "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1437083400/",
       "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/",
+      "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Switch-Design-Cali/1458631000/?ats=successfactors",
       "https://jobs.supermicro.com/job/San-Jose-System-Debug-Engineer-Cali/1417992500/",
       "https://jobs.supermicro.com/job/San-Jose-System-Engineer-Cali/1356043100/",
       "https://jobs.supermicro.com/job/San-Jose-System-Engineer-Cali/1406460100/",
@@ -58146,7 +58254,8 @@
     "domain": "https://synopsys.avature.net",
     "page": "",
     "urls": [
-      "https://synopsys.avature.net/careers/JobDetail/19805"
+      "https://synopsys.avature.net/careers/JobDetail/19805",
+      "https://synopsys.avature.net/careers/JobDetail/20050"
     ]
   },
   {
@@ -58688,6 +58797,7 @@
       "https://www.tesla.com/careers/search/job/283274",
       "https://www.tesla.com/careers/search/job/283950",
       "https://www.tesla.com/careers/search/job/283994",
+      "https://www.tesla.com/careers/search/job/283996",
       "https://www.tesla.com/careers/search/job/284003",
       "https://www.tesla.com/careers/search/job/284004",
       "https://www.tesla.com/careers/search/job/284275",
@@ -64856,6 +64966,7 @@
     "page": "",
     "urls": [
       "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1",
+      "https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=560273"
     ]
