@@ -4656,6 +4656,7 @@
       "https://amazon.jobs/en/jobs/10621544",
       "https://amazon.jobs/en/jobs/10621963",
       "https://amazon.jobs/en/jobs/10622064",
+      "https://amazon.jobs/en/jobs/10622146/software-engineering-intern",
       "https://amazon.jobs/en/jobs/10622148/software-engineering-intern",
       "https://amazon.jobs/en/jobs/10622149/software-engineering-intern",
       "https://amazon.jobs/en/jobs/10622150/software-engineering-intern",
@@ -5997,6 +5998,16 @@
     "page": "https://angelhost.bamboohr.com/careers/list",
     "urls": [
       "https://angelhost.bamboohr.com/careers/123/"
+    ]
+  },
+  {
+    "name": "angi",
+    "ats": "ashby",
+    "identifier": "angi",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/angi",
+    "urls": [
+      "https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531"
     ]
   },
   {
@@ -13360,6 +13371,16 @@
     ]
   },
   {
+    "name": "businessolver",
+    "ats": "greenhouse",
+    "identifier": "businessolver",
+    "domain": "https://www.businessolver.com",
+    "page": "https://boards-api.greenhouse.io/v1/boards/businessolver/jobs",
+    "urls": [
+      "https://www.businessolver.com/careers/openings/?gh_jid=8487756"
+    ]
+  },
+  {
     "name": "businessolverinvitationonly",
     "ats": "greenhouse",
     "identifier": "businessolverinvitationonly",
@@ -16688,6 +16709,16 @@
       "https://career-schwab.icims.com/jobs/134998/java-software-engineer/job",
       "https://career-schwab.icims.com/jobs/134999/full-stack-java-software-engineer/job",
       "https://career-schwab.icims.com/jobs/135427/.net-fullstack-developer/job"
+    ]
+  },
+  {
+    "name": "career5.successfactors.eu",
+    "ats": "none",
+    "identifier": "career5.successfactors.eu",
+    "domain": "https://career5.successfactors.eu",
+    "page": "",
+    "urls": [
+      "https://career5.successfactors.eu/career?career_ns=job_listing&company=capgemitecP3&career_job_req_id=613057"
     ]
   },
   {
@@ -21079,6 +21110,17 @@
     "urls": [
       "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Santa-Clara-CA---USA-Office/Software-Engineering-Intern--Summer-2027-_R04791-2",
       "https://cohesity.wd5.myworkdayjobs.com/cohesity_careers/job/Bangalore---India-Office/Software-Engineer--Full-Stack-_R04280"
+    ]
+  },
+  {
+    "name": "cohnreznick.tal.net",
+    "ats": "none",
+    "identifier": "cohnreznick.tal.net",
+    "domain": "https://cohnreznick.tal.net",
+    "page": "",
+    "urls": [
+      "https://cohnreznick.tal.net/vx/candidate/so/pm/1/pl/2/opp/10393-Back-End-Developer-Summer-2027-Internship-Boca-Raton-Jupiter-Miami-or-Sunrise-FL",
+      "https://cohnreznick.tal.net/vx/candidate/so/pm/1/pl/2/opp/10394-front-end-developer-summer-2027-internship-austin-or-dallas-tx"
     ]
   },
   {
@@ -36366,6 +36408,7 @@
       "https://jobs.jobvite.com/mckinstry/job/oVobBfwP",
       "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/metropolitantransportationauthority/job/oOvWAfwz?nl=1&nl=1&fr=false",
+      "https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/nlight/job/ozLbBfwQ",
       "https://jobs.jobvite.com/nlight/job/ozLbBfwQ?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/src-inc/job/o8lHAfwu",
@@ -38166,6 +38209,7 @@
       "https://jobs.l3harris.com/job/Rockwall-Intern,-Software-Engineer-TX-75032/1443682400/?ats=successfactors",
       "https://jobs.l3harris.com/job/Sacramento-Specialist%2C-Application-Developer-Full-Stack-Developer-CA-95833/1437752400/",
       "https://jobs.l3harris.com/job/Salt-Lake-City-Assoc,-Software-Engineer-(New-Grad-Salt-Lake-City,-UT)-1-1-1-UT-84117/1424142200/?ats=successfactors",
+      "https://jobs.l3harris.com/job/Salt-Lake-City-Associate,-Software-Engineer-UT-84116/1458805500/?ats=successfactors",
       "https://jobs.l3harris.com/job/Salt-Lake-City-Data-Engineer-UT-84116/1441975700/",
       "https://jobs.l3harris.com/job/Salt-Lake-City-Intern,-Software-Engineer-(Salt-Lake-City,-UT)-UT-84116/1415358400/?ats=successfactors",
       "https://jobs.l3harris.com/job/Salt-Lake-City-Intern,-Software-Engineer-(Salt-Lake-City,-UT)-UT-84116/1418569700/?ats=successfactors",
@@ -51445,7 +51489,9 @@
       "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=209c7b7f-cd94-47ce-854c-e9be9df91db1",
       "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=2b5688b9-4ce8-4da8-9909-5a8c783c9d03",
       "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef",
+      "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8",
       "https://recruiting2.ultipro.com/aud1001audv/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=00243c22-9228-4aab-8146-9699c52b1fa0",
+      "https://recruiting2.ultipro.com/boi1001bois/jobboard/d37b562e-1487-4cc9-8cc4-d95be5cacd55/opportunitydetail?opportunityid=6119eae6-8d37-4d79-95fb-f9194561340e",
       "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=f8490955-c876-418d-9722-254f4c7306d9",
       "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=fcc43164-f08a-4252-aa1b-4707337a92d4",
       "https://recruiting2.ultipro.com/goo1038gomn/JobBoard/75022464-9dbd-43d2-af44-2840603d5823/OpportunityDetail?opportunityId=016d2b83-b435-4bb0-bb74-cb0555970a87",
@@ -54567,6 +54613,16 @@
     ]
   },
   {
+    "name": "Scotiabank",
+    "ats": "successfactors",
+    "identifier": "jobs.scotiabank.com",
+    "domain": "https://jobs.scotiabank.com",
+    "page": "https://jobs.scotiabank.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors"
+    ]
+  },
+  {
     "name": "scout-ai",
     "ats": "ashby",
     "identifier": "scout-ai",
@@ -54590,6 +54646,16 @@
     "urls": [
       "https://job-boards.greenhouse.io/scoutspace/jobs/5489231008",
       "https://job-boards.greenhouse.io/scoutspace/jobs/5489235008"
+    ]
+  },
+  {
+    "name": "seacorp.csod.com",
+    "ats": "none",
+    "identifier": "seacorp.csod.com",
+    "domain": "https://seacorp.csod.com",
+    "page": "",
+    "urls": [
+      "https://seacorp.csod.com/ux/ats/careersite/5/home/requisition/1995?c=seacorp"
     ]
   },
   {
@@ -59383,7 +59449,8 @@
       "https://www.tesla.com/careers/search/job/291577",
       "https://www.tesla.com/careers/search/job/291706",
       "https://www.tesla.com/careers/search/job/291767",
-      "https://www.tesla.com/careers/search/job/291830"
+      "https://www.tesla.com/careers/search/job/291830",
+      "https://www.tesla.com/careers/search/job/293013"
     ]
   },
   {
@@ -62904,6 +62971,16 @@
     "page": "https://us-careers-rivian.icims.com/jobs/search",
     "urls": [
       "https://us-careers-rivian.icims.com/jobs/37339/login"
+    ]
+  },
+  {
+    "name": "us-corp-footlocker",
+    "ats": "icims",
+    "identifier": "us-corp-footlocker",
+    "domain": "https://us-corp-footlocker.icims.com",
+    "page": "https://us-corp-footlocker.icims.com/jobs/search",
+    "urls": [
+      "https://us-corp-footlocker.icims.com/jobs/75798/job?in_iframe=1"
     ]
   },
   {
