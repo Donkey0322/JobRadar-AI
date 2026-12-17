@@ -1,1 +1,156 @@
-[]
+[
+  {
+    "name": "batches/cj560x0nxr27a7pfejdk38v0jwvjs609mb2q",
+    "submittedAt": "2026-12-17T15:04:27.142Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Caci",
+        "role": "Software Engineer",
+        "link": "https://searchcareers.caci.com/careers/job/1443155192346?domain=caci.com&8fold_id=1443155192346",
+        "location": "Aberdeen Proving Ground, MD, US",
+        "country": "USA"
+      },
+      {
+        "company": "Caci",
+        "role": "NASA Space Reactor-1 (SR-1) Software and Avionics Laboratory (SSAL) Test Facility Integration Engineer",
+        "link": "https://searchcareers.caci.com/careers/job/1443155192606?domain=caci.com&8fold_id=1443155192606",
+        "location": "Houston, TX, US",
+        "country": "USA"
+      },
+      {
+        "company": "Capitalone",
+        "role": "Full Stack Engineer 4",
+        "link": "https://www.capitalonecareers.com/job/richmond/full-stack-engineer-4/1732/104720056640",
+        "location": "Richmond, VA",
+        "country": "USA"
+      },
+      {
+        "company": "Capitalone",
+        "role": "Full Stack Engineer 4 (Java, AWS)",
+        "link": "https://www.capitalonecareers.com/job/mclean/full-stack-engineer-4-java-aws/1732/104720056048",
+        "location": "McLean, VA",
+        "country": "USA"
+      },
+      {
+        "company": "Capitalone",
+        "role": "Full-stack Engineer 4",
+        "link": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Wilmington-DE/Full-stack-Engineer-4_R1006743-1",
+        "location": "Wilmington, DE",
+        "country": "USA"
+      },
+      {
+        "company": "Capitalone",
+        "role": "Full-stack Engineer 4",
+        "link": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1007859-1",
+        "location": "3 Locations",
+        "country": "Unsure"
+      },
+      {
+        "company": "Hearst",
+        "role": "Security Engineer - Hybrid (Tampa)",
+        "link": "https://job-boards.greenhouse.io/hearst/jobs/4557223009",
+        "location": "Tampa, FL, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Cybersecurity GRC Risk Analyst",
+        "link": "https://jobs.lever.co/jobgether/703e305f-81fb-48d6-aa60-0181c59a4bc5",
+        "location": "US",
+        "country": "USA"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Developer Advocate, AI Enablement",
+        "link": "https://jobs.lever.co/jobgether/8202d80f-79af-4bab-b281-42557a950a40",
+        "location": "US",
+        "country": "USA"
+      },
+      {
+        "company": "Jobgether",
+        "role": "SAP Analytics Cloud Developer",
+        "link": "https://jobs.lever.co/jobgether/28a7e52c-458d-409a-9dbb-ac883b9cd91a",
+        "location": "US",
+        "country": "USA"
+      },
+      {
+        "company": "Ascension",
+        "role": "Clinical Data Analyst",
+        "link": "https://jobs.ascension.org/us/en/job/39540?ph_id=39540",
+        "location": "Saint Louis, MO, 63134",
+        "country": "USA"
+      },
+      {
+        "company": "Kimley-horn",
+        "role": "Software Developer",
+        "link": "https://careers.kimley-horn.com/jobs/34001?icims=1",
+        "location": "Phoenix, Arizona",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Information System Security Engineer (ISSE)",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478497803?domain=lockheedmartin.com&8fold_id=996478497803",
+        "location": "Hanover, MD",
+        "country": "USA"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Project Management F-35 Training System Development and Modernization",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478543107?domain=lockheedmartin.com&8fold_id=996478543107",
+        "location": "Orlando, FL",
+        "country": "USA"
+      },
+      {
+        "company": "Palantir",
+        "role": "Software Engineer - Connectivity Platform and Product",
+        "link": "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b",
+        "location": "New York, NY",
+        "country": "USA"
+      },
+      {
+        "company": "Peraton",
+        "role": "AI/ML Software Engineer",
+        "link": "https://careers-peraton.icims.com/jobs/184867/ai-ml-software-engineer/job",
+        "location": "Unsure",
+        "country": "Unsure"
+      },
+      {
+        "company": "Peraton",
+        "role": "AI/ML Software Engineer",
+        "link": "https://peraton.jibeapply.com/jobs/184867?icims=1",
+        "location": "Fort Meade, Maryland",
+        "country": "USA"
+      },
+      {
+        "company": "Sherwin-Williams",
+        "role": "Associate Full Stack Application Developer - Industrial Automation",
+        "link": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/jobs/job/2631559",
+        "location": "Cleveland, OH, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Starburst",
+        "role": "Software Engineer",
+        "link": "https://job-boards.greenhouse.io/starburst/jobs/5513586008",
+        "location": "Boston, MA",
+        "country": "USA"
+      },
+      {
+        "company": "Systems Planning and Analysis",
+        "role": "Flight Software Development SME",
+        "link": "https://spa.jibeapply.com/jobs/24047?icims=1",
+        "location": "Chantilly, Virginia",
+        "country": "USA"
+      },
+      {
+        "company": "Trinzic",
+        "role": "EOI - Systems Safety Engineer",
+        "link": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Adelaide-South-Australia-Australia/EOI---Systems-Safety-Engineer_R3002282",
+        "location": "6 Locations",
+        "country": "Unsure"
+      }
+    ]
+  }
+]
