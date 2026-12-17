@@ -19308,6 +19308,7 @@
     "domain": "https://centene.wd5.myworkdayjobs.com/centene_external",
     "page": "https://centene.wd5.myworkdayjobs.com/wday/cxs/centene/centene_external/jobs",
     "urls": [
+      "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592",
       "https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-FL/Data-Analyst-IV-Enterprise-Business-Operations-Services_1667104-1",
       "https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MI/Data-Analyst-IV--Healthcare-Analytics-_1670832",
       "https://centene.wd5.myworkdayjobs.com/centene_external/job/Remote-MO/Cloud-Platform-Engineer-I_1671976",
@@ -26361,6 +26362,7 @@
       "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23412",
       "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23413",
       "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23421",
+      "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855",
       "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/9932"
     ]
   },
@@ -36928,7 +36930,8 @@
       "https://jobs.nvidia.com/careers/job/893398824101",
       "https://jobs.nvidia.com/careers/job/893399093853",
       "https://jobs.nvidia.com/careers/job/893399093857",
-      "https://jobs.nvidia.com/careers/job/893399096562"
+      "https://jobs.nvidia.com/careers/job/893399096562",
+      "https://jobs.nvidia.com/careers/job/893399385902"
     ]
   },
   {
@@ -44707,6 +44710,7 @@
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Penang-Malaysia/Software-Test-Engineer_R68957",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Penang-Malaysia/Software-Test-Engineer_R68958",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68363",
+      "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Software-Engineer_R62561",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/DSP--Digital-Signal-Processing--Software-Engineering-Intern---Summer-2027_R68734",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Software-Engineering-Intern---Summer-2027_R69136",
@@ -46495,6 +46499,7 @@
     "urls": [
       "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE--Inc-Innovation-Underfoot-Systems-Engineer-Graduate-Internship_R-94431",
       "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294",
+      "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041",
       "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer_R-96465",
       "https://nike.wd1.myworkdayjobs.com/nke/job/Karnataka-India/Information-Security-Platform-Engineer--ITC_R-96899-1",
       "https://nike.wd1.myworkdayjobs.com/nke/job/Karnataka-India/Software-Engineer-I--ITC_R-89081",
@@ -48279,6 +48284,16 @@
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769",
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354138",
       "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/job/350824"
+    ]
+  },
+  {
+    "name": "oregonstate",
+    "ats": "workday",
+    "identifier": "oregonstate-osu_careers_site",
+    "domain": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site",
+    "page": "https://oregonstate.wd501.myworkdayjobs.com/wday/cxs/oregonstate/OSU_Careers_Site/jobs",
+    "urls": [
+      "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-LVFS-Web-Developer----CASS-Software-Development-Group_JR0002266"
     ]
   },
   {
@@ -55164,7 +55179,8 @@
       "https://job-boards.greenhouse.io/schonfeld/jobs/8331064",
       "https://job-boards.greenhouse.io/schonfeld/jobs/8346891",
       "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
-      "https://job-boards.greenhouse.io/schonfeld/jobs/8430252"
+      "https://job-boards.greenhouse.io/schonfeld/jobs/8430252",
+      "https://job-boards.greenhouse.io/schonfeld/jobs/8498389"
     ]
   },
   {
