@@ -23548,6 +23548,16 @@
     "urls": []
   },
   {
+    "name": "Disco Technology Inc",
+    "ats": "rippling",
+    "identifier": "careers-at-disco",
+    "domain": "https://ats.rippling.com",
+    "page": "https://api.rippling.com/platform/api/ats/v1/board/careers-at-disco/jobs",
+    "urls": [
+      "https://ats.rippling.com/careers-at-disco/jobs/d4636dcb-0baf-47dc-8715-082616b3a288"
+    ]
+  },
+  {
     "name": "Discount Tire",
     "ats": "icims",
     "identifier": "discounttire.jibeapply.com",
@@ -36662,6 +36672,7 @@
       "https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/nlight/job/ozLbBfwQ",
       "https://jobs.jobvite.com/nlight/job/ozLbBfwQ?nl=1&nl=1&fr=false",
+      "https://jobs.jobvite.com/sdipresence/job/oQkeBfwJ?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/src-inc/job/o8lHAfwu",
       "https://jobs.jobvite.com/tylertech/job/oAVOAfwD?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/tylertech/job/oKQJAfwD?nl=1&nl=1&fr=false",
@@ -51854,6 +51865,7 @@
       "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=209c7b7f-cd94-47ce-854c-e9be9df91db1",
       "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=2b5688b9-4ce8-4da8-9909-5a8c783c9d03",
       "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef",
+      "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc",
       "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8",
       "https://recruiting2.ultipro.com/aud1001audv/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=00243c22-9228-4aab-8146-9699c52b1fa0",
       "https://recruiting2.ultipro.com/boi1001bois/jobboard/d37b562e-1487-4cc9-8cc4-d95be5cacd55/opportunitydetail?opportunityid=6119eae6-8d37-4d79-95fb-f9194561340e",
@@ -63378,6 +63390,16 @@
     "page": "https://api.ashbyhq.com/posting-api/job-board/Unwrap",
     "urls": [
       "https://jobs.ashbyhq.com/Unwrap/6c88ea33-2143-4f57-97a6-c2e2d703f8bd"
+    ]
+  },
+  {
+    "name": "uop.avature.net",
+    "ats": "none",
+    "identifier": "uop.avature.net",
+    "domain": "https://uop.avature.net",
+    "page": "",
+    "urls": [
+      "https://uop.avature.net/careers/JobDetail/26122"
     ]
   },
   {
