@@ -20664,7 +20664,8 @@
       "https://job-boards.greenhouse.io/clear/jobs/8070543",
       "https://job-boards.greenhouse.io/clear/jobs/8107053",
       "https://job-boards.greenhouse.io/clear/jobs/8241829",
-      "https://job-boards.greenhouse.io/clear/jobs/8259786"
+      "https://job-boards.greenhouse.io/clear/jobs/8259786",
+      "https://job-boards.greenhouse.io/clear/jobs/8486476"
     ]
   },
   {
@@ -21478,6 +21479,7 @@
     "domain": "https://www.comeet.com",
     "page": "",
     "urls": [
+      "https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578",
       "https://www.comeet.com/jobs/vastdata/43.001/top-graduate-software-engineer----v-force---rtp/F1.261"
     ]
   },
@@ -28545,6 +28547,16 @@
     "urls": []
   },
   {
+    "name": "gauntlet",
+    "ats": "lever",
+    "identifier": "gauntlet",
+    "domain": "https://jobs.lever.co",
+    "page": "https://api.lever.co/v0/postings/gauntlet?mode=json",
+    "urls": [
+      "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply"
+    ]
+  },
+  {
     "name": "gcmgrosvenor",
     "ats": "greenhouse",
     "identifier": "gcmgrosvenor",
@@ -31104,12 +31116,23 @@
     "urls": []
   },
   {
+    "name": "GreenLancer Energy, Inc.",
+    "ats": "rippling",
+    "identifier": "greenlancer",
+    "domain": "https://ats.rippling.com",
+    "page": "https://api.rippling.com/platform/api/ats/v1/board/greenlancer/jobs",
+    "urls": [
+      "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"
+    ]
+  },
+  {
     "name": "gresearch",
     "ats": "workday",
     "identifier": "gresearch-g-research",
     "domain": "https://gresearch.wd103.myworkdayjobs.com/g-research",
     "page": "https://gresearch.wd103.myworkdayjobs.com/wday/cxs/gresearch/g-research/jobs",
     "urls": [
+      "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
       "https://gresearch.wd103.myworkdayjobs.com/g-research/job/London-UK/AI-Engineer_R3544",
       "https://gresearch.wd103.myworkdayjobs.com/g-research/job/London-UK/Core-IP-Security-Software-Engineer_R3664",
       "https://gresearch.wd103.myworkdayjobs.com/g-research/job/London-UK/Data-Software-Engineer_R3714",
@@ -31860,6 +31883,17 @@
       "https://helsing.ai/jobs/5047139101?gh_jid=5047139101",
       "https://helsing.ai/jobs/5057072101?gh_jid=5057072101",
       "https://helsing.ai/jobs/5075130101?gh_jid=5075130101"
+    ]
+  },
+  {
+    "name": "helvarhelvarc-690395.careers.hibob.com",
+    "ats": "none",
+    "identifier": "helvarhelvarc-690395.careers.hibob.com",
+    "domain": "https://helvarhelvarc-690395.careers.hibob.com",
+    "page": "",
+    "urls": [
+      "https://helvarhelvarc-690395.careers.hibob.com/jobs/5d93b607-224f-4dcf-b471-62d71c0a33e6",
+      "https://helvarhelvarc-690395.careers.hibob.com/jobs/70bf68a9-df8b-4385-8c27-b8765507b66b"
     ]
   },
   {
@@ -36697,6 +36731,7 @@
     "domain": "https://jobs.dover.com",
     "page": "",
     "urls": [
+      "https://jobs.dover.com/clario/61236366-f15a-4052-a2cd-80e7337388f7",
       "https://jobs.dover.com/coreintels/e665c74e-d18d-4f3d-b568-ea134804953a",
       "https://jobs.dover.com/decoda-health/206b2863-dde9-4f61-9971-c2176c0fc805",
       "https://jobs.dover.com/diffuse-bio/8e7254fe-90cc-437d-b01a-4ba837ac19e6",
@@ -44226,6 +44261,7 @@
     "domain": "https://monolithicpower.wd12.myworkdayjobs.com/mps_careers",
     "page": "https://monolithicpower.wd12.myworkdayjobs.com/wday/cxs/monolithicpower/mps_careers/jobs",
     "urls": [
+      "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190",
       "https://monolithicpower.wd12.myworkdayjobs.com/mps_careers/job/Barcelona-Spain/Software-Engineer---New-Grad_R-1952",
       "https://monolithicpower.wd12.myworkdayjobs.com/mps_careers/job/Barcelona-Spain/Software-Engineer-Intern_R-1786",
       "https://monolithicpower.wd12.myworkdayjobs.com/mps_careers/job/Chengdu---China/IT-Software-Engineer-CN-Campus-_R-2091",
@@ -45034,6 +45070,16 @@
     "domain": "https://jobs.ashbyhq.com",
     "page": "https://api.ashbyhq.com/posting-api/job-board/nationgraph",
     "urls": []
+  },
+  {
+    "name": "nationsbenefits.breezy.hr",
+    "ats": "none",
+    "identifier": "nationsbenefits.breezy.hr",
+    "domain": "https://nationsbenefits.breezy.hr",
+    "page": "",
+    "urls": [
+      "https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply"
+    ]
   },
   {
     "name": "nationwide",
@@ -46400,6 +46446,16 @@
     "domain": "https://jobs.lever.co",
     "page": "https://api.lever.co/v0/postings/nimblerx?mode=json",
     "urls": []
+  },
+  {
+    "name": "ninjaholdings.breezy.hr",
+    "ats": "none",
+    "identifier": "ninjaholdings.breezy.hr",
+    "domain": "https://ninjaholdings.breezy.hr",
+    "page": "",
+    "urls": [
+      "https://ninjaholdings.breezy.hr/p/23a015fea536/apply"
+    ]
   },
   {
     "name": "ninjatrader",
@@ -48365,6 +48421,7 @@
       "https://jobs.paccar.com/job/Kirkland-Summer-2027-Warranty-Data-Analyst-Intern-WA-98033/1449176033/?ats=successfactors",
       "https://jobs.paccar.com/job/Lewisville-Control-System-Engineer-TX-75067/1433568633/",
       "https://jobs.paccar.com/job/Lewisville-Control-System-Engineer-TX-75067/1459424433/",
+      "https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors",
       "https://jobs.paccar.com/job/McKinney-Systems-Infrastructure-Analyst-TX-75069/1450497633/",
       "https://jobs.paccar.com/job/Mount-Vernon-Associate-System-Integration-and-Test-Engineer-WA-98273-9671/1454445133/",
       "https://jobs.paccar.com/job/Mount-Vernon-Software-Engineer-Data-&-Engineering-Applications-WA-98273-9671/1455347933/",
@@ -50127,7 +50184,8 @@
       "https://job-boards.greenhouse.io/planetlabs/jobs/8438943",
       "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
       "https://job-boards.greenhouse.io/planetlabs/jobs/8458229",
-      "https://job-boards.greenhouse.io/planetlabs/jobs/8458771"
+      "https://job-boards.greenhouse.io/planetlabs/jobs/8458771",
+      "https://job-boards.greenhouse.io/planetlabs/jobs/8496900"
     ]
   },
   {
