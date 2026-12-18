@@ -17,8 +17,10 @@ on:
   push:
     paths:
       - "config.json"
+      - "data/jobs.json"
       - "data/jobs.ndjson"
       - "data/opportunities.ndjson"
+      - "data/archive/jobs/jobs-*.ndjson"
       - "data/archive/opportunities-*.ndjson"
       - "src/modules/board/**"
 

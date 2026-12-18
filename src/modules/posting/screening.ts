@@ -204,11 +204,10 @@ export function isTechSeniorLevel(title: string) {
 }
 
 /**
- * Owner-only. Omitted from the setup issue form, so template installs stay hybrid.
- * When true, every discovered target is queued for batch analysis.
+ * Target titles are queued for the provider batch API.
  */
-export function usesBatchOnly() {
-  return CONFIG.dashboard?.batchOnly === true;
+export function shouldBatchAnalyze(title: string) {
+  return isNotifyCandidate(title);
 }
 
 /**
@@ -240,18 +239,6 @@ export function isNotifyCandidate(title: string) {
  */
 export function isTarget(title: string) {
   return isNotifyCandidate(title);
-}
-
-/**
- * Real-time vs batch routing after discovery.
- * Hybrid: notify titles stay on the real-time path, unspecified titles batch.
- * Batch-only dashboards queue every target title.
- */
-export function shouldBatchAnalyze(title: string, batchOnly = usesBatchOnly()) {
-  if (!isNotifyCandidate(title)) return false;
-  if (batchOnly) return true;
-
-  return !isNotifyTarget(title);
 }
 
 /**

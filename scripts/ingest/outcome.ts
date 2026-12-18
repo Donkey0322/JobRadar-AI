@@ -1,6 +1,7 @@
 import type { Posting, PostingAnalysisFailure } from "@/modules/posting";
 import type { Job } from "@/types";
 
+import { reopenFields } from "@/modules/opportunity/reopen";
 import { isAIEnabled } from "@/utils/ai/enabled";
 
 export type SkipKind = "idempotent" | "filter" | "ai-disabled" | "ineligible" | "dashboard";
@@ -24,6 +25,12 @@ interface BatchOutcome {
   job: Posting;
 }
 
+interface ReopenOutcome {
+  effect: "reopen";
+  job: Posting;
+  batch: boolean;
+}
+
 interface FailOutcome {
   effect: "fail";
   job: Posting;
@@ -36,10 +43,11 @@ interface NotifyOutcome {
   cost: number;
 }
 
-export type JobOutcome = DeadlineOutcome | SkipOutcome | BatchOutcome | FailOutcome | NotifyOutcome;
+export type JobOutcome = DeadlineOutcome | SkipOutcome | BatchOutcome | ReopenOutcome | FailOutcome | NotifyOutcome;
 
 export interface ResolveJobGates {
   keys: ReadonlySet<string>;
+  existingByKey?: ReadonlyMap<string, Job>;
   shouldStop: () => boolean;
   filter?: (job: Job) => Promise<boolean> | boolean;
 }
@@ -75,6 +83,10 @@ function batch(job: Posting): BatchOutcome {
   return { effect: "batch", job };
 }
 
+function reopen(job: Posting, batchNeeded: boolean): ReopenOutcome {
+  return { effect: "reopen", job, batch: batchNeeded };
+}
+
 function fail(job: Posting, failure: PostingAnalysisFailure): FailOutcome {
   return { effect: "fail", job, failure };
 }
@@ -87,6 +99,7 @@ export const Outcome = {
   deadline,
   skip,
   batch,
+  reopen,
   fail,
   notify,
 };
@@ -116,6 +129,18 @@ export function outcomeAfterAnalysis(job: Posting, cost: number): JobOutcome {
 }
 
 export async function resolveJob(job: Posting, gates: ResolveJobGates): Promise<JobOutcome> {
+  const existing = gates.existingByKey?.get(job.key());
+
+  if (existing?.expired) {
+    const fields = reopenFields(existing, new Date().toISOString());
+    job.postedAt = fields.postedAt;
+    job.reopenedAt = fields.reopenedAt;
+    job.expired = false;
+    job.jd = fields.jd;
+    if (!fields.batch) job.stop = undefined;
+    return Outcome.reopen(job, fields.batch);
+  }
+
   if (gates.keys.has(job.key())) {
     return Outcome.skip(job, "idempotent");
   }
@@ -128,19 +153,13 @@ export async function resolveJob(job: Posting, gates: ResolveJobGates): Promise<
     return Outcome.skip(job, "filter");
   }
 
-  if (job.shouldBatchAnalyze()) {
-    return Outcome.batch(job);
-  }
-
   if (!isAIEnabled()) {
     return Outcome.skip(job, "ai-disabled");
   }
 
-  const result = await job.analyze();
-
-  if (!result.jd) {
-    return Outcome.fail(job, result.failure ?? { stage: "fetch", error: result.error });
+  if (job.shouldBatchAnalyze()) {
+    return Outcome.batch(job);
   }
 
-  return outcomeAfterAnalysis(job, result.cost);
+  return Outcome.skip(job, "filter");
 }

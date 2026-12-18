@@ -14,7 +14,7 @@ export type OpportunityLedger = {
  * in-place reopen is visible. `preserve` keeps the stored `postedAt` when the
  * row already exists. Batch analysis uses that.
  */
-export type SeenPostedAt = "refresh" | "preserve";
+export type SeenPostedAt = "refresh" | "preserve" | "reopen";
 
 export function createOpportunityLedger(existing: Opportunity[]): OpportunityLedger {
   const indexByKey = new Map<string, number>();
@@ -44,8 +44,12 @@ export function recordSeenOpportunity(
   const existingIndex = ledger.indexByKey.get(key);
   const nextOpportunity: Opportunity = {
     ...job,
-    postedAt: resolvePostedAt(ledger, existingIndex, postedAt),
+    postedAt:
+      postedAt === "reopen" && job.postedAt
+        ? job.postedAt
+        : resolvePostedAt(ledger, existingIndex, postedAt),
     expired: false,
+    ...(postedAt === "reopen" && job.reopenedAt ? { reopenedAt: job.reopenedAt } : {}),
   };
 
   if (existingIndex !== undefined) {

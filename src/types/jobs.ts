@@ -15,16 +15,19 @@ export interface JD {
 }
 
 export interface Job {
-  id?: number;
   company: string;
   role: string;
   link: string;
   location: string;
 
-  // AI-parsed. `country` is classified from the listing title and location, and is
-  // kept when JD analysis is skipped. `jd` is parsed from the job description.
+  // Listing country. `jd.country` is the country parsed from the description.
   country?: (typeof COUNTRIES)[number];
   jd?: JD | null;
+  /** First time this posting was accepted. Reopen replaces it with the confirmation time. */
+  postedAt?: string;
+  expired?: boolean;
+  reopenedAt?: string;
+  stop?: JobStop;
 }
 
 /**
@@ -33,7 +36,7 @@ export interface Job {
  * budget on a temporary failure. `undetermined` is anything else, including
  * 403, a synthetic 404, and a parse failure.
  */
-export interface OpportunityStop {
+export interface JobStop {
   reason: "gone" | "exhausted" | "undetermined";
   code: number;
   /** Producer signal. `closed` is a synthetic 404, not an HTTP 404. */
@@ -41,8 +44,11 @@ export interface OpportunityStop {
   at: string;
 }
 
+export type OpportunityStop = JobStop;
+
 export interface Opportunity extends Job {
   postedAt: string;
   expired: boolean;
-  stop?: OpportunityStop;
+  reopenedAt?: string;
+  stop?: JobStop;
 }

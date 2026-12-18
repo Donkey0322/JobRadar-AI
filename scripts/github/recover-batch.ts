@@ -8,6 +8,7 @@ import {
   readFileSync,
   renameSync,
   rmSync,
+  statSync,
   writeFileSync,
 } from "node:fs";
 import { tmpdir } from "node:os";
@@ -39,7 +40,7 @@ const QUEUE_PATH = "data/batch/queue.ndjson";
 const INFLIGHT_PATH = "data/batch/inflight.json";
 const RESULTS_PATH = "data/batch/results.ndjson";
 const FAILURES_PATH = "data/batch/failures.ndjson";
-const TRACKING_PATHS = [QUEUE_PATH, INFLIGHT_PATH, RESULTS_PATH, FAILURES_PATH];
+const CANCELLED_PATH = "data/batch/cancelled.json";
 
 interface TrackedJob {
   link?: string;
@@ -48,6 +49,8 @@ interface TrackedJob {
   location?: string;
   country?: string;
   jd?: unknown;
+  postedAt?: string;
+  workId?: string;
   expired?: boolean;
   stop?: {
     reason?: string;
@@ -132,6 +135,11 @@ function indexRows(rows: TrackedJob[]): KeyIndex {
   return { first, count };
 }
 
+function workIdOf(job: { workId?: unknown } | undefined): string | undefined {
+  const value = job?.workId;
+  return typeof value === "string" && value.length > 0 ? value : undefined;
+}
+
 function queuedJob(job: TrackedJob): TrackedJob {
   return {
     company: job.company,
@@ -139,6 +147,8 @@ function queuedJob(job: TrackedJob): TrackedJob {
     link: job.link,
     location: job.location,
     ...(job.country ? { country: job.country } : {}),
+    ...(job.postedAt ? { postedAt: job.postedAt } : {}),
+    ...(job.workId ? { workId: job.workId } : {}),
   };
 }
 
@@ -251,7 +261,13 @@ function rowChanged(head: KeyIndex, work: KeyIndex, key: string): boolean {
  * Throws when a row changed this round and its JD cannot be replayed; the caller
  * must not commit or reset after that.
  */
-export function planBatchRecovery(head: BatchSnapshot, work: BatchSnapshot): RecoveryPlan {
+export function planBatchRecovery(
+  head: BatchSnapshot,
+  work: BatchSnapshot,
+  cancelled: { workIds?: readonly string[]; keys?: readonly string[] } = {}
+): RecoveryPlan {
+  const cancelledWorkIds = new Set(cancelled.workIds ?? []);
+  const cancelledKeys = new Set(cancelled.keys ?? []);
   const headJobs = indexRows(head.jobs);
   const headOpportunities = indexRows(head.opportunities);
   const workJobs = indexRows(work.jobs);
@@ -361,22 +377,44 @@ export function planBatchRecovery(head: BatchSnapshot, work: BatchSnapshot): Rec
   }
 
   const inflightKeys = new Set<string>();
+  const inflightWorkIds = new Map<string, Set<string>>();
 
   for (const batch of inflight) {
     for (const job of batch.jobs ?? []) {
       const key = jobKey(job);
 
-      if (key) {
-        inflightKeys.add(key);
-      }
+      if (!key) continue;
+
+      inflightKeys.add(key);
+      const id = workIdOf(job);
+      if (!id) continue;
+      const ids = inflightWorkIds.get(key) ?? new Set<string>();
+      ids.add(id);
+      inflightWorkIds.set(key, ids);
     }
   }
 
   const results: PendingResult[] = [];
   const seenResults = new Set<string>();
 
+  function sameInflightRound(result: PendingResult): boolean {
+    const id = workIdOf(result.job);
+    if (id) return inflightWorkIds.get(result.key)?.has(id) === true;
+    return inflightKeys.has(result.key);
+  }
+
+  function cancelledResult(result: PendingResult): boolean {
+    const id = workIdOf(result.job);
+    return id ? cancelledWorkIds.has(id) : cancelledKeys.has(result.key);
+  }
+
   function addResult(result: PendingResult) {
-    if (!result.key || inflightKeys.has(result.key) || seenResults.has(result.key)) {
+    if (
+      !result.key ||
+      seenResults.has(result.key) ||
+      sameInflightRound(result) ||
+      cancelledResult(result)
+    ) {
       return;
     }
 
@@ -428,6 +466,21 @@ export function planBatchRecovery(head: BatchSnapshot, work: BatchSnapshot): Rec
     }
 
     if (saved(key, source.jd)) {
+      continue;
+    }
+
+    // A catalog JD keeps only the work id stored on that row. An open round
+    // whose id does not match stays queued and is not finished by this JD.
+    const sourceId = workIdOf(source.row);
+    const openIds = new Set(
+      [...work.queue, ...work.inflight.flatMap((batch) => batch.jobs ?? [])].flatMap((job) => {
+        if (jobKey(job) !== key) return [];
+        const id = workIdOf(job);
+        return id ? [id] : [];
+      })
+    );
+
+    if (openIds.size > 0 && !(sourceId && openIds.has(sourceId))) {
       continue;
     }
 
@@ -492,12 +545,28 @@ export function planBatchRecovery(head: BatchSnapshot, work: BatchSnapshot): Rec
     return !opportunityStopSaved(headOpportunities.first.get(key), error, record.lastFailedAt);
   }
 
+  const replayedWorkIds = new Set(
+    results.flatMap((result) => {
+      const id = workIdOf(result.job);
+      return id ? [id] : [];
+    })
+  );
+
   const queue = work.queue.filter((job) => {
     const key = jobKey(job);
 
-    if (!key || inflightKeys.has(key) || saved(key, null)) {
+    if (!key || inflightKeys.has(key)) {
       return false;
     }
+
+    const id = workIdOf(job);
+
+    if (id) {
+      if (replayedWorkIds.has(id)) return false;
+      return !failed.has(key) || fetchStopPending(key);
+    }
+
+    if (saved(key, null)) return false;
 
     return !failed.has(key) || fetchStopPending(key);
   });
@@ -672,6 +741,72 @@ function gitShow(root: string, spec: string): string | null {
   }
 }
 
+function isNewCatalogFile(file: string): boolean {
+  return file === "data/jobs.json" || /^data\/archive\/jobs\/jobs-\d+\.ndjson$/.test(file);
+}
+
+function parseCatalogText(file: string, text: string): unknown[] {
+  if (file.endsWith(".json")) {
+    let parsed: unknown;
+
+    try {
+      parsed = JSON.parse(text);
+    } catch (error) {
+      throw new Error(`Invalid job catalog JSON: ${file}`, { cause: error });
+    }
+
+    if (!Array.isArray(parsed)) {
+      throw new Error(`Job catalog must be a JSON array: ${file}`);
+    }
+
+    return parsed;
+  }
+
+  return parseNdjson(file, text);
+}
+
+function catalogRows(files: string[], read: (file: string) => string | null): TrackedJob[] {
+  const catalog = files.filter(isNewCatalogFile).sort();
+  const rows: TrackedJob[] = [];
+
+  for (const file of catalog) {
+    const text = read(file);
+
+    if (text === null) {
+      throw new Error(`Cannot read catalog snapshot ${file}`);
+    }
+
+    rows.push(...asJobs(file, parseCatalogText(file, text)));
+  }
+
+  return rows;
+}
+
+function listWorkFiles(root: string): string[] {
+  const data = path.join(root, "data");
+
+  if (!existsSync(data)) return [];
+
+  const names: string[] = [];
+
+  function walk(directory: string, prefix: string) {
+    for (const name of readdirSync(directory)) {
+      const relative = `${prefix}${name}`;
+      const full = path.join(directory, name);
+
+      if (statSync(full).isDirectory()) {
+        walk(full, `${relative}/`);
+        continue;
+      }
+
+      names.push(relative);
+    }
+  }
+
+  walk(data, "data/");
+  return names;
+}
+
 function isDataset(file: string, kind: "jobs" | "opportunities"): boolean {
   const base = path.basename(file);
   return base === `${kind}.ndjson` || new RegExp(`^${kind}-\\d+\\.ndjson$`).test(base);
@@ -702,41 +837,19 @@ function datasetNames(root: string, names: string[], kind: "jobs" | "opportuniti
 }
 
 function readSnapshot(root: string, source: "head" | "work"): BatchSnapshot {
-  const headNames =
-    source === "head"
-      ? gitText(root, ["ls-tree", "-r", "--name-only", "HEAD", "--", "data"])
-          .split(/\r?\n/)
-          .filter((file) => file)
-      : [];
+  const names = source === "head" ? headNames(root) : listWorkFiles(root);
   const read = (file: string) =>
     source === "head" ? gitShow(root, `HEAD:${file}`) : readOptional(root, file);
+  const catalog = names.some(isNewCatalogFile) ? catalogRows(names, read) : null;
 
   const queueText = read(QUEUE_PATH) ?? "";
   const failureText = read(FAILURES_PATH) ?? "";
   const resultText = read(RESULTS_PATH) ?? "";
   const inflightText = read(INFLIGHT_PATH);
-  const names =
-    source === "head"
-      ? headNames
-      : [
-          ...datasetNames(
-            root,
-            existsSync(path.join(root, "data/jobs.ndjson")) ? ["data/jobs.ndjson"] : [],
-            "jobs"
-          ),
-          ...datasetNames(
-            root,
-            existsSync(path.join(root, "data/opportunities.ndjson"))
-              ? ["data/opportunities.ndjson"]
-              : [],
-            "opportunities"
-          ),
-          ...archiveNames(root),
-        ];
 
   return {
-    jobs: datasetText(root, datasetNames(root, names, "jobs"), read),
-    opportunities: datasetText(root, datasetNames(root, names, "opportunities"), read),
+    jobs: catalog ?? datasetText(root, datasetNames(root, names, "jobs"), read),
+    opportunities: catalog ?? datasetText(root, datasetNames(root, names, "opportunities"), read),
     queue: asJobs(QUEUE_PATH, parseNdjson(QUEUE_PATH, queueText)),
     inflight: asInflight(
       INFLIGHT_PATH,
@@ -747,6 +860,12 @@ function readSnapshot(root: string, source: "head" | "work"): BatchSnapshot {
   };
 }
 
+function headNames(root: string): string[] {
+  return gitText(root, ["ls-tree", "-r", "--name-only", "HEAD", "--", "data"])
+    .split(/\r?\n/)
+    .filter((file) => file);
+}
+
 function readOptional(root: string, file: string): string | null {
   const full = path.join(root, file);
 
@@ -755,16 +874,6 @@ function readOptional(root: string, file: string): string | null {
   }
 
   return readFileSync(full, "utf8");
-}
-
-function archiveNames(root: string): string[] {
-  const directory = path.join(root, "data/archive");
-
-  if (!existsSync(directory)) {
-    return [];
-  }
-
-  return readdirSync(directory).map((name) => `data/archive/${name}`);
 }
 
 function writeAtomic(root: string, file: string, body: string) {
@@ -785,15 +894,47 @@ function emit(committed: boolean) {
   process.stdout.write(line);
 }
 
+function cancelledSets(text: string | null): { workIds: string[]; keys: string[] } {
+  if (!text || text.trim() === "") return { workIds: [], keys: [] };
+
+  const parsed = JSON.parse(text) as unknown;
+
+  if (Array.isArray(parsed) && parsed.every((item) => typeof item === "string")) {
+    return { workIds: parsed, keys: [] };
+  }
+
+  if (!parsed || typeof parsed !== "object") {
+    throw new Error(`Invalid batch cancellation file: ${CANCELLED_PATH}`);
+  }
+
+  const record = parsed as { workIds?: unknown; keys?: unknown };
+  const workIds = Array.isArray(record.workIds) ? record.workIds : [];
+  const keys = Array.isArray(record.keys) ? record.keys : [];
+
+  if (workIds.some((item) => typeof item !== "string") || keys.some((item) => typeof item !== "string")) {
+    throw new Error(`Invalid batch cancellation file: ${CANCELLED_PATH}`);
+  }
+
+  return { workIds: workIds as string[], keys: keys as string[] };
+}
+
 function recover(root: string) {
   gitText(root, ["rev-parse", "--verify", "HEAD"]);
-  const plan = planBatchRecovery(readSnapshot(root, "head"), readSnapshot(root, "work"));
+  const cancelledFile = readOptional(root, CANCELLED_PATH);
+  const plan = planBatchRecovery(
+    readSnapshot(root, "head"),
+    readSnapshot(root, "work"),
+    cancelledSets(cancelledFile)
+  );
   const files = new Map<string, string>([
     [QUEUE_PATH, ndjson(plan.queue)],
     [INFLIGHT_PATH, `${JSON.stringify(plan.inflight, null, 2)}\n`],
     [RESULTS_PATH, ndjson(plan.results)],
     [FAILURES_PATH, ndjson(plan.failures)],
   ]);
+  if (cancelledFile !== null) {
+    files.set(CANCELLED_PATH, cancelledFile);
+  }
 
   for (const [file, body] of files) {
     writeAtomic(root, file, body);
@@ -801,8 +942,9 @@ function recover(root: string) {
 
   // Drop anything already staged, including a partial jobs write, before staging
   // the tracking files. The worktree itself is left alone until the commit exists.
+  // An existing cancellation file is committed unchanged so the later clean keeps it.
   gitText(root, ["reset", "-q"]);
-  gitText(root, ["add", "--", ...TRACKING_PATHS]);
+  gitText(root, ["add", "--", ...files.keys()]);
 
   if (git(root, ["diff", "--cached", "--quiet"]).status === 0) {
     gitText(root, ["reset", "--hard", "HEAD"]);

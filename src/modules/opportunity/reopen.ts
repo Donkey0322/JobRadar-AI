@@ -1,13 +1,46 @@
-import type { Opportunity } from "@/types/jobs";
+import type { Job, Opportunity } from "@/types/jobs";
 
 import { getJobKey } from "@/modules/ats/job-key";
 
-/**
- * In-place reopens bump `postedAt` but keep their original file position.
- * New jobs are appended at the end. So an active row whose `postedAt` is newer
- * than something after it in the file was updated in place → reopen.
- */
+export function usableCatalogJd(jd: Job["jd"]): jd is NonNullable<Job["jd"]> {
+  return Boolean(jd && jd.country && jd.category);
+}
+
+/** Confirmation time and whether the stored JD can be reused. */
+export function reopenFields(existing: Job, at: string): {
+  postedAt: string;
+  reopenedAt: string;
+  expired: false;
+  jd: Job["jd"];
+  batch: boolean;
+} {
+  const jd = usableCatalogJd(existing.jd) ? existing.jd : null;
+  return {
+    postedAt: at,
+    reopenedAt: at,
+    expired: false,
+    jd,
+    batch: jd === null,
+  };
+}
+
+/** Badge source after the catalog stores reopen explicitly. */
 export function detectReopenedKeys(opportunities: Opportunity[]): Set<string> {
+  const reopenedKeys = new Set<string>();
+
+  for (const job of opportunities) {
+    if (!job.expired && job.reopenedAt) reopenedKeys.add(getJobKey(job.link));
+  }
+
+  return reopenedKeys;
+}
+
+/**
+ * Historical inference used only when filling `reopenedAt` during migration.
+ * An active row whose `postedAt` is newer than a row appended after it was
+ * updated in place.
+ */
+export function inferReopenedKeys(opportunities: readonly Opportunity[]): Set<string> {
   const reopenedKeys = new Set<string>();
   let minPostedAtToTheRight = Number.POSITIVE_INFINITY;
 

@@ -6,16 +6,15 @@ import { RED_CROSS } from "@/constants/log";
 import type { BatchFailure } from "@/modules/posting/batch/failures";
 import type { JD, Job } from "@/types";
 import type {
-  AIResponse,
   BatchGenerateRequest,
   BatchGenerateResult,
   BatchJobStatus,
 } from "@/utils/ai/provider/utils";
 
 import { getJobKey } from "@/modules/ats/job-key";
+import { type AliasIndex, aliasIndex, withLiveAlias } from "@/modules/opportunity/alias";
 import { saveOpportunityStop, terminalOpportunityStop } from "@/modules/opportunity/stop";
-import analyzeJD, {
-  analyzeQualifications,
+import {
   formatJDPrompt,
   formatQualificationPrompt,
   getAnalyzeJDConfig,
@@ -33,34 +32,14 @@ import {
   toQueuedJob,
 } from "@/modules/posting/batch/failures";
 import { PendingResults } from "@/modules/posting/batch/results";
-import { isTemporaryJDFetch, JD_FETCH_OK } from "@/modules/posting/jd";
+import { rememberWorkIds } from "@/modules/posting/batch/work";
+import { isTemporaryJDFetch } from "@/modules/posting/jd";
 import { Posting } from "@/modules/posting/posting";
 import { batchInflight, batchQueue } from "@/store/batch";
+import { loadUrls } from "@/store/urls";
 import { AI_DEFAULT_MODEL, getAIProvider } from "@/utils/ai";
 import { isAIEnabled } from "@/utils/ai/enabled";
 import { logger } from "@/utils/logger";
-
-async function withQualifications(job: Job, jd: JD, rawJD: string, cost: number) {
-  const posting = Posting.from(job).setJD(jd);
-  const added = await posting.addQualifications(rawJD);
-
-  return { jd: posting.jd ?? jd, cost: cost + added.cost };
-}
-
-async function retrySpilled(
-  job: Job,
-  analyze: (rawJD: string) => Promise<AIResponse>
-): Promise<AIResponse | null> {
-  logger.warn({ company: job.company, url: job.link }, "⚠️ AI response spilled; retrying once");
-
-  const { jd: rawJD } = await Posting.from(job).getRawJD();
-
-  if (!rawJD) {
-    return null;
-  }
-
-  return analyze(rawJD);
-}
 
 export interface InflightBatch {
   name: string;
@@ -103,6 +82,7 @@ export async function enqueueBatchJobs(jobs: Job[]) {
   const queued = await loadBatchQueue();
   const seen = new Set(queued.map((job) => getJobKey(job.link)));
   const appended: Job[] = [];
+  const assignments = new Map<string, string>();
 
   for (const job of jobs) {
     const key = getJobKey(job.link);
@@ -112,16 +92,29 @@ export async function enqueueBatchJobs(jobs: Job[]) {
     }
 
     seen.add(key);
-    appended.push(toQueuedJob(job));
+    const carried = (job as { workId?: string }).workId;
+    const workId = carried && carried.length > 0 ? carried : randomUUID();
+    appended.push(toQueuedJob({ ...job, workId }));
+    assignments.set(key, workId);
   }
 
   if (appended.length === 0) {
     return;
   }
 
+  await rememberWorkIds(assignments);
   await saveBatchQueue([...queued, ...appended]);
 
   logger.info({ count: appended.length }, "📦 Queued jobs for batch analysis");
+}
+
+export async function removeQueuedBatchJobs(keys: Iterable<string>) {
+  const drop = new Set(keys);
+  if (drop.size === 0) return;
+
+  const queued = await loadBatchQueue();
+  const next = queued.filter((job) => !drop.has(getJobKey(job.link)));
+  if (next.length !== queued.length) await saveBatchQueue(next);
 }
 
 /** A model answer that breaks the JD rules. It counts toward `BATCH_MAX_ATTEMPTS`. */
@@ -254,16 +247,7 @@ async function resolveAnalyzedResult(
   result: string | null,
   cost: number
 ): Promise<BatchParseResult> {
-  if (!result || !jdResponseSpilled(result)) {
-    return parseAnalyzedResult(job, result, cost);
-  }
-
-  const retry = await retrySpilled(job, (rawJD) => analyzeJD(rawJD, false, job.location));
-
-  if (retry?.result) {
-    return parseAnalyzedResult(job, retry.result, cost + retry.cost);
-  }
-
+  if (result && jdResponseSpilled(result)) return null;
   return parseAnalyzedResult(job, result, cost);
 }
 
@@ -274,42 +258,25 @@ async function resolveQualificationResult(
 ): Promise<AnalyzedBatchJob | null> {
   const screen = job.jd;
 
-  if (!screen) {
-    return null;
-  }
+  if (!screen) return null;
 
   const spilled = Boolean(result && jdResponseSpilled(result));
-  let qualifications = result && !spilled ? parseQualificationResult(result) : null;
-  let totalCost = cost;
-
-  if (!qualifications) {
-    if (spilled) {
-      const retry = await retrySpilled(job, (rawJD) => analyzeQualifications(rawJD, false));
-
-      if (retry) {
-        totalCost += retry.cost;
-        qualifications = retry.result ? parseQualificationResult(retry.result) : null;
-      }
-    } else {
-      const { jd: rawJD } = await Posting.from(job).getRawJD();
-
-      if (rawJD) {
-        const retry = await analyzeQualifications(rawJD, false);
-        totalCost += retry.cost;
-        qualifications = retry.result ? parseQualificationResult(retry.result) : null;
-      }
-    }
-  }
-
-  if (!qualifications) {
-    return { job, jd: screen, cost: totalCost };
-  }
+  const qualifications = result && !spilled ? parseQualificationResult(result) : null;
 
   return {
     job,
-    jd: { ...screen, qualifications },
-    cost: totalCost,
+    jd: { ...screen, qualifications: qualifications ?? null },
+    cost,
   };
+}
+
+async function liveAliasIndex(): Promise<AliasIndex> {
+  try {
+    return aliasIndex(await loadUrls());
+  } catch (error) {
+    logger.warn({ err: error }, "Could not read known URLs; batch fetch keeps the queued link");
+    return aliasIndex([]);
+  }
 }
 
 async function submitQualificationBatches(
@@ -324,12 +291,14 @@ async function submitQualificationBatches(
   const ready: Array<{ job: Job; jd: JD; cost: number; rawJD: string }> = [];
   const analyzed: AnalyzedBatchJob[] = [];
   const requeue: Job[] = [];
+  const live = await liveAliasIndex();
 
   const fetched = await Promise.all(
     pending.map((item) =>
       fetchLimit(async () => {
-        const { jd: rawJD, error } = await Posting.from(item.job).getRawJD();
-        return { ...item, rawJD, error };
+        const job = withLiveAlias(item.job, live);
+        const { jd: rawJD, error } = await Posting.from(job).getRawJD();
+        return { ...item, job, rawJD, error };
       })
     )
   );
@@ -358,8 +327,11 @@ async function submitQualificationBatches(
 
   if (ready.length === 0 || !provider?.submitBatch) {
     for (const item of ready) {
-      const finished = await withQualifications(item.job, item.jd, item.rawJD, item.cost);
-      analyzed.push({ job: item.job, jd: finished.jd, cost: finished.cost });
+      analyzed.push({
+        job: item.job,
+        jd: { ...item.jd, qualifications: item.jd.qualifications ?? null },
+        cost: item.cost,
+      });
     }
 
     return { analyzed, inflight: [] };
@@ -380,8 +352,11 @@ async function submitQualificationBatches(
 
     if (!submitted) {
       for (const item of chunk) {
-        const finished = await withQualifications(item.job, item.jd, item.rawJD, item.cost);
-        analyzed.push({ job: item.job, jd: finished.jd, cost: finished.cost });
+        analyzed.push({
+          job: item.job,
+          jd: { ...item.jd, qualifications: item.jd.qualifications ?? null },
+          cost: item.cost,
+        });
       }
       continue;
     }
@@ -562,71 +537,6 @@ export async function finishRealtimeJobs(jobs: Job[]) {
   const results = await PendingResults.load();
   results.remove(keys);
   await results.save();
-}
-
-/**
- * Analyzes jobs one call at a time. A valid JD is saved to results.ndjson before it is
- * returned. Each failed call is a counted attempt. Returns the jobs that stay queued:
- * successes until `finishRealtimeJobs`, and `retrying` failures.
- */
-async function analyzeJobsRealtime(
-  jobs: Array<{ job: Job; rawJD: string }>,
-  failures: BatchFailures,
-  results: PendingResults
-) {
-  const analyzed: AnalyzedBatchJob[] = [];
-  const kept: Job[] = [];
-  let stopped = 0;
-
-  for (const { job, rawJD } of jobs) {
-    const posting = Posting.from(job);
-    const result = await posting.analyze({
-      fetched: { jd: rawJD, error: JD_FETCH_OK },
-    });
-    const attemptId = `realtime:${randomUUID()}`;
-
-    if (result.jd) {
-      results.add(job, {
-        jd: result.jd,
-        attemptId,
-        cost: result.cost,
-        analyzedAt: new Date().toISOString(),
-      });
-
-      try {
-        await results.save();
-      } catch (error) {
-        logger.error(
-          { company: job.company, url: job.link, attemptId, cost: result.cost, err: error },
-          `${RED_CROSS} Could not save the real-time result; the job stays queued and the next run calls AI again`
-        );
-        throw error;
-      }
-      analyzed.push({ job, jd: result.jd, cost: result.cost });
-      kept.push(job);
-      continue;
-    }
-
-    const before = failures.get(job)?.status;
-    const { record, counted } = failures.record(job, {
-      id: attemptId,
-      at: new Date().toISOString(),
-      failure: result.failure ?? { stage: "ai", reason: "empty" },
-      cost: result.cost,
-    });
-
-    if (stoppedByThisAttempt(before, counted, record.status)) {
-      stopped += 1;
-    }
-
-    logFailedAttempt(job, record);
-
-    if (record.status === "retrying") {
-      kept.push(job);
-    }
-  }
-
-  return { analyzed, kept, stopped };
 }
 
 export async function collectInflightBatches(): Promise<{
@@ -840,9 +750,8 @@ function durationFromSubmittedAt(submittedAt: string) {
 }
 
 /**
- * Submits the next chunk of the queue. Without a Batch API it analyzes the chunk in real
- * time and returns the results, which stay queued until the caller persists them and
- * calls `finishRealtimeJobs`.
+ * Submits the next chunk of the queue. Without a Batch API the fetched jobs stay queued.
+ * Saved results from older runs are still replayed by `loadRealtimeResults`.
  */
 export async function submitQueuedJobs(limit = Number.POSITIVE_INFINITY): Promise<{
   submitted: number;
@@ -932,13 +841,15 @@ export async function submitQueuedJobs(limit = Number.POSITIVE_INFINITY): Promis
   const fetched: Array<{ job: Job; rawJD: string }> = [];
   const terminal: Job[] = [];
   let stopped = 0;
+  const live = await liveAliasIndex();
 
   const fetchResults = await Promise.all(
     chunk.map((job) =>
       fetchLimit(async () => {
+        const target = withLiveAlias(job, live);
         const attemptId = `fetch:${randomUUID()}`;
-        const { jd: rawJD, error } = await Posting.from(job).getRawJD();
-        return { job, rawJD, error, attemptId };
+        const { jd: rawJD, error } = await Posting.from(target).getRawJD();
+        return { job: target, rawJD, error, attemptId };
       })
     )
   );
@@ -1023,12 +934,12 @@ export async function submitQueuedJobs(limit = Number.POSITIVE_INFINITY): Promis
   }
 
   if (!provider?.submitBatch || !provider.getBatch) {
-    logger.warn("⚠️ Current AI provider has no Batch API; analyzing queued jobs in real time");
-    const realtime = await analyzeJobsRealtime(fetched, failures, results);
-    // A job that just failed for good leaves the queue only after its record is saved.
-    await failures.save();
-    await saveBatchQueue([...realtime.kept, ...leftover]);
-    return { submitted: 0, analyzed: realtime.analyzed, failed: stopped + realtime.stopped };
+    logger.warn(
+      { count: fetched.length, reason: "batch-api-missing" },
+      "⚠️ Current AI provider has no Batch API; leaving jobs queued"
+    );
+    await saveBatchQueue([...fetched.map(({ job }) => job), ...leftover]);
+    return { submitted: 0, analyzed: [], failed: stopped };
   }
 
   const { schema, systemInstruction } = await getAnalyzeJDConfig();

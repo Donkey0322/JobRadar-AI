@@ -85,7 +85,6 @@
     "emails": ["ntuimb09705004@ntu.im"]
   },
   "dashboard": {
-    "batchOnly": true,
     "notify": false
   }
 }

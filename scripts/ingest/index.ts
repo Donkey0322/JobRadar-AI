@@ -22,6 +22,7 @@ import {
 import { Posting } from "@/modules/posting";
 import { parseStoredJD } from "@/modules/posting/analysis/validation/ai";
 import { enqueueBatchJobs } from "@/modules/posting/batch";
+import { loadCancelledWork } from "@/modules/posting/batch/cancel";
 import * as store from "@/store";
 import { logger } from "@/utils/logger";
 
@@ -33,13 +34,9 @@ export async function createSyncContext() {
   const urls = await store.urls.load();
   const keys = new Set(groupUrlsByKey(Array.from(urls)).keys());
 
-  const sentJobs = await store.jobs.load();
-  const currentId = sentJobs.find((job) => job.id)?.id ?? 0;
-
   return {
     urls,
     keys,
-    currentId,
   };
 }
 
@@ -49,7 +46,10 @@ interface ProcessJobsOptions {
   urls: Set<string>;
   keys: Set<string>;
 
-  currentId: number;
+  /**
+   * Ignored. Catalog rows no longer use a monotonic id.
+   */
+  currentId?: number;
 
   /**
    * Filter out jobs that don't match the criteria.
@@ -70,7 +70,6 @@ interface ProcessJobsOptions {
 }
 
 interface ApplyState {
-  currentId: number;
   jobs: Job[];
   batchedJobs: Job[];
   totalCost: number;
@@ -81,11 +80,16 @@ interface ApplyState {
   skipReasons: Partial<Record<SkipKind, number>>;
   forceStopped: boolean;
   markAsSeen: (posting: Posting) => void;
+  markQueued: (posting: Posting) => void;
+  markReopened: (posting: Posting) => void;
 }
 
-function createApplyState(currentId: number, markAsSeen: (posting: Posting) => void): ApplyState {
+function createApplyState(
+  markAsSeen: (posting: Posting) => void,
+  markQueued: (posting: Posting) => void = markAsSeen,
+  markReopened: (posting: Posting) => void = markAsSeen
+): ApplyState {
   return {
-    currentId,
     jobs: [],
     batchedJobs: [],
     totalCost: 0,
@@ -96,6 +100,8 @@ function createApplyState(currentId: number, markAsSeen: (posting: Posting) => v
     skipReasons: {},
     forceStopped: false,
     markAsSeen,
+    markQueued,
+    markReopened,
   };
 }
 
@@ -212,7 +218,8 @@ function applyOutcome(outcome: JobOutcome, state: ApplyState) {
       return;
 
     case "batch":
-      state.markAsSeen(outcome.job);
+      if (!outcome.job.postedAt) outcome.job.postedAt = new Date().toISOString();
+      state.markQueued(outcome.job);
       state.batchedJobs.push(outcome.job.toJob());
       state.batched += 1;
       logger.info(
@@ -225,10 +232,24 @@ function applyOutcome(outcome: JobOutcome, state: ApplyState) {
       );
       return;
 
+    case "reopen":
+      state.markReopened(outcome.job);
+      if (!outcome.batch) return;
+      state.markQueued(outcome.job);
+      state.batchedJobs.push(outcome.job.toJob());
+      state.batched += 1;
+      logger.info(
+        {
+          company: outcome.job.company,
+          role: outcome.job.role,
+          url: outcome.job.link,
+        },
+        "📦 Queued reopen for batch analysis"
+      );
+      return;
+
     case "notify":
       state.totalCost += outcome.cost;
-      state.currentId += 1;
-      outcome.job.id = state.currentId;
       state.markAsSeen(outcome.job);
       state.jobs.push(outcome.job.toJob());
       return;
@@ -256,7 +277,6 @@ async function flushProcessedJobs(input: {
   }
 
   await store.urls.save(urls);
-  await store.jobs.append(state.jobs);
   await saveSeenOpportunities(opportunities);
 
   if (newUrlAdded) {
@@ -299,7 +319,6 @@ export async function processJobs({
   jobs: rawIncomingJobs,
   urls,
   keys,
-  currentId,
   filter,
   softDeadlineMs = DEFAULT_SOFT_DEADLINE_MS,
 }: ProcessJobsOptions) {
@@ -315,13 +334,34 @@ export async function processJobs({
   }
 
   let newUrlAdded = false;
-  const opportunities = createOpportunityLedger(await store.opportunities.load());
-  const state = createApplyState(currentId, (posting) => {
-    recordSeenOpportunity(opportunities, posting.toJob(), "refresh");
-    urls.add(posting.link);
-    keys.add(posting.key());
-    newUrlAdded = true;
-  });
+  const loaded = await store.opportunities.load();
+  const opportunities = createOpportunityLedger(loaded);
+  const existingByKey = new Map<string, Job>();
+
+  for (const row of loaded) {
+    const key = getJobKey(row.link);
+    if (!existingByKey.has(key)) existingByKey.set(key, row);
+  }
+
+  const state = createApplyState(
+    (posting) => {
+      recordSeenOpportunity(opportunities, posting.toJob(), "refresh");
+      urls.add(posting.link);
+      keys.add(posting.key());
+      newUrlAdded = true;
+    },
+    (posting) => {
+      urls.add(posting.link);
+      keys.add(posting.key());
+      newUrlAdded = true;
+    },
+    (posting) => {
+      recordSeenOpportunity(opportunities, posting.toJob(), "reopen");
+      urls.add(posting.link);
+      keys.add(posting.key());
+      newUrlAdded = true;
+    }
+  );
 
   logger.info({ count: incomingJobs.length }, "👑 Finalizing jobs...");
 
@@ -336,7 +376,7 @@ export async function processJobs({
       limit(async () => {
         completed++;
         renderProgress(completed, total);
-        return resolveJob(job, { keys, shouldStop, filter });
+        return resolveJob(job, { keys, existingByKey, shouldStop, filter });
       })
     )
   );
@@ -389,6 +429,7 @@ export async function persistAnalyzedJobs(analyzed: Array<{ job: Job; jd: JD; co
   }
 
   const storedJobs = await store.jobs.loadInFileOrder();
+  const cancelled = await loadCancelledWork();
   const storedByKey = new Map<string, Job>();
 
   for (const stored of storedJobs) {
@@ -399,7 +440,6 @@ export async function persistAnalyzedJobs(analyzed: Array<{ job: Job; jd: JD; co
     }
   }
 
-  const { currentId: startingId } = await createSyncContext();
   const opportunities = createOpportunityLedger(await store.opportunities.load());
   let opportunitiesAdded = 0;
   let opportunitiesUpdated = 0;
@@ -415,13 +455,21 @@ export async function persistAnalyzedJobs(analyzed: Array<{ job: Job; jd: JD; co
     }
   }
 
-  const state = createApplyState(startingId, noteOpportunity);
+  const state = createApplyState(noteOpportunity);
   const seen = new Set<string>();
   let reused = 0;
   const filterReasons: Record<string, number> = {};
 
   for (const item of analyzed) {
     const key = getJobKey(item.job.link);
+    const carried = (item.job as { workId?: unknown }).workId;
+    const workId = typeof carried === "string" && carried.length > 0 ? carried : undefined;
+
+    // Identity comes only from the result. A missing id is a pre-work-id result:
+    // keep it unless this key was deleted, and never borrow the current round's id.
+    if (workId ? cancelled.workIds.has(workId) : cancelled.keys.has(key)) {
+      continue;
+    }
 
     if (seen.has(key)) {
       continue;
@@ -462,7 +510,6 @@ export async function persistAnalyzedJobs(analyzed: Array<{ job: Job; jd: JD; co
     }
   }
 
-  await store.jobs.append(state.jobs);
   await saveSeenOpportunities(opportunities);
 
   if (state.jobs.length > 0) {

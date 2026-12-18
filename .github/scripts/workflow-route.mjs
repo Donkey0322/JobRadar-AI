@@ -40,7 +40,7 @@ export const EMPTY_TREE = "4b825dc642cb6eb9a060e54bf8d69288fbee4904";
 // commits. The Events API timeline caps a different PushEvent list at 20.
 export const WEBHOOK_PUSH_COMMIT_CAP = 2048;
 
-const BOARD_FILES = ["config.json", "data/opportunities.ndjson"];
+const BOARD_FILES = ["config.json", "data/jobs.json", "data/opportunities.ndjson"];
 const BOARD_MODULE_PREFIX = "src/modules/board/";
 const WEEKDAYS = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 };
 
@@ -225,6 +225,7 @@ function isPipelineCommit(message) {
 
 function isBoardFile(filePath) {
   if (BOARD_FILES.includes(filePath) || filePath.startsWith(BOARD_MODULE_PREFIX)) return true;
+  if (filePath.startsWith("data/archive/jobs/jobs-") && filePath.endsWith(".ndjson")) return true;
   if (!filePath.startsWith("data/archive/")) return false;
   const name = filePath.slice("data/archive/".length);
   return !name.includes("/") && name.startsWith("opportunities-") && name.endsWith(".ndjson");
@@ -232,7 +233,14 @@ function isBoardFile(filePath) {
 
 export function classifyFiles(files) {
   const board = files.some((filePath) => isBoardFile(filePath));
-  const notify = files.includes("data/jobs.ndjson");
+  const notify = files.some(
+    (filePath) =>
+      filePath === "data/jobs.json" ||
+      filePath === "data/jobs.ndjson" ||
+      filePath === "data/opportunities.ndjson" ||
+      /^data\/archive\/jobs\/jobs-\d+\.ndjson$/.test(filePath) ||
+      /^data\/archive\/opportunities-\d+\.ndjson$/.test(filePath)
+  );
   return { board, notify, run: board || notify };
 }
 

@@ -1,31 +1,52 @@
 import { promises as fs } from "node:fs";
-
-import { RED_CROSS } from "@/constants/log";
+import path from "node:path";
 
 import { readJsonFile } from "@/store/json";
 import { URLS_PATH } from "@/store/paths";
-import { logger } from "@/utils/logger";
+
+function isEnoent(error: unknown): boolean {
+  return Boolean(error && typeof error === "object" && "code" in error && error.code === "ENOENT");
+}
+
+function invalidUrls(cause?: unknown): Error {
+  return new Error(`Invalid urls.json: ${URLS_PATH}`, { cause });
+}
 
 export async function loadUrls(): Promise<Set<string>> {
+  let parsed: unknown;
+
   try {
-    const parsed = await readJsonFile<string[]>(URLS_PATH);
-    return new Set(parsed);
-  } catch {
-    return new Set();
+    parsed = await readJsonFile<unknown>(URLS_PATH);
+  } catch (error) {
+    if (isEnoent(error)) return new Set();
+    if (error instanceof SyntaxError) throw invalidUrls(error);
+    throw error;
   }
+
+  if (!Array.isArray(parsed) || parsed.some((item) => typeof item !== "string")) {
+    throw invalidUrls();
+  }
+
+  return new Set(parsed);
 }
 
 /**
  * Rewrite urls to the urls file.
- * @param urlsSet - The urls to save.
+ * A write failure aborts the caller. The previous file is left in place.
  */
 export async function saveUrls(urlsSet: Set<string>) {
   const sorted = Array.from(urlsSet).sort();
   const json = JSON.stringify(sorted, null, 2);
+  const directory = path.dirname(URLS_PATH);
+  await fs.mkdir(directory, { recursive: true });
+  const temporary = path.join(directory, `.${path.basename(URLS_PATH)}.${process.pid}.tmp`);
+
   try {
-    await fs.writeFile(URLS_PATH, json, "utf-8");
+    await fs.writeFile(temporary, json, "utf-8");
+    await fs.rename(temporary, URLS_PATH);
   } catch (error) {
-    logger.error({ err: error }, `${RED_CROSS} Error saving urls`);
+    await fs.rm(temporary, { force: true });
+    throw error;
   }
 }
 

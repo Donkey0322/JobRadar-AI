@@ -44,6 +44,13 @@ export class PendingResults {
     this.#changed = true;
   }
 
+  relink(key: string, job: Job) {
+    const current = this.#records.get(key);
+    if (!current || current.job.link === job.link) return;
+    this.#records.set(key, { ...current, job: toQueuedJob(job) });
+    this.#changed = true;
+  }
+
   remove(keys: Iterable<string>) {
     for (const key of keys) {
       if (this.#records.delete(key)) {

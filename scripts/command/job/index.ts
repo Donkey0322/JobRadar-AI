@@ -19,6 +19,15 @@ export function registerJob(program: Command) {
   const job = program.command("job").description("Maintain stored jobs");
 
   job
+    .command("migrate")
+    .description("Build data/jobs.json from the opportunities catalog")
+    .option("--write", "Replace the job catalog")
+    .action(async (options: { write?: boolean }) => {
+      const migrate = (await import("./migrate")).default;
+      await migrate(options.write === true);
+    });
+
+  job
     .command("add")
     .description("Add jobs from links, a JSON file, or interactive prompts")
     .addOption(
