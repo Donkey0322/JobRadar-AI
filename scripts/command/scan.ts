@@ -1,13 +1,13 @@
 import "dotenv/config";
 
 import { recordStage } from "../github/summary";
-import { createSyncContext, processJobs } from "../ingest";
+import { processJobs } from "../ingest";
+import { Discovery } from "../ingest/discovery";
 import { renderProgress, startProgress } from "../utils/progress";
 
-import { ALLOWED_COUNTRIES } from "@/config";
+import { allowsCountry, CONFIG } from "@/config";
 import { fetchEmployerJobs } from "@/modules/employer/discover";
 import { asBoard } from "@/modules/employer/registry";
-import { classifyLocations } from "@/modules/posting/analysis/location";
 import * as store from "@/store";
 import { logger } from "@/utils/logger";
 
@@ -84,25 +84,13 @@ export default async function syncDiscover() {
   let discovered: Awaited<ReturnType<typeof discoverJobs>> | undefined;
 
   try {
-    const context = await createSyncContext();
+    const discovery = await Discovery.start();
     discovered = await discoverJobs();
-    const jobs = discovered.jobs;
-    const locations = await classifyLocations(jobs);
-
-    for (let index = 0; index < jobs.length; index++) {
-      const country = locations[index];
-
-      if (country) {
-        jobs[index]!.country = country;
-      }
-    }
-
     const processed = await processJobs({
-      jobs,
-      ...context,
+      ...(await discovery.prepare({ jobs: discovered.jobs, source: "scan" })),
 
       filter(job) {
-        if (ALLOWED_COUNTRIES.size > 0 && job.country && !ALLOWED_COUNTRIES.has(job.country)) {
+        if (job.country && !allowsCountry(job.country, CONFIG)) {
           logger.info(
             {
               company: job.company,

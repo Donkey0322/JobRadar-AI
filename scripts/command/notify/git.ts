@@ -5,7 +5,6 @@ import type { Job } from "@/types";
 import { selectNotifyCandidates } from "@/modules/catalog/candidates";
 import { parseCatalogJson } from "@/modules/catalog/files";
 import { Posting } from "@/modules/posting";
-import { isNotifyCandidate } from "@/modules/posting/screening";
 
 const GIT_MAX_BUFFER = 50 * 1024 * 1024;
 
@@ -75,9 +74,7 @@ function catalogAt(rev: string): Job[] {
 
 function canNotify(job: Job): boolean {
   if (!job.jd) return false;
-  const posting = Posting.from(job);
-  const [eligible] = posting.isEligible();
-  return eligible && isNotifyCandidate(job.role);
+  return Posting.from(job).evaluate().action === "notify";
 }
 
 export function getNewJobsFromDiff(from: string, to: string): Job[] {

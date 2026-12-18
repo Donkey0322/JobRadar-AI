@@ -48,7 +48,7 @@ export function recordSeenOpportunity(
       postedAt === "reopen" && job.postedAt
         ? job.postedAt
         : resolvePostedAt(ledger, existingIndex, postedAt),
-    expired: false,
+    expired: job.expired === true,
     ...(postedAt === "reopen" && job.reopenedAt ? { reopenedAt: job.reopenedAt } : {}),
   };
 

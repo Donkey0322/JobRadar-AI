@@ -203,6 +203,7 @@ describe("batch rerun baseline", () => {
   const dirs: string[] = [];
 
   beforeEach(async () => {
+    if (CONFIG.ai.enabled) CONFIG.ai.qualifications = true;
     paths.root = await fs.mkdtemp(path.join(os.tmpdir(), "jobradar-batch-rerun-"));
     dirs.push(paths.root);
     provider.batches.clear();

@@ -1,16 +1,13 @@
 import type { JD } from "@/types/jobs";
 
 import { getJobKey } from "@/modules/ats/job-key";
+import { usableCatalogJd } from "@/modules/opportunity/reopen";
 
 export interface CatalogRow {
   link: string;
   jd?: JD | null;
   expired?: boolean;
   reopenedAt?: string;
-}
-
-function usable(job: CatalogRow): boolean {
-  return Boolean(job.jd?.country && job.jd.category);
 }
 
 /**
@@ -32,7 +29,7 @@ export function selectNotifyCandidates<T extends CatalogRow>(before: readonly T[
     const key = getJobKey(job.link);
     if (seen.has(key)) continue;
     seen.add(key);
-    if (!usable(job) || job.reopenedAt || job.expired) continue;
+    if (!usableCatalogJd(job.jd) || job.reopenedAt || job.expired) continue;
 
     const previous = prior.get(key);
     if (!previous) {
@@ -41,7 +38,7 @@ export function selectNotifyCandidates<T extends CatalogRow>(before: readonly T[
     }
 
     if (previous.reopenedAt || previous.expired) continue;
-    if (usable(previous)) continue;
+    if (usableCatalogJd(previous.jd)) continue;
     selected.push(job);
   }
 

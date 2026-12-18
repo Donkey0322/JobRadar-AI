@@ -3,12 +3,14 @@ import type { JDFetchResult } from "./jd";
 import type { JD, Job } from "@/types";
 
 import { analyzePosting, extractQualifications } from "./analysis/analyze";
+import { parseStoredJD } from "./analysis/validation/ai";
 import { createJDFetchSignal } from "./jd/signal";
 import { fetchPostingJD } from "./jd";
-import { isNotifyCandidate, isTarget, shouldBatchAnalyze, withinDays } from "./screening";
+import { isTarget, shouldBatchAnalyze, withinDays } from "./screening";
 
-import { ALLOWED_COUNTRIES, CONFIG } from "@/config";
+import { allowsCountry, CONFIG, type Config } from "@/config";
 import { getJobKey, isKnownJob } from "@/modules/ats/job-key";
+import { reopenFields, usableCatalogJd } from "@/modules/opportunity/reopen";
 import { isAIEnabled } from "@/utils/ai/enabled";
 import { logger } from "@/utils/logger";
 
@@ -53,8 +55,8 @@ export class Posting implements Job {
     return getJobKey(this.link);
   }
 
-  isTarget(): boolean {
-    return isTarget(this.role);
+  isTarget(config: Config = CONFIG): boolean {
+    return isTarget(this.role, config.target);
   }
 
   isKnown(knownKeys: ReadonlySet<string>): boolean {
@@ -65,8 +67,8 @@ export class Posting implements Job {
     return this.#dates.some((date) => withinDays(date, days));
   }
 
-  shouldBatchAnalyze(): boolean {
-    return shouldBatchAnalyze(this.role);
+  shouldBatchAnalyze(config: Config = CONFIG): boolean {
+    return shouldBatchAnalyze(this.role, config.target);
   }
 
   setJD(jd: JD | null): this {
@@ -114,17 +116,17 @@ export class Posting implements Job {
     return { cost: qualificationResult.cost };
   }
 
-  isEligible(): readonly [eligible: boolean, reason: string | null] {
+  isEligible(config: Config = CONFIG): readonly [eligible: boolean, reason: string | null] {
     const jd = this.requireJD();
-    const filters = CONFIG.target.filter;
+    const filters = config.target.filter;
 
-    if (ALLOWED_COUNTRIES.size > 0 && !ALLOWED_COUNTRIES.has(jd.country)) {
+    if (!allowsCountry(jd.country, config)) {
       return [false, `${jd.country} is not in the allowed countries`];
     }
 
     const allowedCategories = new Set([
-      ...(CONFIG.target?.intern ?? []),
-      ...(CONFIG.target?.["full-time"] ?? []),
+      ...(config.target?.intern ?? []),
+      ...(config.target?.["full-time"] ?? []),
     ]);
 
     if (jd.category && !allowedCategories.has(jd.category)) {
@@ -135,19 +137,8 @@ export class Posting implements Job {
       return [true, null];
     }
 
-    const rules = [];
-
-    if (jd.country === "Unsure") {
-      for (const country of CONFIG.target.countries) {
-        const rule = filters[country];
-        if (rule) rules.push(rule);
-      }
-    } else {
-      const rule = filters[jd.country];
-      if (rule) rules.push(rule);
-    }
-
-    for (const rule of rules) {
+    const rule = filters[jd.country];
+    if (rule) {
       if (rule.allow_citizenship_required === false && jd.citizenship === true) {
         return [false, "citizenship is required"];
       }
@@ -160,20 +151,37 @@ export class Posting implements Job {
     return [true, null];
   }
 
-  needsQualifications(): boolean {
-    const jd = this.requireJD();
-
-    if (jd.qualifications != null) return false;
-
-    const [eligible] = this.isEligible();
-    if (!eligible) return false;
-
-    // A bare link has no role, so eligibility alone decides.
-    return !this.role || isNotifyCandidate(this.role);
+  hasUsableJD(): boolean {
+    return usableCatalogJd(this.jd);
   }
 
-  decideNotification() {
-    const [eligible, reason] = this.isEligible();
+  hasValidJD(): boolean {
+    return parseStoredJD(this.jd) !== null;
+  }
+
+  expire(): void {
+    this.expired = true;
+  }
+
+  reopen(existing: Job, at: string): void {
+    const fields = reopenFields(existing, at);
+    this.postedAt = fields.postedAt;
+    this.reopenedAt = fields.reopenedAt;
+    this.expired = false;
+    this.jd = fields.jd;
+    if (!fields.batch) this.stop = undefined;
+  }
+
+  needsQualifications(config: Config = CONFIG): boolean {
+    const jd = this.requireJD();
+    if (this.expired || this.reopenedAt || jd.qualifications != null) return false;
+    if (!config.ai.enabled || config.ai.qualifications === false) return false;
+    // A manually supplied bare link has no title to screen.
+    return this.role ? this.evaluate(config).action === "notify" : this.isEligible(config)[0];
+  }
+
+  evaluate(config: Config = CONFIG) {
+    const [eligible, reason] = this.isEligible(config);
 
     if (!eligible) {
       return {
@@ -183,7 +191,7 @@ export class Posting implements Job {
       };
     }
 
-    if (!isNotifyCandidate(this.role)) {
+    if (!this.isTarget(config)) {
       return {
         action: "skip" as const,
         kind: "dashboard" as const,

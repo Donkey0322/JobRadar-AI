@@ -6,6 +6,18 @@ import type { JD } from "@/types";
 
 import { Posting } from "../posting";
 
+import { CONFIG, type Config } from "@/config";
+
+const strict: Config = {
+  ...CONFIG,
+  ai: { enabled: true, provider: "google", model: "test" },
+  target: {
+    ...CONFIG.target,
+    countries: ["USA"],
+    filter: { USA: { allow_citizenship_required: false, allow_no_sponsorship: false } },
+  },
+};
+
 const baseJd = {
   sponsorship: null,
   qualifications: ["Bachelor's degree"],
@@ -33,32 +45,48 @@ describe("Posting.isEligible", () => {
       location: "Huntsville, AL",
     });
 
-    expect(candidate.isEligible()).toEqual([false, "citizenship is required"]);
-    expect(candidate.decideNotification()).toEqual({
+    expect(candidate.isEligible(strict)).toEqual([false, "citizenship is required"]);
+    expect(candidate.evaluate(strict)).toEqual({
       action: "skip",
       kind: "ineligible",
       reason: "citizenship is required",
     });
   });
 
-  it("applies the same citizenship filter when the country is Unsure", () => {
+  it("only accepts Unsure as an explicitly selected country", () => {
+    const candidate = posting({ ...baseJd, citizenship: null, country: "Unsure" });
+    expect(candidate.isEligible(strict)[0]).toBe(false);
     expect(
-      posting({
-        ...baseJd,
-        citizenship: true,
-        country: "Unsure",
-      }).isEligible()
-    ).toEqual([false, "citizenship is required"]);
+      candidate.isEligible({ ...strict, target: { ...strict.target, countries: [] } })[0]
+    ).toBe(false);
+    expect(
+      candidate.isEligible({
+        ...strict,
+        target: { ...strict.target, countries: ["USA", "Unsure"] },
+      })[0]
+    ).toBe(true);
   });
 
-  it("still allows Unsure jobs that do not require citizenship", () => {
-    expect(
-      posting({
-        ...baseJd,
-        citizenship: null,
-        country: "Unsure",
-      }).isEligible()
-    ).toEqual([true, null]);
+  it("uses all title rules from the supplied config for every decision", () => {
+    const candidate = posting(
+      { ...baseJd, citizenship: false, country: "USA", qualifications: null },
+      "Junior Robotics Engineer"
+    );
+    const target = {
+      ...strict.target,
+      keywords: ["robotics"],
+      excludeKeywords: ["robotics"],
+      priorityKeywords: [],
+    };
+    const excluded = { ...strict, target };
+    const included = { ...strict, target: { ...target, priorityKeywords: ["robotics"] } };
+    for (const config of [excluded, included, excluded]) {
+      const expected = config === included;
+      expect(candidate.isTarget(config)).toBe(expected);
+      expect(candidate.shouldBatchAnalyze(config)).toBe(expected);
+      expect(candidate.evaluate(config).action === "notify").toBe(expected);
+      expect(candidate.needsQualifications(config)).toBe(expected);
+    }
   });
 
   it("requires analysis before checking eligibility", () => {
@@ -83,22 +111,32 @@ describe("Posting.needsQualifications", () => {
   };
 
   it("asks for qualifications only when the screened job would be notified", () => {
-    expect(posting(eligible).needsQualifications()).toBe(true);
+    expect(posting(eligible).needsQualifications(strict)).toBe(true);
+  });
+
+  it("can turn off qualifications without changing eligibility", () => {
+    const config: Config = {
+      ...strict,
+      ai: { enabled: true, model: "test", provider: "google", qualifications: false },
+    };
+    expect(posting(eligible).needsQualifications(config)).toBe(false);
+    expect(posting(eligible).evaluate(config).action).toBe("notify");
+    expect(posting(eligible, "").needsQualifications(config)).toBe(false);
   });
 
   it("skips qualifications that were already extracted", () => {
-    expect(posting({ ...eligible, qualifications: ["TypeScript"] }).needsQualifications()).toBe(
-      false
-    );
+    expect(
+      posting({ ...eligible, qualifications: ["TypeScript"] }).needsQualifications(strict)
+    ).toBe(false);
   });
 
   it("skips jobs the title filter will not notify", () => {
-    expect(posting(eligible, "Senior Software Engineer").needsQualifications()).toBe(false);
+    expect(posting(eligible, "Senior Software Engineer").needsQualifications(strict)).toBe(false);
   });
 
   it("skips jobs that fail the JD filter", () => {
-    expect(posting({ ...eligible, category: JobCategory.SENIOR_LEVEL }).needsQualifications()).toBe(
-      false
-    );
+    expect(
+      posting({ ...eligible, category: JobCategory.SENIOR_LEVEL }).needsQualifications(strict)
+    ).toBe(false);
   });
 });

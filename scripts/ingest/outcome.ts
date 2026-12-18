@@ -1,7 +1,6 @@
 import type { Posting, PostingAnalysisFailure } from "@/modules/posting";
 import type { Job } from "@/types";
 
-import { reopenFields } from "@/modules/opportunity/reopen";
 import { isAIEnabled } from "@/utils/ai/enabled";
 
 export type SkipKind = "idempotent" | "filter" | "ai-disabled" | "ineligible" | "dashboard";
@@ -109,7 +108,7 @@ function assertNever(value: never): never {
 }
 
 export function outcomeAfterAnalysis(job: Posting, cost: number): JobOutcome {
-  const decision = job.decideNotification();
+  const decision = job.evaluate();
 
   switch (decision.action) {
     case "notify":
@@ -132,13 +131,8 @@ export async function resolveJob(job: Posting, gates: ResolveJobGates): Promise<
   const existing = gates.existingByKey?.get(job.key());
 
   if (existing?.expired) {
-    const fields = reopenFields(existing, new Date().toISOString());
-    job.postedAt = fields.postedAt;
-    job.reopenedAt = fields.reopenedAt;
-    job.expired = false;
-    job.jd = fields.jd;
-    if (!fields.batch) job.stop = undefined;
-    return Outcome.reopen(job, fields.batch);
+    job.reopen(existing, new Date().toISOString());
+    return Outcome.reopen(job, !job.hasUsableJD());
   }
 
   if (gates.keys.has(job.key())) {

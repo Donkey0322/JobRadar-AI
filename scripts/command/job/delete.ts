@@ -2,10 +2,10 @@ import { promises as fs } from "node:fs";
 
 import { RED_CROSS } from "@/constants/log";
 
+import { removeOpenWork } from "../../ingest/remove";
+
 import { getJobKey } from "@/modules/ats/job-key";
 import { retainAliasRows } from "@/modules/opportunity/alias";
-import { cancelBatchWork } from "@/modules/posting/batch/cancel";
-import { retargetOpenBatchWork } from "@/modules/posting/batch/retarget";
 import * as store from "@/store";
 import { logger } from "@/utils/logger";
 import { isValidHttpUrl } from "@/utils/url";
@@ -70,8 +70,7 @@ export async function deleteUrls(options: { links?: string[]; file?: string } = 
   }));
   const updatedOpportunities = retainAliasRows(opportunities, remove, sent);
 
-  await retargetOpenBatchWork(sent);
-  await cancelBatchWork(fullyRemoved);
+  await removeOpenWork(sent, fullyRemoved);
   await store.companies.save(updatedCompanies);
   await store.opportunities.replace(updatedOpportunities);
   await store.urls.save(sent);

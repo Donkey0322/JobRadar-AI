@@ -13,6 +13,7 @@ export function loadConfig(
   const CONFIG: LoadedConfig = {
     target: parsedConfig.target,
     dashboard: parsedConfig.dashboard,
+    upstream: parsedConfig.upstream,
     ai: parsedConfig.ai,
     sender: {
       host: parsedConfig.sender.host,
@@ -24,10 +25,13 @@ export function loadConfig(
     receiver: parsedConfig.receiver,
   };
 
-  const ALLOWED_COUNTRIES =
-    CONFIG.target.countries.length > 0
-      ? new Set<Country>([...CONFIG.target.countries, "Unsure"])
-      : new Set<Country>([]);
+  const ALLOWED_COUNTRIES = new Set(CONFIG.target.countries);
 
   return { CONFIG, ALLOWED_COUNTRIES };
+}
+
+/** An empty list accepts known countries. Unknown locations always require opt-in. */
+export function allowsCountry(country: Country, config: Config): boolean {
+  const { countries } = config.target;
+  return countries.length === 0 ? country !== "Unsure" : countries.includes(country);
 }

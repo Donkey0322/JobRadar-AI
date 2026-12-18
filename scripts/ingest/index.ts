@@ -10,7 +10,7 @@ import type { JD } from "@/types/jobs";
 
 import { renderBuildProgress, renderProgress, startProgress } from "../utils/progress";
 
-import { outcomeAfterAnalysis, resolveJob } from "./outcome";
+import { Outcome, outcomeAfterAnalysis, resolveJob } from "./outcome";
 
 import { deduplicateJobs, getJobKey, groupUrlsByKey } from "@/modules/ats/job-key";
 import { buildCompanyList } from "@/modules/employer/build";
@@ -425,6 +425,7 @@ export async function persistAnalyzedJobs(analyzed: Array<{ job: Job; jd: JD; co
       opportunitiesAdded: 0,
       opportunitiesUpdated: 0,
       totalCost: 0,
+      storedLinks: [] as string[],
     };
   }
 
@@ -459,6 +460,7 @@ export async function persistAnalyzedJobs(analyzed: Array<{ job: Job; jd: JD; co
   const seen = new Set<string>();
   let reused = 0;
   const filterReasons: Record<string, number> = {};
+  const storedLinks: string[] = [];
 
   for (const item of analyzed) {
     const key = getJobKey(item.job.link);
@@ -480,8 +482,20 @@ export async function persistAnalyzedJobs(analyzed: Array<{ job: Job; jd: JD; co
     const existing = storedByKey.get(key);
 
     if (existing) {
-      const stored = Posting.from({ ...existing, jd: parseStoredJD(existing.jd) ?? item.jd });
+      const parsedExisting = parseStoredJD(existing.jd);
+      const activeReopen = Boolean(existing.reopenedAt) && existing.expired !== true;
+
+      if (item.job.expired === true && activeReopen) {
+        continue;
+      }
+
+      const stored = Posting.from({
+        ...existing,
+        jd: parsedExisting ?? item.jd,
+        ...(item.job.expired === true && !parsedExisting ? { expired: true } : {}),
+      });
       noteOpportunity(stored);
+      storedLinks.push(item.job.link);
       state.totalCost += item.cost;
       reused += 1;
       continue;
@@ -489,6 +503,12 @@ export async function persistAnalyzedJobs(analyzed: Array<{ job: Job; jd: JD; co
 
     const job = Posting.from(item.job);
     job.jd = item.jd;
+    storedLinks.push(item.job.link);
+
+    if (job.expired) {
+      applyOutcome(Outcome.skip(job, "filter"), state);
+      continue;
+    }
 
     const outcome = outcomeAfterAnalysis(job, item.cost);
     applyOutcome(outcome, state);
@@ -529,5 +549,6 @@ export async function persistAnalyzedJobs(analyzed: Array<{ job: Job; jd: JD; co
     opportunitiesAdded,
     opportunitiesUpdated,
     totalCost: state.totalCost,
+    storedLinks,
   };
 }

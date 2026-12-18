@@ -3,7 +3,8 @@ import pLimit from "p-limit";
 import type { Job } from "@/types";
 
 import { recordStage } from "../github/summary";
-import { createSyncContext, processJobs } from "../ingest";
+import { processJobs } from "../ingest";
+import { Discovery } from "../ingest/discovery";
 
 import { isKnownJob } from "@/modules/ats/job-key";
 import { companyKey } from "@/modules/employer/build";
@@ -24,7 +25,7 @@ export default async function syncCommunity() {
   let matchedCount: number | undefined;
 
   try {
-    const context = await createSyncContext();
+    const discovery = await Discovery.start();
     sources = 0;
     fetchedCount = 0;
     matchedCount = 0;
@@ -42,14 +43,14 @@ export default async function syncCommunity() {
       fetchedCount += fetched.length;
       const candidates = fetched
         .map((job) => Posting.from(job))
-        .filter((posting) => posting.isTarget() && !posting.isKnown(context.keys));
+        .filter((posting) => posting.isTarget() && !posting.isKnown(discovery.keys));
 
       const matched = (
         await Promise.all(
           candidates.map((posting) =>
             limit(async () => {
               const link = await canonicalizeApplyLink(posting.link);
-              if (link !== posting.link && isKnownJob(link, context.keys)) {
+              if (link !== posting.link && isKnownJob(link, discovery.keys)) {
                 return null;
               }
 
@@ -73,10 +74,7 @@ export default async function syncCommunity() {
       jobs.push(...matched);
     }
 
-    const processed = await processJobs({
-      jobs,
-      ...context,
-    });
+    const processed = await processJobs(await discovery.prepare({ jobs, source: "sync" }));
 
     recordStage({
       stage: "jobs",

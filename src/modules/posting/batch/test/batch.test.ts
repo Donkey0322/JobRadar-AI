@@ -546,6 +546,47 @@ describe("batch-queue", () => {
     expect(queuedLine(job.link)).toMatchObject({ link: job.link });
   });
 
+  it("keeps the screen and makes no second request when qualifications are off", async () => {
+    if (CONFIG.ai.enabled) CONFIG.ai.qualifications = false;
+    const job = { ...makeJob(), role: "Junior Software Engineer" };
+    const screen = { ...usaJd, category: JobCategory.ENTRY_LEVEL, qualifications: null };
+    readJsonFileMock.mockResolvedValue([{ name: "screen", phase: "screen", jobs: [job] }]);
+    const submitBatch = vi.fn();
+    getAIProviderMock.mockReturnValue({
+      submitBatch,
+      getBatch: async () => ({
+        state: "succeeded",
+        results: [{ key: getJobKey(job.link), result: JSON.stringify(screen), cost: 0.01 }],
+      }),
+    });
+    const result = await collectInflightBatches();
+    expect(result.analyzed[0]?.jd).toEqual(screen);
+    expect(result.remaining).toEqual([]);
+    expect(submitBatch).not.toHaveBeenCalled();
+    expect(getRawJDMock).not.toHaveBeenCalled();
+  });
+
+  it("submits a cached JD for qualifications only and preserves the work ID", async () => {
+    const job = {
+      ...makeJob(),
+      role: "Junior Software Engineer",
+      workId: "cached-screen",
+      jd: { ...usaJd, category: JobCategory.ENTRY_LEVEL, qualifications: null },
+    };
+    readNdjsonFileIfExistsMock.mockResolvedValue([job]);
+    getRawJDMock.mockResolvedValue({ jd: "cached description", error: JD_FETCH_OK });
+    const submitBatch = vi.fn().mockResolvedValue({ name: "qualifications-only" });
+    getAIProviderMock.mockReturnValue({ submitBatch, getBatch: vi.fn() });
+    expect(await submitQueuedJobs()).toEqual({ submitted: 1, analyzed: [], failed: 0 });
+    expect(getAnalyzeJDConfigMock).not.toHaveBeenCalled();
+    expect(submitBatch).toHaveBeenCalledTimes(1);
+    expect(submitBatch.mock.calls[0]?.[0][0].prompt).toContain("Extract qualifications only.");
+    const saved = writeFileMock.mock.calls.find((call) =>
+      String(call[0]).includes("inflight.json")
+    );
+    expect(JSON.parse(saved?.[1])[0]).toMatchObject({ phase: "qualifications", jobs: [job] });
+  });
+
   it("submits a qualification batch for screened jobs that will be notified", async () => {
     const job = { ...makeJob(), role: "Junior Software Engineer" };
     const screen: JD = {
@@ -820,4 +861,8 @@ describe("batch-queue", () => {
     expect(result).toEqual({ submitted: 0, analyzed: [], failed: 0 });
     expect(queuedLine(job.link)).toMatchObject({ link: job.link });
   });
+});
+
+beforeEach(() => {
+  if (CONFIG.ai.enabled) CONFIG.ai.qualifications = true;
 });

@@ -1,9 +1,11 @@
 import { mkdir, rm } from "node:fs/promises";
 import path from "node:path";
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import type { JD, Opportunity } from "@/types";
 import type * as AI from "@/utils/ai";
+
+import { CONFIG } from "@/config";
 
 const paths = await vi.hoisted(async () => {
   const nodeOs = await import("node:os");
@@ -14,7 +16,14 @@ const paths = await vi.hoisted(async () => {
 });
 
 const provider = vi.hoisted(() => {
-  const batches = new Map<string, { state: "succeeded"; durationMs: number; results: Array<{ key: string; result: string; cost: number }> }>();
+  const batches = new Map<
+    string,
+    {
+      state: "succeeded";
+      durationMs: number;
+      results: Array<{ key: string; result: string; cost: number }>;
+    }
+  >();
   return {
     batches,
     submitBatch: vi.fn(),
@@ -182,22 +191,26 @@ describe("alias batch and last-url delete", () => {
       if (this.link === kept) return { jd: "Acme is hiring in Austin, TX.", error: JD_FETCH_OK };
       return { jd: null, error: JD_FETCH_ERROR.http(404, "Not Found") };
     });
-    provider.submitBatch.mockImplementation(async (requests: Array<{ key: string; prompt: string }>) => {
-      const name = `batches/${provider.batches.size + 1}`;
-      const qualification = requests.some((request) => request.prompt.includes("Extract qualifications only."));
-      provider.batches.set(name, {
-        state: "succeeded",
-        durationMs: 1,
-        results: requests.map((request) => ({
-          key: request.key,
-          result: qualification
-            ? JSON.stringify({ qualifications: ["TypeScript"] })
-            : JSON.stringify({ ...jd, qualifications: null }),
-          cost: 0.01,
-        })),
-      });
-      return { name };
-    });
+    provider.submitBatch.mockImplementation(
+      async (requests: Array<{ key: string; prompt: string }>) => {
+        const name = `batches/${provider.batches.size + 1}`;
+        const qualification = requests.some((request) =>
+          request.prompt.includes("Extract qualifications only.")
+        );
+        provider.batches.set(name, {
+          state: "succeeded",
+          durationMs: 1,
+          results: requests.map((request) => ({
+            key: request.key,
+            result: qualification
+              ? JSON.stringify({ qualifications: ["TypeScript"] })
+              : JSON.stringify({ ...jd, qualifications: null }),
+            cost: 0.01,
+          })),
+        });
+        return { name };
+      }
+    );
 
     await processBatchQueue(120_000, { pollIntervalMs: 1, sleep: async () => undefined });
 
@@ -210,6 +223,57 @@ describe("alias batch and last-url delete", () => {
       rows: [{ link: kept, expired: false }],
     });
     expect(selectNotifyCandidates(before, after)).toEqual([]);
+  });
+
+  it("keeps an expired row closed when its analysis finishes late", async () => {
+    await mkdir(path.join(paths.root, "data"), { recursive: true });
+    const expired = { ...listing(kept), expired: true, jd: null };
+    await opportunities.replace([expired]);
+    await persistAnalyzedJobs([{ job: listing(kept), jd, cost: 0 }]);
+    const rows = await opportunities.load();
+    expect(rows).toMatchObject([{ link: kept, expired: true, jd }]);
+    expect(rows[0]?.reopenedAt).toBeUndefined();
+    expect(selectNotifyCandidates([expired], rows)).toEqual([]);
+  });
+
+  it("only fetches qualifications for an imported screen and publishes it once", async () => {
+    await mkdir(path.join(paths.root, "data"), { recursive: true });
+    await urls.save(new Set([kept]));
+    const cached = { ...listing(kept), jd: { ...jd, qualifications: null }, workId };
+    await enqueueBatchJobs([cached]);
+    expect((await loadBatchQueue())[0]).toMatchObject(cached);
+    const raw = vi
+      .spyOn(Posting.prototype, "getRawJD")
+      .mockResolvedValue({ jd: "raw", error: JD_FETCH_OK });
+    provider.submitBatch
+      .mockClear()
+      .mockImplementation(async (requests: Array<{ key: string; prompt: string }>) => {
+        expect(requests).toHaveLength(1);
+        expect(requests[0]?.prompt).toContain("Extract qualifications only.");
+        const name = "batches/imported";
+        provider.batches.set(name, {
+          state: "succeeded",
+          durationMs: 1,
+          results: [
+            {
+              key: getJobKey(kept),
+              result: JSON.stringify({ qualifications: ["TypeScript"] }),
+              cost: 0.01,
+            },
+          ],
+        });
+        return { name };
+      });
+    await processBatchQueue(120_000, { wait: false });
+    expect(await opportunities.load()).toEqual([]);
+    await processBatchQueue(120_000, { wait: false });
+    const rows = await opportunities.load();
+    expect(rows).toMatchObject([{ link: kept, jd }]);
+    expect(selectNotifyCandidates([], rows)).toHaveLength(1);
+    await processBatchQueue(120_000, { wait: false });
+    expect(selectNotifyCandidates(rows, await opportunities.load())).toEqual([]);
+    expect(raw).toHaveBeenCalledTimes(1);
+    expect(provider.submitBatch).toHaveBeenCalledTimes(1);
   });
 
   it("drops a catalog row stored under another URL when the last alias is deleted", async () => {
@@ -254,4 +318,8 @@ describe("alias batch and last-url delete", () => {
     expect(reopened[0]?.reopenedAt).toEqual(expect.any(String));
     expect(selectNotifyCandidates(expired, reopened)).toEqual([]);
   });
+});
+
+beforeEach(() => {
+  if (CONFIG.ai.enabled) CONFIG.ai.qualifications = true;
 });

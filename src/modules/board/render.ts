@@ -5,7 +5,8 @@ import type { Config } from "@/config";
 import type { JD, Opportunity } from "@/types/jobs";
 
 import { getJobKey } from "@/modules/ats/job-key";
-import { detectReopenedKeys } from "@/modules/opportunity/reopen";
+import { detectReopenedKeys, usableCatalogJd } from "@/modules/opportunity/reopen";
+import { Posting } from "@/modules/posting/posting";
 import { escapeHtml } from "@/utils/html";
 
 type TableRow = [string, string, string, string, string];
@@ -119,17 +120,13 @@ export function selectTargetOpportunities(
   opportunities: Opportunity[],
   config: Config
 ): { targetOpportunities: Opportunity[]; grouped: Map<string, Opportunity[]> } {
-  const allowedCountries = new Set(config.target.countries.map(normalizeCountry));
   const categoryOrder = buildTargetCategories(config);
-  const targetCategories = new Set(categoryOrder);
 
   const targetOpportunities = opportunities
-    .filter((job) => isRenderableOpportunity(job))
     .filter((job) => {
-      const country = normalizeCountry(job.jd?.country);
-      return country ? allowedCountries.has(country) : false;
+      if (!isRenderableOpportunity(job) || !job.jd) return false;
+      return Posting.from(job).evaluate(config).action === "notify";
     })
-    .filter((job) => targetCategories.has(getDisplayCategory(job)))
     .sort(comparePostedAtDesc);
 
   return {
@@ -455,8 +452,7 @@ function isRenderableOpportunity(job: Opportunity): boolean {
     job.role?.trim() &&
     job.link?.trim() &&
     job.postedAt?.trim() &&
-    job.jd?.country &&
-    job.jd?.category
+    usableCatalogJd(job.jd)
   );
 }
 
@@ -634,10 +630,6 @@ function normalizeCategory(value?: string | null): string {
   if (!normalized) return "None";
 
   return normalized.toLowerCase();
-}
-
-function normalizeCountry(value?: string | null): string {
-  return value?.trim() ?? "";
 }
 
 function normalizeCompany(value: string): string {

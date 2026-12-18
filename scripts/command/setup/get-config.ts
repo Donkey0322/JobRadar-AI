@@ -87,6 +87,9 @@ function buildConfig(issueBody: string): Config {
     },
     ai: {
       enabled: issue.checkboxEnabled("AI enabled", AI_ENABLED_LABEL),
+      ...(issue.scalar("Extract qualifications?")
+        ? { qualifications: issue.boolean("Extract qualifications?") }
+        : {}),
       provider: issue.required("AI provider") as AIProvider,
       model: issue.required("AI model"),
     },

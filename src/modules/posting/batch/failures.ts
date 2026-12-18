@@ -57,6 +57,7 @@ export function toQueuedJob(job: Job & { workId?: string }): Job & { workId?: st
     role: job.role,
     link: job.link,
     location: job.location,
+    ...(job.jd && job.jd.qualifications == null ? { jd: job.jd } : {}),
     ...(job.country ? { country: job.country } : {}),
     ...(job.postedAt ? { postedAt: job.postedAt } : {}),
     ...(job.expired !== undefined ? { expired: job.expired } : {}),

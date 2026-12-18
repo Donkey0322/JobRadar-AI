@@ -25,7 +25,7 @@ describe("config entry", () => {
     const withPass = loadConfig(createValidConfig(), { SMTP_PASS: "from-env" });
     expect(withPass.CONFIG.sender.pass).toBe("from-env");
     expect(withPass.CONFIG.sender.port).toBe(587);
-    expect([...withPass.ALLOWED_COUNTRIES]).toEqual(["USA", "Unsure"]);
+    expect([...withPass.ALLOWED_COUNTRIES]).toEqual(["USA"]);
 
     const withoutPass = loadConfig(createValidConfig(), {});
     expect(withoutPass.CONFIG.sender.pass).toBe("");

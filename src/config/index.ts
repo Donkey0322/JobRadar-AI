@@ -6,5 +6,5 @@ import { loadConfig } from "./load";
 
 export const { CONFIG, ALLOWED_COUNTRIES } = loadConfig(config);
 
-export { loadConfig } from "./load";
+export { allowsCountry, loadConfig } from "./load";
 export { ConfigSchema, type Config, type Country } from "./schema";

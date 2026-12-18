@@ -14,7 +14,7 @@ const readdir = vi.spyOn(fs, "readdir").mockResolvedValue([]);
 vi.spyOn(fs, "rm").mockResolvedValue(undefined);
 const exit = vi.spyOn(process, "exit").mockImplementation((() => undefined) as typeof process.exit);
 
-const { renderBoard } = await import("../render");
+const { renderBoard, selectTargetOpportunities } = await import("../render");
 
 const importedWithoutWriting =
   writeFile.mock.calls.length === 0 &&
@@ -50,13 +50,14 @@ const BADGE_FILES = [
   "databricks.svg",
 ];
 
-const PAGE_FILES = ["summer-intern.md", "off-season-intern.md", "entry-level.md"];
+const PAGE_FILES = ["summer-intern.md", "entry-level.md"];
 
 const config = {
   target: {
     intern: [JobCategory.SUMMER_INTERN, JobCategory.OFF_SEASON_INTERN],
     "full-time": [JobCategory.ENTRY_LEVEL],
     countries: ["USA"],
+    keywords: ["software", "platform"],
   },
   ai: { enabled: true, provider: "openai", model: "fixture-model" },
   sender: {
@@ -185,10 +186,7 @@ const opportunities: Opportunity[] = [
 ];
 
 function freezeSeasonYear(text: string): string {
-  return text.replaceAll(
-    `${getSeasonYears().summer} Summer Intern`,
-    "«summer-year» Summer Intern"
-  );
+  return text.replaceAll(`${getSeasonYears().summer} Summer Intern`, "«summer-year» Summer Intern");
 }
 
 function thawSeasonYear(text: string): string {
@@ -198,6 +196,35 @@ function thawSeasonYear(text: string): string {
 describe("renderBoard", () => {
   beforeAll(() => {
     expect(importedWithoutWriting).toBe(true);
+  });
+
+  it("applies the supplied country, sponsorship, citizenship and title rules even with mail disabled", () => {
+    const target = { ...config.target, keywords: ["robotics"] };
+    const row = job({
+      company: "Acme",
+      role: "Junior Robotics Engineer",
+      link: "https://example.com/job",
+      location: "Boston",
+      postedAt: GENERATED_AT.toISOString(),
+    });
+    const source = [
+      row,
+      { ...row, role: "Junior Software Engineer" },
+      { ...row, jd: { ...row.jd!, country: "Unsure" as const } },
+      { ...row, jd: { ...row.jd!, citizenship: true } },
+      { ...row, jd: { ...row.jd!, sponsorship: false } },
+    ];
+    const board = (allow: boolean) =>
+      selectTargetOpportunities(source, {
+        ...config,
+        dashboard: { notify: false },
+        target: {
+          ...target,
+          filter: { USA: { allow_citizenship_required: allow, allow_no_sponsorship: allow } },
+        },
+      }).targetOpportunities;
+    expect(board(true)).toHaveLength(3);
+    expect(board(false)).toEqual([row]);
   });
 
   it("renders README, category pages, and featured badges from a fixed board", async () => {
@@ -211,7 +238,8 @@ describe("renderBoard", () => {
       '<img height="28" alt="Google" src="./assets/featured-badges/google.svg" />'
     );
     expect(board.readme).toContain(">Northwind</td>");
-    expect(board.readme).toContain(">↳</td>");
+    expect(board.readme).not.toContain(">↳</td>");
+    expect(board.readme).not.toContain(">New Grad Engineer</td>");
     expect(board.readme).toContain('alt="citizen only"');
     expect(board.readme).toContain('alt="no visa"');
     expect(board.readme).toContain('alt="reopen"');
@@ -219,6 +247,7 @@ describe("renderBoard", () => {
     expect(board.readme).not.toContain("Maple Systems");
     expect(board.readme).not.toContain("Hidden Role");
     expect(board.readme).not.toContain("Staff Engineer");
+    expect(board.readme).not.toContain("Data Intern");
 
     const readme = freezeSeasonYear(board.readme);
     const pages = board.pages.map((page) => ({
@@ -241,7 +270,7 @@ describe("renderBoard", () => {
     const entry = pages.find((page) => page.fileName === "entry-level.md");
     expect(summer?.markdown).toContain('src="../assets/featured-badges/google.svg"');
     expect(entry?.markdown).toContain(">Northwind</td>");
-    expect(entry?.markdown).toContain(">↳</td>");
+    expect(entry?.markdown).not.toContain(">↳</td>");
     expect(entry?.markdown).toContain('alt="apply (expired)"');
 
     for (const badge of board.badges) {

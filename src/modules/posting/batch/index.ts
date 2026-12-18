@@ -11,6 +11,7 @@ import type {
   BatchJobStatus,
 } from "@/utils/ai/provider/utils";
 
+import { CONFIG } from "@/config";
 import { getJobKey } from "@/modules/ats/job-key";
 import { type AliasIndex, aliasIndex, withLiveAlias } from "@/modules/opportunity/alias";
 import { saveOpportunityStop, terminalOpportunityStop } from "@/modules/opportunity/stop";
@@ -286,6 +287,11 @@ async function submitQualificationBatches(
     return { analyzed: [], inflight: [] };
   }
 
+  // Already accepted batches may finish after the operator turns extraction off.
+  if (!CONFIG.ai.enabled || CONFIG.ai.qualifications === false) {
+    return { analyzed: pending, inflight: [] };
+  }
+
   const provider = getAIProvider();
   const fetchLimit = pLimit(FETCH_CONCURRENCY);
   const ready: Array<{ job: Job; jd: JD; cost: number; rawJD: string }> = [];
@@ -305,8 +311,8 @@ async function submitQualificationBatches(
 
   for (const item of fetched) {
     if (!item.rawJD) {
-      if (isTemporaryJDFetch(item.error)) {
-        requeue.push(item.job);
+      if (!item.job.jd && isTemporaryJDFetch(item.error)) {
+        requeue.push({ ...item.job, jd: item.jd });
       } else {
         analyzed.push({ job: item.job, jd: item.jd, cost: item.cost });
       }
@@ -325,7 +331,7 @@ async function submitQualificationBatches(
     await enqueueBatchJobs(requeue);
   }
 
-  if (ready.length === 0 || !provider?.submitBatch) {
+  if (ready.length === 0 || !provider?.submitBatch || !provider.getBatch) {
     for (const item of ready) {
       analyzed.push({
         job: item.job,
@@ -781,6 +787,13 @@ export async function submitQueuedJobs(limit = Number.POSITIVE_INFINITY): Promis
   for (const job of stored) {
     const record = failures.get(job);
 
+    // A cached screen supersedes a failure to obtain that screen locally.
+    if (job.jd && Posting.from(job).hasValidJD()) {
+      failures.clear(getJobKey(job.link));
+      active.push(job);
+      continue;
+    }
+
     if (record?.status !== "failed") {
       active.push(job);
       continue;
@@ -803,6 +816,8 @@ export async function submitQueuedJobs(limit = Number.POSITIVE_INFINITY): Promis
       retry.push(job);
     }
   }
+
+  await failures.save();
 
   // A job with a saved real-time result waits for loadRealtimeResults instead.
   const waiting = active.filter((job) => results.has(job));
@@ -835,8 +850,41 @@ export async function submitQueuedJobs(limit = Number.POSITIVE_INFINITY): Promis
     return { submitted: 0, analyzed: [], failed: 0 };
   }
 
-  const provider = getAIProvider();
   const chunk = candidates.slice(0, Math.min(BATCH_CHUNK_SIZE, limit));
+  // A stored screen (including an upstream JD) needs only the second phase.
+  // Keep completed fallbacks on disk until the caller persists and acknowledges them.
+  const screened = chunk.filter(
+    (job): job is Job & { jd: JD } => Boolean(job.jd) && Posting.from(job).hasValidJD()
+  );
+  if (screened.length > 0) {
+    const inflight = await loadInflightBatches();
+    const covered = new Set(
+      inflight
+        .filter((batch) => batchPhase(batch) === "qualifications")
+        .flatMap((batch) => batch.jobs.map((job) => getJobKey(job.link)))
+    );
+    const pending: AnalyzedBatchJob[] = [];
+    const analyzed: AnalyzedBatchJob[] = [];
+    for (const job of screened) {
+      if (covered.has(getJobKey(job.link))) continue;
+      const item = { job, jd: job.jd, cost: 0 };
+      if (Posting.from(job).needsQualifications()) {
+        pending.push(item);
+      } else {
+        analyzed.push(item);
+      }
+    }
+
+    const result = await submitQualificationBatches(pending);
+    analyzed.push(...result.analyzed);
+    const acknowledged = new Set(
+      result.inflight.flatMap((batch) => batch.jobs.map((job) => getJobKey(job.link)))
+    );
+    const submittedKeys = new Set([...covered, ...acknowledged]);
+    const keep = candidates.filter((job) => !submittedKeys.has(getJobKey(job.link)));
+    await saveBatchQueue([...retry, ...delayed, ...keep, ...waiting]);
+    return { submitted: acknowledged.size, analyzed, failed: 0 };
+  }
   const fetchLimit = pLimit(FETCH_CONCURRENCY);
   const fetched: Array<{ job: Job; rawJD: string }> = [];
   const terminal: Job[] = [];
@@ -933,6 +981,7 @@ export async function submitQueuedJobs(limit = Number.POSITIVE_INFINITY): Promis
     return { submitted: 0, analyzed: [], failed: stopped };
   }
 
+  const provider = getAIProvider();
   if (!provider?.submitBatch || !provider.getBatch) {
     logger.warn(
       { count: fetched.length, reason: "batch-api-missing" },

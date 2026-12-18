@@ -76,12 +76,18 @@ async function saveCancelled(workIds: Set<string>, keys: Set<string>) {
 }
 
 /** Drop this round's queue, inflight, results, and failures so a late result cannot return. */
-export async function cancelBatchWork(links: readonly string[]): Promise<void> {
+export async function cancelBatchWork(
+  links: readonly string[],
+  extraWorkIds: readonly string[] = []
+): Promise<void> {
   const keys = new Set(links.map((link) => getJobKey(link)));
-  if (keys.size === 0) return;
+  if (keys.size === 0 && extraWorkIds.length === 0) return;
 
   const cancelled = await loadCancelledWork();
   for (const key of keys) cancelled.keys.add(key);
+  for (const workId of extraWorkIds) {
+    if (workId.length > 0) cancelled.workIds.add(workId);
+  }
 
   const removed = await forgetWorkIds(keys);
   for (const workId of removed.values()) cancelled.workIds.add(workId);

@@ -1,6 +1,6 @@
 import { JobCategory } from "@/constants/job-category";
 
-import { CONFIG } from "@/config";
+import { CONFIG, type Config } from "@/config";
 import { escapeRegExp } from "@/utils/url";
 
 const ENGINEERING_WORDS = [
@@ -25,15 +25,6 @@ const ENGINEERING_WORDS = [
 function cleanWords(words: readonly string[] | undefined) {
   return (words ?? []).map((word) => word.trim()).filter((word) => word.length > 0);
 }
-
-const PRIORITY_WORDS = cleanWords(CONFIG.target.priorityKeywords);
-const TECH_DOMAIN_WORDS = [
-  ...new Set([
-    ...cleanWords(CONFIG.target.keywords ?? ["software", "swe", "fde"]),
-    ...PRIORITY_WORDS,
-  ]),
-];
-const EXCLUDE_WORDS = cleanWords(CONFIG.target.excludeKeywords);
 
 const INTERN_WORDS = ["intern", "internship", "co-op", "student"];
 
@@ -100,9 +91,19 @@ function buildPatterns(words: string[]) {
 }
 
 const ENGINEERING_PATTERNS = buildPatterns(ENGINEERING_WORDS);
-const TECH_DOMAIN_PATTERNS = buildPatterns(TECH_DOMAIN_WORDS);
-const PRIORITY_PATTERNS = buildPatterns(PRIORITY_WORDS);
-const EXCLUDE_PATTERNS = buildPatterns(EXCLUDE_WORDS);
+type Target = Config["target"];
+
+function compile(target: Target) {
+  const priority = cleanWords(target.priorityKeywords);
+  const domains = cleanWords(target.keywords ?? ["software", "swe", "fde"]);
+  return {
+    priority: buildPatterns(priority),
+    domains: buildPatterns(domains),
+    excluded: buildPatterns(cleanWords(target.excludeKeywords)),
+  };
+}
+
+const patterns = new WeakMap<Target, ReturnType<typeof compile>>();
 
 const INTERN_PATTERNS = buildPatterns(INTERN_WORDS);
 const ENTRY_LEVEL_PATTERNS = buildPatterns(ENTRY_LEVEL_WORDS);
@@ -123,24 +124,15 @@ function isEngineering(title: string) {
   return hasPattern(ENGINEERING_PATTERNS, title);
 }
 
-function isTechDomain(title: string) {
-  return hasPattern(TECH_DOMAIN_PATTERNS, title);
-}
-
-function isPriority(title: string) {
-  return hasPattern(PRIORITY_PATTERNS, title);
-}
-
-function isExcluded(title: string) {
-  return hasPattern(EXCLUDE_PATTERNS, title);
-}
-
-function isTech(title: string) {
+function isTech(title: string, target: Target) {
   if (!isEngineering(title)) return false;
-  if (isPriority(title)) return true;
-  if (isExcluded(title)) return false;
-
-  return isTechDomain(title);
+  let rules = patterns.get(target);
+  if (!rules) {
+    rules = compile(target);
+    patterns.set(target, rules);
+  }
+  if (hasPattern(rules.priority, title)) return true;
+  return !hasPattern(rules.excluded, title) && hasPattern(rules.domains, title);
 }
 
 function isNonTech(title: string) {
@@ -163,19 +155,19 @@ function isSenior(title: string) {
   return hasPattern(SENIOR_LEVEL_PATTERNS, title);
 }
 
-export function isTechIntern(title: string) {
+export function isTechIntern(title: string, target: Target = CONFIG.target) {
   const t = normalize(title);
 
-  if (!isTech(t)) return false;
+  if (!isTech(t, target)) return false;
   if (isNonTech(t)) return false;
 
   return isIntern(t);
 }
 
-export function isTechEntryLevel(title: string) {
+export function isTechEntryLevel(title: string, target: Target = CONFIG.target) {
   const t = normalize(title);
 
-  if (!isTech(t)) return false;
+  if (!isTech(t, target)) return false;
   if (isNonTech(t)) return false;
   if (isIntern(t)) return false;
   if (isMid(t) || isSenior(t)) return false;
@@ -183,20 +175,20 @@ export function isTechEntryLevel(title: string) {
   return isEntry(t);
 }
 
-export function isTechMidLevel(title: string) {
+export function isTechMidLevel(title: string, target: Target = CONFIG.target) {
   const t = normalize(title);
 
-  if (!isTech(t)) return false;
+  if (!isTech(t, target)) return false;
   if (isNonTech(t)) return false;
   if (isIntern(t)) return false;
 
   return isMid(t);
 }
 
-export function isTechSeniorLevel(title: string) {
+export function isTechSeniorLevel(title: string, target: Target = CONFIG.target) {
   const t = normalize(title);
 
-  if (!isTech(t)) return false;
+  if (!isTech(t, target)) return false;
   if (isNonTech(t)) return false;
   if (isIntern(t)) return false;
 
@@ -206,18 +198,18 @@ export function isTechSeniorLevel(title: string) {
 /**
  * Target titles are queued for the provider batch API.
  */
-export function shouldBatchAnalyze(title: string) {
-  return isNotifyCandidate(title);
+export function shouldBatchAnalyze(title: string, target: Target = CONFIG.target) {
+  return isNotifyCandidate(title, target);
 }
 
 /**
  * Tech role with no intern / entry / mid / senior signal in the title.
- * These are queued for batch analysis instead of real-time notify.
+ * The JD determines the level for these titles.
  */
-export function isUnspecifiedTechLevel(title: string) {
+export function isUnspecifiedTechLevel(title: string, target: Target = CONFIG.target) {
   const t = normalize(title);
 
-  if (!isTech(t)) return false;
+  if (!isTech(t, target)) return false;
   if (isNonTech(t)) return false;
   if (isIntern(t) || isEntry(t) || isMid(t) || isSenior(t)) return false;
 
@@ -228,8 +220,8 @@ export function isUnspecifiedTechLevel(title: string) {
  * Titles that can produce email notify: configured intern/full-time titles,
  * plus unspecified-level tech titles whose JD may later match config.
  */
-export function isNotifyCandidate(title: string) {
-  return isNotifyTarget(title) || isUnspecifiedTechLevel(title);
+export function isNotifyCandidate(title: string, target: Target = CONFIG.target) {
+  return isNotifyTarget(title, target) || isUnspecifiedTechLevel(title, target);
 }
 
 /**
@@ -237,28 +229,24 @@ export function isNotifyCandidate(title: string) {
  * Keep notify titles and unspecified-level tech titles.
  * Mid/senior stay off unless those categories are configured.
  */
-export function isTarget(title: string) {
-  return isNotifyCandidate(title);
+export function isTarget(title: string, target: Target = CONFIG.target) {
+  return isNotifyCandidate(title, target);
 }
 
 /**
  * Notification-priority heuristic from title + configured intern/full-time
  * categories. Only explicit level signals count; unspecified titles are not
- * treated as a match. In hybrid mode, matching jobs stay on the real-time path.
+ * treated as a match.
  */
-export function isNotifyTarget(title: string) {
+export function isNotifyTarget(title: string, target: Target = CONFIG.target) {
   const status =
-    (CONFIG.target?.intern?.includes(JobCategory.SUMMER_INTERN) && isTechIntern(title)) ||
-    (CONFIG.target?.intern?.includes(JobCategory.OFF_SEASON_INTERN) && isTechIntern(title)) ||
-    (CONFIG.target?.["full-time"]?.includes(JobCategory.ENTRY_LEVEL) && isTechEntryLevel(title)) ||
-    (CONFIG.target?.["full-time"]?.includes(JobCategory.MID_LEVEL) && isTechMidLevel(title)) ||
-    (CONFIG.target?.["full-time"]?.includes(JobCategory.SENIOR_LEVEL) && isTechSeniorLevel(title));
+    (target.intern?.includes(JobCategory.SUMMER_INTERN) && isTechIntern(title, target)) ||
+    (target.intern?.includes(JobCategory.OFF_SEASON_INTERN) && isTechIntern(title, target)) ||
+    (target["full-time"]?.includes(JobCategory.ENTRY_LEVEL) && isTechEntryLevel(title, target)) ||
+    (target["full-time"]?.includes(JobCategory.MID_LEVEL) && isTechMidLevel(title, target)) ||
+    (target["full-time"]?.includes(JobCategory.SENIOR_LEVEL) && isTechSeniorLevel(title, target));
 
-  if (status === undefined) {
-    return true;
-  }
-
-  return status;
+  return status ?? (!target.intern && !target["full-time"]);
 }
 
 function getDiscoveryLookbackDays() {

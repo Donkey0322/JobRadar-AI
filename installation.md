@@ -554,6 +554,10 @@ The shared gate reads `data/batch/queue.ndjson` and `data/batch/inflight.json`. 
 
 ### Publish data changes and Publish Jobs
 
+The board and email use the same title, category, country, citizenship and sponsorship rules in `target`. Add `"Unsure"` to `target.countries` to include unknown countries and configure its own filter if needed. An empty list allows all known countries. Setting both USA filter flags to `true` includes citizen-only jobs and jobs without visa sponsorship.
+
+Set `ai.qualifications` to `false` to skip the extra qualifications request for new analyses. The default is `true`. Screening still runs when AI is enabled. Existing qualifications stay in the catalog.
+
 Publish data changes is the push entry for direct edits. Publish Jobs is the shared board and notify workflow. Set `dashboard.notify` to `false` to skip mail. The public board does that. Template installs omit the field and still send mail.
 
 The board uses the branch tip. Notification uses the saved data commit for a pipeline, or the before..after range for a direct push.

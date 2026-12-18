@@ -6,6 +6,7 @@ import type { JD, Job } from "@/types";
 
 import { DEFAULT_JD_FETCH_TIMEOUT_MS } from "../jd/signal";
 
+import { CONFIG } from "@/config";
 import { JD_FETCH_ERROR, JD_FETCH_OK } from "@/modules/posting/jd/fetch";
 
 const analyzePostingMock = vi.hoisted(() => vi.fn());
@@ -260,4 +261,9 @@ describe("Posting.getRawJD", () => {
     expect(result.jd).toBe("raw");
     timeout.mockRestore();
   });
+});
+
+
+beforeEach(() => {
+  if (CONFIG.ai.enabled) CONFIG.ai.qualifications = true;
 });

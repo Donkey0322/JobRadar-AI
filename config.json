@@ -5,8 +5,8 @@
     "countries": ["USA"],
     "filter": {
       "USA": {
-        "allow_citizenship_required": false,
-        "allow_no_sponsorship": false
+        "allow_citizenship_required": true,
+        "allow_no_sponsorship": true
       }
     },
     "keywords": [
@@ -72,6 +72,7 @@
   },
   "ai": {
     "enabled": true,
+    "qualifications": false,
     "provider": "google",
     "model": "gemini-2.5-flash"
   },

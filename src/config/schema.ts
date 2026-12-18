@@ -68,6 +68,7 @@ const AISchema = z.discriminatedUnion("enabled", [
   }),
   z.object({
     enabled: z.literal(true),
+    qualifications: z.boolean().optional(),
     provider: z.enum(["openai", "google", "anthropic"]),
     model: z.string().min(1),
   }),
@@ -82,6 +83,14 @@ export const ConfigSchema = z.object({
   dashboard: z
     .object({
       notify: z.boolean().optional(),
+    })
+    .optional(),
+
+  upstream: z
+    .object({
+      countries: z.array(CountrySchema),
+      waitDays: z.number().int().nonnegative(),
+      selfAnalysisLimit: z.number().int().positive(),
     })
     .optional(),
 

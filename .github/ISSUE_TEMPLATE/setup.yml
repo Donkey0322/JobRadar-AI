@@ -73,6 +73,8 @@ body:
           required: false
         - label: Remote
           required: false
+        - label: Unsure
+          required: false
 
   - type: markdown
     attributes:
@@ -198,6 +200,16 @@ body:
       options:
         - label: Enable AI JD analysis
           required: false
+
+  - type: dropdown
+    id: qualifications
+    attributes:
+      label: Extract qualifications?
+      description: Run a second analysis for eligible jobs that lack qualifications.
+      options:
+        - "true"
+        - "false"
+      default: 0
 
   - type: dropdown
     id: ai_provider
