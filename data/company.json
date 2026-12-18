@@ -8012,6 +8012,8 @@
       "https://apply.workable.com/falcomm/j/64D0E86EFE/apply",
       "https://apply.workable.com/geoprobe/j/C17B5D6E69",
       "https://apply.workable.com/hirehawk/j/75F5135280",
+      "https://apply.workable.com/infleqtion/j/762CA7A812/apply",
+      "https://apply.workable.com/infleqtion/j/C9C9A6A200/apply",
       "https://apply.workable.com/j/007CBE9F1D",
       "https://apply.workable.com/j/2FB6A93BF6",
       "https://apply.workable.com/j/36B8626D97",
@@ -15284,6 +15286,16 @@
     "urls": []
   },
   {
+    "name": "canonical",
+    "ats": "greenhouse",
+    "identifier": "canonical",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/canonical/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/canonical/jobs/8456286"
+    ]
+  },
+  {
     "name": "Canva",
     "ats": "smartrecruiters",
     "identifier": "Canva",
@@ -22136,7 +22148,12 @@
       "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9052",
       "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
       "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9062",
-      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9064"
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063",
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9064",
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065",
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067",
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069",
+      "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9079"
     ]
   },
   {
@@ -23807,6 +23824,7 @@
     "domain": "https://www.disneycareers.com",
     "page": "https://www.disneycareers.com/search-jobs/resultspost",
     "urls": [
+      "https://www.disneycareers.com/en/job/orlando/ai-software-engineering-intern-orlando-fl-summer-2027/391/104766673776",
       "https://www.disneycareers.com/job/anaheim/systems-analyst/391/102828731056",
       "https://www.disneycareers.com/job/bay-lake/sr-site-reliability-engineer/391/104362110432",
       "https://www.disneycareers.com/job/bay-lake/sr-software-engineer/391/104664206176",
@@ -30283,7 +30301,8 @@
       "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261399",
       "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261431",
       "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261442",
-      "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488"
+      "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488",
+      "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496"
     ]
   },
   {
@@ -37092,6 +37111,7 @@
       "https://jobs.jobvite.com/compunetix/job/oMdpAfwI?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/gei-consultants/job/ogR5zfwv?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/laborie/job/oQOXAfwV?nl=1&nl=1&fr=false",
+      "https://jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/mckinstry/job/oVobBfwP",
       "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false",
       "https://jobs.jobvite.com/metropolitantransportationauthority/job/oOvWAfwz?nl=1&nl=1&fr=false",
@@ -37127,6 +37147,7 @@
     "domain": "https://jobs.nvidia.com",
     "page": "",
     "urls": [
+      "https://jobs.nvidia.com/careers/job/893393807738",
       "https://jobs.nvidia.com/careers/job/893395087798",
       "https://jobs.nvidia.com/careers/job/893398824101",
       "https://jobs.nvidia.com/careers/job/893399093853",
@@ -46565,6 +46586,8 @@
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Mississippi-Iuka/Industrial-Security-Analyst_R10257429",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Mississippi-Ocean-Springs/Systems-Engineer-Level-4_R10242313",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Nebraska-Bellevue/Software-Test-Engineer_R10252662",
+      "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805",
+      "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Rome/Associate-Cloud-Engineer--Cloud-Engineer_R10241192",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-North-Carolina-Morrisville/Systems-Engineer---Level-5_R10249211",
       "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Ohio-Beavercreek/Engineer-Embedded-Software_R10251968",
@@ -60550,8 +60573,10 @@
       "https://www.tesla.com/careers/search/job/291767",
       "https://www.tesla.com/careers/search/job/291830",
       "https://www.tesla.com/careers/search/job/293013",
+      "https://www.tesla.com/careers/search/job/293227",
       "https://www.tesla.com/careers/search/job/293239",
-      "https://www.tesla.com/careers/search/job/293242"
+      "https://www.tesla.com/careers/search/job/293242",
+      "https://www.tesla.com/careers/search/job/293401"
     ]
   },
   {
