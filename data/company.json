@@ -50874,6 +50874,16 @@
     ]
   },
   {
+    "name": "prophet",
+    "ats": "greenhouse",
+    "identifier": "prophet",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/prophet/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/prophet/jobs/4765482005"
+    ]
+  },
+  {
     "name": "pros",
     "ats": "workday",
     "identifier": "pros-pros_careers",
