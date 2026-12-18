@@ -370,7 +370,7 @@ function buildCategoryPage(category: string, jobs: Opportunity[], generatedAt: D
     ``,
     `---`,
     ``,
-    `<sub>Generated from <code>data/opportunities.ndjson</code> · Last updated <code>${generatedAt.toISOString()}</code></sub>`,
+    `<sub>Generated from <code>data/jobs.json</code> · Last updated <code>${generatedAt.toISOString()}</code></sub>`,
     ``,
   ];
 
@@ -439,7 +439,7 @@ function buildFooter(generatedAt: Date): string[] {
     ``,
     `  <p>`,
     `    <span style="color:#374151;">`,
-    `      📦 Generated from <code>opportunities.ndjson</code>`,
+    `      📦 Generated from <code>jobs.json</code>`,
     `      &nbsp;•&nbsp;`,
     `      🕒 Last updated <code>${generatedAt.toISOString()}</code>`,
     `    </span>`,

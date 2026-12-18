@@ -32,4 +32,4 @@
 
 ---
 
-<sub>Generated from <code>data/opportunities.ndjson</code> · Last updated <code>2026-01-15T12:00:00.000Z</code></sub>
+<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-01-15T12:00:00.000Z</code></sub>

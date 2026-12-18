@@ -443,9 +443,8 @@ This runs on a direct push of:
 
 ```text
 config.json
-data/jobs.ndjson
-data/opportunities.ndjson
-data/archive/opportunities-*.ndjson
+data/jobs.json
+data/archive/jobs/jobs-*.ndjson
 src/modules/board/**
 ```
 
@@ -862,7 +861,7 @@ Possible reasons:
 - Jobs were already sent before.
 - Your filters are too strict.
 - The sync workflow did not produce changes in `data/`.
-- Publish data changes did not run because the push did not change `data/jobs.ndjson`, or the commit was already published by Jobs, Batch, or Add Job.
+- Publish data changes did not run because the push did not change `data/jobs.json`, or the commit was already published by Jobs, Batch, or Add Job.
 - The checkpoint commit contains `[skip ci]`. Its jobs are published by the Batch run that created it, not by the checkpoint push.
 - The data commit was pushed without the `PAT`, so downstream workflows did not start.
 - `dashboard.notify` is set to `false` in `config.json`.
