@@ -1,1 +1,233 @@
-[]
+[
+  {
+    "name": "batches/ner9yhpa06c1nrhrct60ug06ccmkzz4nofs4",
+    "submittedAt": "2026-12-18T05:19:44.351Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "AbbVie",
+        "role": "Software Engineer, Manufacturing Business Technology Solutions",
+        "link": "https://jobs.smartrecruiters.com/AbbVie/3743990017525706",
+        "location": "Tempe, AZ, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Amazon",
+        "role": "SCIF Accreditation Analyst, US Amazon Dedicated Cloud Security",
+        "link": "https://amazon.jobs/en/jobs/10632872",
+        "location": "US, VA, Herndon",
+        "country": "USA"
+      },
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer, Leo Telemetry Platform",
+        "link": "https://amazon.jobs/en/jobs/10632743",
+        "location": "US, WA, Redmond",
+        "country": "USA"
+      },
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer, Leo Telemetry Platform",
+        "link": "https://amazon.jobs/en/jobs/10632742",
+        "location": "US, WA, Redmond",
+        "country": "USA"
+      },
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer, Amazon Cloud Management Foundations",
+        "link": "https://amazon.jobs/en/jobs/10632736",
+        "location": "US, WA, Seattle",
+        "country": "USA"
+      },
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer, AWS OpenSearch, OpenSearch Security",
+        "link": "https://amazon.jobs/en/jobs/10607190",
+        "location": "US, CA, Santa Clara",
+        "country": "USA"
+      },
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer",
+        "link": "https://amazon.jobs/en/jobs/10508336",
+        "location": "US, CA, Cupertino",
+        "country": "USA"
+      },
+      {
+        "company": "Amazon",
+        "role": "Security Incident Response Engineer, AWS Security Corporate Response",
+        "link": "https://amazon.jobs/en/jobs/10632681",
+        "location": "US, WA, Seattle",
+        "country": "USA"
+      },
+      {
+        "company": "Apple",
+        "role": "Secure Systems Engineer - Platform Architecture",
+        "link": "https://jobs.apple.com/en-us/details/200701108-0836/secure-systems-engineer-platform-architecture?team=HRDWR",
+        "location": "Cupertino",
+        "country": "USA"
+      },
+      {
+        "company": "Apple",
+        "role": "Software Development Engineer Test - Customer Systems",
+        "link": "https://jobs.apple.com/en-us/details/200700043-3956/software-development-engineer-test-customer-systems?team=SFTWR",
+        "location": "Sunnyvale",
+        "country": "USA"
+      },
+      {
+        "company": "Cisco",
+        "role": "Software Engineering Technical Leader - ThousandEyes (Remote)",
+        "link": "https://careers.cisco.com/global/en/job/2031816?ph_id=2031816",
+        "location": "Austin, Texas, United States of America",
+        "country": "USA"
+      },
+      {
+        "company": "Cisco",
+        "role": "Software Engineer - ThousandEyes (Remote)",
+        "link": "https://careers.cisco.com/global/en/job/2031818?ph_id=2031818",
+        "location": "Austin, Texas, United States of America",
+        "country": "USA"
+      },
+      {
+        "company": "Cisco",
+        "role": "Software Engineer",
+        "link": "https://careers.cisco.com/global/en/job/2032671?ph_id=2032671",
+        "location": "Research Triangle Park, North Carolina, United States of America",
+        "country": "USA"
+      },
+      {
+        "company": "U.S. Bank",
+        "role": "Software Engineer 1 2026-0034153 Associate Software Engineer (Back-end Distributed systems)",
+        "link": "https://careers.usbank.com/global/en/job/2026-0038960?ph_id=2026-0038960",
+        "location": "Atlanta, GA, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Citi",
+        "role": "Data Engineer",
+        "link": "https://jobs.citi.com/job/irving/data-engineer/287/104741433872",
+        "location": "Irving, Texas, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Citi",
+        "role": "Java Software Engineer, Risk Technology",
+        "link": "https://jobs.citi.com/job/irving/java-software-engineer-risk-technology/287/104741408128",
+        "location": "Irving, Texas, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Clockwork.io",
+        "role": "DevOps Engineer",
+        "link": "https://job-boards.greenhouse.io/clockworksystems/jobs/6299524004",
+        "location": "On Site, Palo Alto, California",
+        "country": "USA"
+      },
+      {
+        "company": "Cloudflare",
+        "role": "Technical Accounting Analyst (Infrastructure)",
+        "link": "https://boards.greenhouse.io/cloudflare/jobs/8485088?gh_jid=8485088",
+        "location": "In-Office",
+        "country": "Unsure"
+      },
+      {
+        "company": "CORSAIR",
+        "role": "Data Scientist Intern",
+        "link": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
+        "location": "Milpitas, CA, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Jobgether",
+        "role": "AWS Cloud Engineer",
+        "link": "https://jobs.lever.co/jobgether/caa49779-0934-421c-ad43-fd7196d49800",
+        "location": "US",
+        "country": "USA"
+      },
+      {
+        "company": "L3harris",
+        "role": "Specialist, Software Engineer 1",
+        "link": "https://careers.l3harris.com/job/salt-lake-city/specialist-software-engineer-1/4832/104744691632",
+        "location": "Salt Lake City, UT",
+        "country": "USA"
+      },
+      {
+        "company": "L3harris",
+        "role": "Specialist, Systems Engineer - Hypersonic Propulsion",
+        "link": "https://careers.l3harris.com/job/west-palm-beach/specialist-systems-engineer-hypersonic-propulsion/4832/104744691600",
+        "location": "West Palm Beach, FL",
+        "country": "USA"
+      },
+      {
+        "company": "L3Harris",
+        "role": "Scientist, Systems Integration and Test Engineering",
+        "link": "https://jobs.l3harris.com/job/Palm-Bay-Scientist%2C-Systems-Integration-and-Test-Engineering-FL-32905/1459808100/",
+        "location": "Palm Bay, FL, US, 32905",
+        "country": "USA"
+      },
+      {
+        "company": "Meta",
+        "role": "Full Stack Engineer, Central Growth",
+        "link": "https://www.metacareers.com/profile/job_details/967336483024875",
+        "location": "Menlo Park, CA, New York, NY, Remote, US",
+        "country": "USA"
+      },
+      {
+        "company": "Nc",
+        "role": "Software Engineer – EHRA",
+        "link": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Software-Engineer---EHRA_JR-130387",
+        "location": "Wake County, NC",
+        "country": "USA"
+      },
+      {
+        "company": "Netflix",
+        "role": "Software Engineer L4, Media Infra Systems & Observability",
+        "link": "https://explore.jobs.netflix.net/careers/job/790320175578",
+        "location": "Los Gatos,California,United States of America",
+        "country": "USA"
+      },
+      {
+        "company": "Robinhood",
+        "role": "Software Engineer, Developer Infrastructure",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091",
+        "location": "Menlo Park, CA",
+        "country": "USA"
+      },
+      {
+        "company": "SpaceX",
+        "role": "Software Engineer (Falcon)",
+        "link": "https://boards.greenhouse.io/spacex/jobs/8991867002?gh_jid=8991867002",
+        "location": "Hawthorne, CA",
+        "country": "USA"
+      },
+      {
+        "company": "SpaceX",
+        "role": "Software Engineer, Human Data",
+        "link": "https://boards.greenhouse.io/spacex/jobs/8986955002?gh_jid=8986955002",
+        "location": "Palo Alto, CA",
+        "country": "USA"
+      }
+    ]
+  },
+  {
+    "name": "batches/r22b2t5e2u725hbhmumfjary07ifddt73z3i",
+    "submittedAt": "2026-12-18T05:19:46.733Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Abcfinancial",
+        "role": "Data Conversion Analyst",
+        "link": "https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696",
+        "location": "Remote, United States",
+        "country": "USA"
+      },
+      {
+        "company": "Hp",
+        "role": "Data Engineer",
+        "link": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States/Data-Engineer_3172251-1",
+        "location": "2 Locations",
+        "country": "Unsure"
+      }
+    ]
+  }
+]
