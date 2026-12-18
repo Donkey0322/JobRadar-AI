@@ -20,8 +20,8 @@ export function registerJob(program: Command) {
 
   job
     .command("migrate")
-    .description("Build data/jobs.json from the opportunities catalog")
-    .option("--write", "Replace the job catalog")
+    .description("Preview migration of the legacy opportunities catalog to data/jobs.json")
+    .option("--write", "Create the catalog and archive unless a different catalog is already active")
     .action(async (options: { write?: boolean }) => {
       const migrate = (await import("./migrate")).default;
       await migrate(options.write === true);
@@ -48,7 +48,7 @@ export function registerJob(program: Command) {
 
   job
     .command("analyze")
-    .description("Print JD analysis for URLs without storing jobs")
+    .description("Analyze URLs directly and print the JD without storing jobs")
     .addOption(
       new Option("-l, --link <url>", "Job URL. Repeat to analyze more than one").argParser(collect)
     )
@@ -59,7 +59,7 @@ export function registerJob(program: Command) {
 
   job
     .command("delete")
-    .description("Delete exact posting URLs from urls, companies, and opportunities")
+    .description("Remove exact URLs and delete a job when its last alias is removed")
     .addOption(
       new Option("-l, --link <url>", "Exact posting URL. Repeat to delete more than one")
         .argParser(collect)
@@ -85,7 +85,7 @@ export function registerJob(program: Command) {
 
   job
     .command("dedup")
-    .description("Deduplicate stored URLs and opportunities")
+    .description("Deduplicate known URLs and catalog jobs")
     .action(async () => {
       const dedup = (await import("./dedup")).default;
       await dedup();

@@ -57,7 +57,7 @@ notify
 
 program
   .command("batch")
-  .description("Submit and collect cheaper batch analysis for queued jobs")
+  .description("Submit and collect JD screening and optional qualifications via the Batch API")
   .option("--submit-only", "Submit queued jobs, then exit without waiting for results")
   .option("--retry-failed", "Queue jobs that used up their batch attempts, then run the batch")
   .action(async (options: { submitOnly?: boolean; retryFailed?: boolean }) => {

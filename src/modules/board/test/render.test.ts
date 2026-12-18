@@ -92,7 +92,7 @@ function job(
   };
 }
 
-// File order is the reopen signal: an active row is a reopen when a later row is older.
+// Only active rows with an explicit reopenedAt timestamp receive the badge.
 const opportunities: Opportunity[] = [
   job({
     company: "Google",
@@ -196,6 +196,21 @@ function thawSeasonYear(text: string): string {
 describe("renderBoard", () => {
   beforeAll(() => {
     expect(importedWithoutWriting).toBe(true);
+  });
+
+  it("links shared guides and shows the upstream guide only for an upstream config", () => {
+    const render = (settings: Config) =>
+      renderBoard({ opportunities: [], config: settings, generatedAt: GENERATED_AT }).readme;
+    const board = render(config);
+    for (const guide of ["installation", "CONFIGURATION", "ARCHITECTURE"]) {
+      expect(board).toContain(`href="./${guide}.md"`);
+    }
+    expect(board).not.toContain("UPSTREAM.md");
+    const upstream = render({
+      ...config,
+      upstream: { countries: ["USA"], waitDays: 3, selfAnalysisLimit: 5 },
+    });
+    expect(upstream).toContain('href="./UPSTREAM.md"');
   });
 
   it("applies the supplied country, sponsorship, citizenship and title rules even with mail disabled", () => {

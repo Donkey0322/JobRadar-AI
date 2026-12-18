@@ -65,13 +65,13 @@ If a secret is accidentally exposed, rotate it immediately.
 
 ## GitHub Token Permissions
 
-JobRadar AI requires a personal access token stored as `PAT`. Commits pushed with the built-in `GITHUB_TOKEN` do not trigger other workflows, so data commits are pushed with the PAT. Jobs, Batch, and Add Job call Publish Jobs for the commit they saved. A direct push starts Publish data changes for that push's before..after range. The batch checkpoint message contains `[skip ci]`, so that push does not start Publish data changes or another Batch run.
+The workflows require a fine-grained personal access token stored as `PAT` for checkout and selected writes, including setup. Jobs and Batch push their own data with the built-in token and publish within the same run. This avoids recursively starting push workflows. See [GitHub workflow triggers](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow) and the [workflow overview](./ARCHITECTURE.md#workflows-and-schedules).
 
 Limit what that token can do:
 
-- Use a fine-grained token, not a classic token.
+- Use a [fine-grained token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens).
 - Scope it to this one repository.
-- Grant only **Contents: Read and write**. Issue comments use the built-in `GITHUB_TOKEN`.
+- Grant **Contents → Read and write**. Issue comments use the built-in `GITHUB_TOKEN`.
 - Set an expiration date and rotate it when it expires.
 
 Workflow-level `permissions:` blocks still limit the built-in `GITHUB_TOKEN` for each job.
@@ -91,21 +91,21 @@ Be careful with workflows triggered by issues, pull requests, or external contri
 
 ### Issue-triggered workflows in public repositories
 
-Anyone who can open issues or comment on a public repository can trigger these workflows:
+Review these triggers before accepting public submissions. The default conditions check issue content or labels and do not require a collaborator role.
 
-- **Add Job From Issue** (`add-job-from-issue.yml`) runs on any issue titled `Add Job…` or labeled `add-job`. It fetches the submitted URL from the runner, sends the page to your AI provider using your `AI_API_KEY`, commits the result with your `PAT`, and publishes that commit. A stranger can use it to spend your AI credits, add unwanted data, or send a notification.
-- **Check Setup** (`check-setup.yml`) runs on any comment containing `/check-setup` on a setup issue. It validates your SMTP login and AI key each time.
-- **Setup from Issue** (`setup-from-issue.yml`) regenerates and commits `config.json` when a setup issue is opened or edited.
+- **Add Job From Issue** (`add-job-from-issue.yml`) processes opened or edited issues with an `Add Job` title prefix or the `add-job` label. A submission can cause a runner to fetch an external URL, queue paid analysis, write catalog data and send an alert. Filtering and deduplication do not establish that a submitted URL is trustworthy.
+- **Check Setup** (`check-setup.yml`) runs on any comment containing `/check-setup` on a setup issue. It verifies SMTP login and checks the model when AI is enabled.
+- **Setup from Issue** (`setup-from-issue.yml`) can replace `config.json` in template copies when a matching issue is opened or edited. This can change recipients and remove an explicit `dashboard.notify: false`. The workflow skips the original Public repository.
 
 For a public repository, consider one or more of:
 
 - Disable **Add Job From Issue** in the Actions tab if you do not need public submissions.
-- Restrict issue creation to collaborators, or add an `if:` condition that checks `github.event.issue.author_association`.
-- Close the setup issue after setup, and review any new setup issues before they run.
+- Restrict issue workflows to trusted authors. For comment triggers, check the comment author as well as the issue author.
+- Disable **Setup from Issue** after use or restrict its trigger to trusted maintainers. Closing one issue leaves future triggers enabled.
 
 ## AI Provider Security
 
-If AI parsing is enabled, public job descriptions and job metadata may be sent to the configured AI provider.
+Automated screening and optional qualification extraction can send job descriptions and metadata through the provider's Batch API. Manual analysis and location classification can use direct requests. Review [AI provider usage](./PRIVACY.md#ai-provider-usage) when selecting a provider.
 
 Do not send private notes, secrets, internal documents, or confidential job preferences to AI providers unless you understand and accept the provider’s data policy.
 

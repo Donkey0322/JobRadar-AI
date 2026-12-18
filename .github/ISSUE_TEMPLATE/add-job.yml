@@ -10,7 +10,9 @@ body:
         Thanks for submitting a job opportunity!
 
         Please provide the company, role, job link, and location.
-        JobRadar AI will parse the job description and add structured signals automatically.
+        Use a public posting URL without personal details or access tokens.
+        Submissions go through duplicate checks and the repository's filters.
+        Eligible jobs may be queued for batch analysis before they appear on the board.
 
   - type: input
     id: company

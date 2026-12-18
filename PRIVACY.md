@@ -1,6 +1,6 @@
 # Privacy Policy
 
-JobRadar AI is designed to run inside your own GitHub repository. This project does not require a hosted backend by default, and your configuration, job data, workflow runs, and secrets stay within the repository and GitHub account where you install it.
+JobRadar AI runs in your GitHub repository or local checkout. Your repository stores configuration, catalog rows, archive partitions and batch state. Workflows contact job sources and the services you configure. See [how data moves through the pipeline](./ARCHITECTURE.md).
 
 ## What JobRadar AI Processes
 
@@ -15,7 +15,7 @@ Depending on your configuration, JobRadar AI may process:
 
 ## Email Addresses in `config.json`
 
-The sender address, SMTP username, and receiver addresses are stored in plain text in `config.json`. They also appear in the setup issue that generated the config.
+The sender address, SMTP username, and receiver addresses are stored in plain text in `config.json`. If you use the setup form, they also appear in the issue.
 
 If your repository is public, anyone can read these addresses. Use a dedicated sender account, and consider keeping the repository private if you do not want your receiver addresses exposed.
 
@@ -36,7 +36,9 @@ Do not commit secrets directly into the repository.
 
 If AI parsing is enabled, JobRadar AI may send public job description text and related job metadata to the AI provider you configure. This includes postings submitted through the **Add Job** issue form.
 
-Supported providers are OpenAI, Google Gemini, and Anthropic. Some jobs are sent through the provider's Batch API instead of real-time requests; the same job data is sent either way.
+Supported providers are OpenAI, Google Gemini, and Anthropic. Automatic screening sends job text to the provider's Batch API. Optional qualification extraction can send the same description again. Location classification and manual `job analyze` requests can contact the provider directly. Disabling qualifications still allows screening.
+
+Installations with an upstream cache read a separate repository's job data. They can reuse parsed descriptions while keeping their local waiting queue and notification preferences in their own repository. Missing qualifications can still require a provider request.
 
 You are responsible for reviewing the privacy policy and data usage terms of the AI provider you choose.
 
@@ -75,13 +77,13 @@ JobRadar AI may interact with third-party services depending on your setup, incl
 - AI model providers
 - SMTP or email providers
 
-These requests fetch public job data. They do not include your configuration, email addresses, or secrets.
+Requests to job sources retrieve listings and descriptions. AI requests include the content needed for analysis. SMTP delivery provides the mail service with the sender, recipients and message. Each configured service receives the credentials needed to authenticate its requests.
 
 Each third-party service has its own privacy practices and terms.
 
 ## Security Recommendations
 
-- Store credentials only in GitHub Secrets.
+- Use GitHub Actions secrets for workflows and untracked environment variables for local runs.
 - Do not paste API keys or passwords into issues, pull requests, discussions, or logs.
 - Review workflow logs before making a repository public.
 - Use the minimum permissions required for personal access tokens.
@@ -89,4 +91,4 @@ Each third-party service has its own privacy practices and terms.
 
 ## Contact
 
-If you find a privacy or security issue, please do not open a public issue containing sensitive information. Report it privately through [GitHub private vulnerability reporting](https://github.com/Donkey0322/JobRadar-AI/security/advisories/new). See `SECURITY.md` for what to include.
+If you find a privacy or security issue, please do not open a public issue containing sensitive information. Report it privately through [GitHub private vulnerability reporting](https://github.com/Donkey0322/JobRadar-AI/security/advisories/new). See [SECURITY.md](./SECURITY.md) for what to include.

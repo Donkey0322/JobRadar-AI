@@ -9,20 +9,15 @@ body:
       value: |
         ## Setup JobRadar-AI
 
-        Fill out this form to generate your `config.json`.
+        Opening or editing this issue replaces `config.json` in template copies.
+        The generated config enables email by default and omits custom `dashboard` and `upstream` settings.
+        Edit the file directly to preserve those settings.
 
         **Do not enter passwords or API keys here.**
-        This issue may be public depending on your repository settings.
+        Your sender, login and recipient addresses appear in both the issue and the generated file.
 
-        Add sensitive values later in:
-
-        `Settings → Secrets and variables → Actions`
-
-        Required secrets may include:
-
-        - `SMTP_PASS`
-        - `AI_API_KEY`
-        - `PAT`
+        Add `PAT` before submitting under **Settings → Secrets and variables → Actions**.
+        Set `SMTP_PASS` for setup validation and `AI_API_KEY` when AI is enabled.
 
   - type: markdown
     attributes:
@@ -57,7 +52,7 @@ body:
     id: countries
     attributes:
       label: Countries
-      description: Select the countries you want to track.
+      description: Choose at least one. Select Unsure explicitly to include jobs with an unknown country.
       options:
         - label: USA
           required: false
@@ -81,9 +76,8 @@ body:
       value: |
         ## Eligibility Filters
 
-        These filters are applied to selected countries.
-
-        For most international students targeting the U.S., keep both options as `false`.
+        The board and email use the same rules. These choices apply to every selected country.
+        Unknown citizenship and sponsorship values pass both checks.
 
   - type: dropdown
     id: allow_citizenship_required
@@ -113,7 +107,7 @@ body:
     id: keywords
     attributes:
       label: Keywords
-      description: One keyword per line. Jobs matching these keywords will be considered relevant.
+      description: One keyword per line. Technical titles must also match the role and level rules.
       value: |
         software
         system
@@ -151,7 +145,7 @@ body:
     id: priority_keywords
     attributes:
       label: Priority keywords
-      description: One keyword per line. These outrank exclude keywords. A title containing one of them is kept even when an exclude word is also present.
+      description: One keyword per line. These override excluded keywords. Other title and JD checks still apply.
       value: |
         software
         swe
@@ -196,7 +190,7 @@ body:
     id: ai_enabled
     attributes:
       label: AI enabled
-      description: Enable AI JD analysis.
+      description: Queue automatic job description screening through the provider's Batch API.
       options:
         - label: Enable AI JD analysis
           required: false
@@ -205,7 +199,7 @@ body:
     id: qualifications
     attributes:
       label: Extract qualifications?
-      description: Run a second analysis for eligible jobs that lack qualifications.
+      description: Choose false to skip the extra batch request for matching jobs missing qualifications. Screening stays enabled if selected above.
       options:
         - "true"
         - "false"
@@ -226,7 +220,7 @@ body:
     id: ai_model
     attributes:
       label: AI model
-      description: Model name.
+      description: Choose a model with Batch API access for your account.
       placeholder: gemini-2.5-flash
       value: gemini-2.5-flash
 

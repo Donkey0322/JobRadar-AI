@@ -14,14 +14,14 @@
 ---
 
 <div align="center">
-  <h2>Find better opportunities before everyone else does.</h2>
+  <h2>Track tech jobs from company career pages and community lists.</h2>
   <p>
-    JobRadar AI tracks software, data, AI, infrastructure, security, product, and other tech roles
-    directly from company career systems and community job boards.
+    JobRadar AI checks new listings against your target roles and countries,
+    then uses job descriptions to check eligibility.
   </p>
   <p>
-    Instead of being just another manually curated link list, it combines scheduled ATS discovery,
-    community-source sync, job-description crawling, and AI signal parsing into one structured opportunity board.
+    The board and email alerts use the same filters.
+    Reopened roles get a badge without a repeat alert.
   </p>
 </div>
 
@@ -29,8 +29,8 @@
   <b>✨ Use the board below — or generate your own personalized tracker.</b>
 </p>
 <p align="center">
-  Bring your own targets, email notifications, schedule, and AI model. Follow
-  <a href="./installation.md"><b>installation.md</b></a> to set it up, or browse the public board below.
+  <a href="./installation.md">Installation</a> · <a href="./CONFIGURATION.md">Configuration</a> ·
+  <a href="./ARCHITECTURE.md">Architecture</a>
 </p>
 
 <p align="center">
@@ -56,7 +56,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🔎 Closer to the source</h3>
-      <p>Discovers roles from original ATS and company career APIs, not only reposted or manually submitted links.</p>
+      <p>Checks applicant tracking systems and company career APIs for new roles.</p>
     </td>
     <td width="50%" valign="top">
       <h3>⏱️ Built for freshness</h3>
@@ -76,11 +76,11 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 JD-level intelligence</h3>
-      <p>Crawls job descriptions and parses signals like category, country, sponsorship, citizenship, qualifications, and season.</p>
+      <p>Screens descriptions for category, country, season, sponsorship and citizenship. Optional qualification extraction uses a second batch pass.</p>
     </td>
     <td width="50%" valign="top">
       <h3>⚙️ Config-driven setup</h3>
-      <p>Tune countries, role targets, email delivery, workflow schedules, and AI model settings through <code>config.json</code>.</p>
+      <p>Choose targets, AI settings and email delivery in <code>config.json</code>. GitHub Actions controls the schedule.</p>
     </td>
   </tr>
 </table>
