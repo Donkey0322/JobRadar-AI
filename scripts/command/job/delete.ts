@@ -2,6 +2,10 @@ import { promises as fs } from "node:fs";
 
 import { RED_CROSS } from "@/constants/log";
 
+import { getJobKey } from "@/modules/ats/job-key";
+import { retainAliasRows } from "@/modules/opportunity/alias";
+import { cancelBatchWork } from "@/modules/posting/batch/cancel";
+import { retargetOpenBatchWork } from "@/modules/posting/batch/retarget";
 import * as store from "@/store";
 import { logger } from "@/utils/logger";
 import { isValidHttpUrl } from "@/utils/url";
@@ -57,12 +61,17 @@ export async function deleteUrls(options: { links?: string[]; file?: string } = 
     sent.delete(link);
   }
 
+  const surviving = new Set([...sent].map((link) => getJobKey(link)));
+  const fullyRemoved = [...remove].filter((link) => !surviving.has(getJobKey(link)));
+
   const updatedCompanies = companies.map((company) => ({
     ...company,
     urls: company.urls.filter((url) => !remove.has(url)),
   }));
-  const updatedOpportunities = opportunities.filter((opportunity) => !remove.has(opportunity.link));
+  const updatedOpportunities = retainAliasRows(opportunities, remove, sent);
 
+  await retargetOpenBatchWork(sent);
+  await cancelBatchWork(fullyRemoved);
   await store.companies.save(updatedCompanies);
   await store.opportunities.replace(updatedOpportunities);
   await store.urls.save(sent);

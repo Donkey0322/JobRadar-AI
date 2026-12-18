@@ -8,6 +8,7 @@ import type { JD } from "@/types/jobs";
 
 import { HttpStatusCode, JD_FETCH_ERROR, JD_FETCH_OK } from "@/modules/posting/jd";
 import { Posting } from "@/modules/posting/posting";
+import { isNotifyCandidate } from "@/modules/posting/screening";
 
 const dataMocks = vi.hoisted(() => ({
   urls: {
@@ -108,7 +109,7 @@ describe("processJobs", () => {
       return result;
     });
     enqueueBatchJobsMock.mockReset().mockResolvedValue(undefined);
-    shouldBatchAnalyzeMock.mockReset().mockReturnValue(false);
+    shouldBatchAnalyzeMock.mockReset().mockImplementation((title: string) => isNotifyCandidate(title));
     buildCompanyListMock.mockReset().mockResolvedValue(undefined);
     loggerMocks.info.mockReset();
     loggerMocks.error.mockReset();
@@ -126,49 +127,30 @@ describe("processJobs", () => {
 
     const result = await processJobs({ jobs: [job], ...emptyContext() });
 
-    expect(result.count).toBe(1);
+    expect(result.count).toBe(0);
+    expect(result.batched).toBe(1);
     expect(result.failed).toBe(0);
-    expect(result.jobs[0]).toMatchObject({
-      company: "Acme",
-      jd: usaJd,
-      id: 1,
-    });
-    expect(dataMocks.jobs.append).toHaveBeenCalledWith([
-      expect.objectContaining({ link: job.link, jd: usaJd, id: 1 }),
+    expect(getJDMock).not.toHaveBeenCalled();
+    expect(enqueueBatchJobsMock).toHaveBeenCalledWith([
+      expect.objectContaining({ link: job.link, role: job.role, postedAt: expect.any(String) }),
     ]);
-    expect(dataMocks.opportunities.append).toHaveBeenCalledWith([
-      expect.objectContaining({ link: job.link, jd: usaJd, expired: false }),
-    ]);
+    expect(dataMocks.jobs.append).not.toHaveBeenCalled();
+    expect(dataMocks.opportunities.append).not.toHaveBeenCalled();
     expect(loggerMocks.error).not.toHaveBeenCalled();
-    expect(enqueueBatchJobsMock).not.toHaveBeenCalled();
   });
 
-  it("logs an error and does not add jobs when getJD returns no JD", async () => {
+  it("queues a target title instead of fetching the JD immediately", async () => {
     const job = makeJob("404");
-    getJDMock.mockResolvedValue({
-      jd: null,
-      rawJD: "",
-      cost: 0,
-      error: JD_FETCH_ERROR.noData(),
-    });
 
     const result = await processJobs({ jobs: [job], ...emptyContext() });
 
     expect(result.count).toBe(0);
-    expect(result.failed).toBe(1);
-    expect(result.jobs).toEqual([]);
-    expect(dataMocks.jobs.append).toHaveBeenCalledWith([]);
+    expect(result.batched).toBe(1);
+    expect(result.failed).toBe(0);
+    expect(getJDMock).not.toHaveBeenCalled();
+    expect(enqueueBatchJobsMock).toHaveBeenCalled();
+    expect(dataMocks.jobs.append).not.toHaveBeenCalled();
     expect(dataMocks.opportunities.append).not.toHaveBeenCalled();
-    expect(dataMocks.urls.save).toHaveBeenCalledWith(new Set());
-    expect(buildCompanyListMock).not.toHaveBeenCalled();
-    expect(loggerMocks.error).toHaveBeenCalledWith(
-      expect.objectContaining({
-        company: job.company,
-        url: job.link,
-        code: HttpStatusCode.NOT_FOUND,
-      }),
-      expect.stringContaining("Failed to fetch JD")
-    );
   });
 
   it("does not add jobs on network errors or 429", async () => {
@@ -194,11 +176,12 @@ describe("processJobs", () => {
       ...emptyContext(),
     });
 
-    expect(result.failed).toBe(2);
+    expect(result.failed).toBe(0);
+    expect(result.batched).toBe(2);
     expect(result.count).toBe(0);
+    expect(getJDMock).not.toHaveBeenCalled();
     expect(dataMocks.opportunities.append).not.toHaveBeenCalled();
-    expect(dataMocks.jobs.append).toHaveBeenCalledWith([]);
-    expect(loggerMocks.error).toHaveBeenCalledTimes(2);
+    expect(dataMocks.jobs.append).not.toHaveBeenCalled();
   });
 
   it("still records location-filtered jobs without a JD so they are not retried", async () => {
@@ -224,7 +207,7 @@ describe("processJobs", () => {
       }),
     ]);
     expect(dataMocks.opportunities.append.mock.calls[0]?.[0]?.[0]).not.toHaveProperty("jd");
-    expect(dataMocks.jobs.append).toHaveBeenCalledWith([]);
+    expect(dataMocks.jobs.append).not.toHaveBeenCalled();
     expect(enqueueBatchJobsMock).not.toHaveBeenCalled();
   });
 
@@ -241,10 +224,8 @@ describe("processJobs", () => {
     expect(enqueueBatchJobsMock).toHaveBeenCalledWith([
       expect.objectContaining({ link: job.link, role: job.role }),
     ]);
-    expect(dataMocks.jobs.append).toHaveBeenCalledWith([]);
-    expect(dataMocks.opportunities.append).toHaveBeenCalledWith([
-      expect.objectContaining({ link: job.link, expired: false }),
-    ]);
+    expect(dataMocks.jobs.append).not.toHaveBeenCalled();
+    expect(dataMocks.opportunities.append).not.toHaveBeenCalled();
   });
 
   it("writes batch-analyzed jobs onto existing opportunities and notifies when eligible", async () => {
@@ -261,7 +242,8 @@ describe("processJobs", () => {
     const result = await persistAnalyzedJobs([{ job, jd: usaJd, cost: 0.002 }]);
 
     expect(result.count).toBe(1);
-    expect(result.jobs[0]).toMatchObject({ id: 8, jd: usaJd });
+    expect(result.jobs[0]).toMatchObject({ jd: usaJd });
+    expect(result.jobs[0]).not.toHaveProperty("id");
     expect(loggerMocks.info).toHaveBeenCalledWith(
       {
         company: job.company,
@@ -270,9 +252,7 @@ describe("processJobs", () => {
       },
       "✅ Job matches notification criteria"
     );
-    expect(dataMocks.jobs.append).toHaveBeenCalledWith([
-      expect.objectContaining({ link: job.link, jd: usaJd, id: 8 }),
-    ]);
+    expect(dataMocks.jobs.append).not.toHaveBeenCalled();
     expect(dataMocks.opportunities.replace).toHaveBeenCalledWith([
       expect.objectContaining({
         link: job.link,
@@ -293,7 +273,7 @@ describe("processJobs", () => {
     expect(result.filterReasons).toEqual({ title: 1 });
     expect(result.opportunitiesAdded).toBe(1);
     expect(result.reused).toBe(0);
-    expect(dataMocks.jobs.append).toHaveBeenCalledWith([]);
+    expect(dataMocks.jobs.append).not.toHaveBeenCalled();
     expect(dataMocks.opportunities.append).toHaveBeenCalledWith([
       expect.objectContaining({ link: job.link, jd: usaJd, role: job.role }),
     ]);
@@ -315,7 +295,7 @@ describe("processJobs", () => {
       opportunitiesUpdated: 0,
       totalCost: 0.0005466,
     });
-    expect(dataMocks.jobs.append).toHaveBeenCalledWith([]);
+    expect(dataMocks.jobs.append).not.toHaveBeenCalled();
     expect(dataMocks.opportunities.append).toHaveBeenCalledWith([
       expect.objectContaining({ link: job.link, jd }),
     ]);
@@ -333,8 +313,9 @@ describe("processJobs", () => {
     await processJobs({ jobs: [job], ...emptyContext() });
 
     const trimmed = { company: "Point 72", role: "Junior  Software Engineer" };
-    expect(dataMocks.jobs.append).toHaveBeenCalledWith([expect.objectContaining(trimmed)]);
-    expect(dataMocks.opportunities.append).toHaveBeenCalledWith([expect.objectContaining(trimmed)]);
+    expect(enqueueBatchJobsMock).toHaveBeenCalledWith([expect.objectContaining(trimmed)]);
+    expect(dataMocks.jobs.append).not.toHaveBeenCalled();
+    expect(dataMocks.opportunities.append).not.toHaveBeenCalled();
     expect(job).toEqual(snapshot);
   });
 
@@ -350,7 +331,7 @@ describe("processJobs", () => {
 
     const trimmed = { company: "Point 72", role: "Senior  Engineer" };
     expect(enqueueBatchJobsMock).toHaveBeenCalledWith([expect.objectContaining(trimmed)]);
-    expect(dataMocks.opportunities.append).toHaveBeenCalledWith([expect.objectContaining(trimmed)]);
+    expect(dataMocks.opportunities.append).not.toHaveBeenCalled();
 
     const analyzed = {
       ...makeJob("padded-collect"),
@@ -361,7 +342,8 @@ describe("processJobs", () => {
 
     await persistAnalyzedJobs([{ job: analyzed, jd: usaJd, cost: 0.002 }]);
 
-    expect(dataMocks.jobs.append).toHaveBeenLastCalledWith([
+    expect(dataMocks.jobs.append).not.toHaveBeenCalled();
+    expect(dataMocks.opportunities.append).toHaveBeenLastCalledWith([
       expect.objectContaining({ company: "Acme", role: "Junior Software Engineer", jd: usaJd }),
     ]);
     expect(analyzed).toEqual(snapshot);
@@ -395,10 +377,11 @@ describe("processJobs", () => {
     const result = await persistAnalyzedJobs([{ job: reposted, jd: seniorJd, cost: 0.002 }]);
 
     expect(result.count).toBe(0);
-    expect(dataMocks.jobs.append).toHaveBeenCalledWith([]);
+    expect(dataMocks.jobs.append).not.toHaveBeenCalled();
     expect(dataMocks.opportunities.append).toHaveBeenCalledWith([
-      expect.objectContaining({ id: 1200, jd: seniorJd }),
+      expect.objectContaining({ jd: seniorJd }),
     ]);
+    expect(dataMocks.opportunities.append.mock.calls.at(-1)?.[0]?.[0]).not.toHaveProperty("id");
   });
 
   it("keeps a current stored JD from an earlier season on the opportunity", async () => {
@@ -413,7 +396,7 @@ describe("processJobs", () => {
     await persistAnalyzedJobs([{ job: makeJob("stored"), jd: usaJd, cost: 0.002 }]);
 
     expect(dataMocks.opportunities.append).toHaveBeenCalledWith([
-      expect.objectContaining({ id: 3, jd: storedJd }),
+      expect.objectContaining({ jd: storedJd }),
     ]);
   });
 
@@ -425,7 +408,7 @@ describe("processJobs", () => {
     await persistAnalyzedJobs([{ job: makeJob("stored-entry"), jd: usaJd, cost: 0.002 }]);
 
     expect(dataMocks.opportunities.append).toHaveBeenCalledWith([
-      expect.objectContaining({ id: 4, jd: { ...storedJd, season: "None" } }),
+      expect.objectContaining({ jd: { ...storedJd, season: "None" } }),
     ]);
     expect(storedJd.season).toBe("2025 Summer");
   });
@@ -443,7 +426,7 @@ describe("processJobs", () => {
     await persistAnalyzedJobs([{ job: makeJob("stored-intern"), jd: usaJd, cost: 0.002 }]);
 
     expect(dataMocks.opportunities.append).toHaveBeenCalledWith([
-      expect.objectContaining({ id: 5, jd: usaJd }),
+      expect.objectContaining({ jd: usaJd }),
     ]);
   });
 
@@ -454,7 +437,8 @@ describe("processJobs", () => {
     const result = await persistAnalyzedJobs([{ job, jd: usaJd, cost: 0.002 }]);
 
     expect(result.count).toBe(1);
-    expect(dataMocks.jobs.append).toHaveBeenCalledWith([
+    expect(dataMocks.jobs.append).not.toHaveBeenCalled();
+    expect(dataMocks.opportunities.append).toHaveBeenCalledWith([
       expect.objectContaining({ link: job.link, role: job.role, jd: usaJd }),
     ]);
   });

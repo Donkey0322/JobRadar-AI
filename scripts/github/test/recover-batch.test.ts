@@ -62,6 +62,12 @@ vi.mock("@/store/paths", async () => {
     get JOB_PATH() {
       return nodePath.join(data(), "jobs.ndjson");
     },
+    get JOBS_JSON_PATH() {
+      return nodePath.join(data(), "jobs.json");
+    },
+    get JOB_CATALOG_ARCHIVE_PATH() {
+      return nodePath.join(data(), "archive", "jobs");
+    },
     get OPPORTUNITIES_PATH() {
       return nodePath.join(data(), "opportunities.ndjson");
     },
@@ -307,6 +313,45 @@ afterEach(() => {
 describe("batch recovery checkpoint", { timeout: 20_000 }, () => {
   const alphaJd = jd("Alpha HQ");
 
+  it("replays a paid JD that exists only in the uncommitted catalog", async () => {
+    const repo = initRepo();
+    writeBatch(repo.work, {
+      "data/jobs.json": "[]\n",
+      "data/batch/queue.ndjson": ndjson([alpha]),
+      "data/batch/inflight.json": "[]\n",
+      "data/batch/results.ndjson": "",
+      "data/batch/failures.ndjson": "",
+    });
+    commitAndPush(repo.work, "chore: empty catalog");
+    writeBatch(repo.work, {
+      "data/jobs.json": `${JSON.stringify([
+        {
+          company: alpha.company,
+          role: alpha.role,
+          link: alpha.link,
+          location: alpha.location,
+          jd: alphaJd,
+          postedAt: "2026-03-01T00:00:00.000Z",
+          expired: false,
+        },
+      ])}\n`,
+      "data/batch/queue.ndjson": "",
+      "data/batch/results.ndjson": "",
+    });
+
+    const result = recover(repo.work);
+    expect(result.status, result.stderr).toBe(0);
+    expect(result.stdout).toContain("committed=true");
+    expect(
+      readNdjson<{ jd: JD; attemptId: string }>(path.join(repo.work, "data/batch/results.ndjson")).map((item) => ({
+        jd: item.jd,
+        attemptId: item.attemptId,
+      }))
+    ).toEqual([{ jd: alphaJd, attemptId: `recovered:${getJobKey(alpha.link)}` }]);
+    expect(provider.generate).not.toHaveBeenCalled();
+    expect(provider.submitBatch).not.toHaveBeenCalled();
+  });
+
   async function rerun(repo: string) {
     paths.root = repo;
     provider.generate.mockClear();
@@ -395,12 +440,17 @@ describe("batch recovery checkpoint", { timeout: 20_000 }, () => {
     const first = await rerun(fresh);
 
     expect(first).toMatchObject({ notified: 1, totalCost: 0.01 });
-    expect(readNdjson<Job>(path.join(fresh, "data/jobs.ndjson"))).toEqual([
-      stored(alpha, 1, alphaJd),
-    ]);
+    expect(readNdjson<Job>(path.join(fresh, "data/jobs.ndjson"))).toEqual([]);
     const opportunities = readNdjson<Opportunity>(path.join(fresh, "data/opportunities.ndjson"));
     expect(opportunities.map(({ postedAt: _postedAt, ...row }) => row)).toEqual([
-      { ...stored(alpha, 1, alphaJd), expired: false },
+      {
+        company: alpha.company,
+        role: alpha.role,
+        link: alpha.link,
+        location: alpha.location,
+        jd: alphaJd,
+        expired: false,
+      },
     ]);
     expect(readNdjson(path.join(fresh, "data/batch/results.ndjson"))).toEqual([]);
   });
@@ -481,15 +531,28 @@ describe("batch recovery checkpoint", { timeout: 20_000 }, () => {
       "batches/done",
       "batches/quals",
     ]);
+    expect(readNdjson(path.join(jobsFailed, "data/jobs.ndjson"))).toEqual([]);
     expect(
-      readNdjson<Job>(path.join(jobsFailed, "data/jobs.ndjson")).map((job) => [
-        job.id,
-        job.link,
-        job.jd,
-      ])
+      readNdjson<Opportunity>(path.join(jobsFailed, "data/opportunities.ndjson")).map(
+        ({ postedAt: _postedAt, ...row }) => row
+      )
     ).toEqual([
-      [1, alpha.link, alphaJd],
-      [2, beta.link, betaStored],
+      {
+        company: alpha.company,
+        role: alpha.role,
+        link: alpha.link,
+        location: alpha.location,
+        jd: alphaJd,
+        expired: false,
+      },
+      {
+        company: beta.company,
+        role: beta.role,
+        link: beta.link,
+        location: beta.location,
+        jd: betaStored,
+        expired: false,
+      },
     ]);
 
     provider.getBatch.mockClear();
@@ -499,14 +562,12 @@ describe("batch recovery checkpoint", { timeout: 20_000 }, () => {
     const afterOpportunityFailure = await rerun(opportunitiesFailed);
     expect(afterOpportunityFailure.submitted).toBe(0);
     expect(provider.submitBatch).not.toHaveBeenCalled();
-    expect(
-      readNdjson<Job>(path.join(opportunitiesFailed, "data/jobs.ndjson")).map((job) => job.id)
-    ).toEqual([1, 2]);
+    expect(readNdjson(path.join(opportunitiesFailed, "data/jobs.ndjson"))).toEqual([]);
     expect(
       readNdjson<Opportunity>(path.join(opportunitiesFailed, "data/opportunities.ndjson")).map(
-        (row) => row.id
+        (row) => row.link
       )
-    ).toEqual([1, 2]);
+    ).toEqual([alpha.link, beta.link]);
   });
 
   it("restores the same ids when the result is still on disk or only the job line remains", async () => {
@@ -531,12 +592,21 @@ describe("batch recovery checkpoint", { timeout: 20_000 }, () => {
       const fresh = cloneFresh(repo.origin, repo.parent);
       await rerun(fresh);
 
-      expect(readNdjson<Job>(path.join(fresh, "data/jobs.ndjson"))).toEqual([
-        stored(alpha, 1, alphaJd),
-      ]);
+      expect(readNdjson(path.join(fresh, "data/jobs.ndjson"))).toEqual([]);
       expect(
-        readNdjson<Opportunity>(path.join(fresh, "data/opportunities.ndjson")).map((row) => row.id)
-      ).toEqual([1]);
+        readNdjson<Opportunity>(path.join(fresh, "data/opportunities.ndjson")).map(
+          ({ postedAt: _postedAt, ...row }) => row
+        )
+      ).toEqual([
+        {
+          company: alpha.company,
+          role: alpha.role,
+          link: alpha.link,
+          location: alpha.location,
+          jd: alphaJd,
+          expired: false,
+        },
+      ]);
       expect(readNdjson(path.join(fresh, "data/batch/results.ndjson"))).toEqual([]);
     }
 
@@ -581,8 +651,20 @@ describe("batch recovery checkpoint", { timeout: 20_000 }, () => {
       }),
     ]);
     await rerun(fresh);
-    expect(readNdjson<Job>(path.join(fresh, "data/jobs.ndjson"))).toEqual([
-      stored(alpha, 1, alphaJd),
+    expect(readNdjson(path.join(fresh, "data/jobs.ndjson"))).toEqual([]);
+    expect(
+      readNdjson<Opportunity>(path.join(fresh, "data/opportunities.ndjson")).map(
+        ({ postedAt: _postedAt, ...row }) => row
+      )
+    ).toEqual([
+      {
+        company: alpha.company,
+        role: alpha.role,
+        link: alpha.link,
+        location: alpha.location,
+        jd: alphaJd,
+        expired: false,
+      },
     ]);
   });
 
@@ -774,8 +856,8 @@ describe("batch recovery checkpoint", { timeout: 20_000 }, () => {
     expect(jobs.filter((job) => job.link.includes("/legacy/"))).toHaveLength(200);
     expect(jobs.filter((job) => job.link.includes("/history/"))).toHaveLength(50);
     expect(jobs.filter((job) => job.link === sentinel.link)).toHaveLength(1);
-    expect(jobs.filter((job) => job.link === alpha.link)).toHaveLength(1);
-    expect(jobs.filter((job) => job.link === gamma.link)).toHaveLength(1);
+    expect(jobs.filter((job) => job.link === alpha.link)).toHaveLength(0);
+    expect(jobs.filter((job) => job.link === gamma.link)).toHaveLength(0);
     expect(readNdjson(path.join(fresh, "data/batch/results.ndjson"))).toEqual([]);
     expect(
       readNdjson<Opportunity>(path.join(fresh, "data/opportunities.ndjson")).map((row) => row.link)
@@ -978,15 +1060,16 @@ describe("batch recovery checkpoint", { timeout: 20_000 }, () => {
     expect(readNdjson(path.join(repo.work, "data/batch/results.ndjson"))).toEqual([
       expect.objectContaining({
         key: getJobKey(india.link),
-        job: {
+        job: expect.objectContaining({
           company: india.company,
           role: india.role,
           link: india.link,
           location: india.location,
-        },
+        }),
         jd: indiaJd,
         attemptId: `recovered:${getJobKey(india.link)}`,
         cost: 0,
+        analyzedAt: expect.any(String),
       }),
     ]);
     expect(readNdjson(path.join(repo.work, "data/batch/queue.ndjson"))).toEqual([]);
@@ -1298,5 +1381,127 @@ describe("batch recovery checkpoint", { timeout: 20_000 }, () => {
     expect(plan.queue).toEqual([alpha]);
     expect(plan.inflight).toEqual([]);
     expect(plan.failures).toEqual([]);
+  });
+
+  it("replays a paid JD under its own work id", () => {
+    const paid = pending(alpha, jd("Austin, TX"), 0.01);
+    Object.assign(paid.job, { workId: "paid-round" });
+    const open = { ...alpha, workId: "new-round" };
+    const empty = {
+      jobs: [],
+      opportunities: [],
+      queue: [],
+      inflight: [],
+      results: [],
+      failures: [],
+    };
+    const plan = planBatchRecovery(empty, { ...empty, queue: [open], results: [paid] });
+
+    expect(plan.results).toEqual([paid]);
+    expect(plan.results[0]?.job.workId).toBe("paid-round");
+    expect(plan.queue).toEqual([open]);
+    expect(plan.results.some((result) => result.job.workId === "new-round")).toBe(false);
+  });
+
+  it("keeps a paid result when another round for the same key is inflight", () => {
+    const paid = pending(alpha, jd("Austin, TX"), 0.01);
+    Object.assign(paid.job, { workId: "paid-round" });
+    const open = { ...alpha, workId: "new-round" };
+    const empty = {
+      jobs: [],
+      opportunities: [],
+      queue: [],
+      inflight: [],
+      results: [],
+      failures: [],
+    };
+    const plan = planBatchRecovery(empty, {
+      ...empty,
+      inflight: [{ name: "batches/new", jobs: [open] }],
+      results: [paid],
+    });
+
+    expect(plan.results).toEqual([paid]);
+    expect(plan.results[0]?.job.workId).toBe("paid-round");
+    expect(plan.inflight).toEqual([{ name: "batches/new", jobs: [open] }]);
+
+    const cancelled = planBatchRecovery(
+      empty,
+      {
+        ...empty,
+        inflight: [{ name: "batches/new", jobs: [open] }],
+        results: [paid],
+      },
+      { workIds: ["paid-round"] }
+    );
+    expect(cancelled.results).toEqual([]);
+    expect(cancelled.inflight).toEqual([{ name: "batches/new", jobs: [open] }]);
+  });
+
+  it("does not label an older catalog JD with an inflight work id", () => {
+    const body = jd("Austin, TX");
+    const catalogJob = { ...alpha, jd: body, expired: false };
+    const open = { ...alpha, workId: "new-round" };
+    const empty = {
+      jobs: [],
+      opportunities: [],
+      queue: [],
+      inflight: [],
+      results: [],
+      failures: [],
+    };
+    const plan = planBatchRecovery(empty, {
+      ...empty,
+      jobs: [catalogJob],
+      opportunities: [{ ...alpha, expired: false, postedAt: "2026-11-01T00:00:00.000Z" }],
+      inflight: [{ name: "batches/new", jobs: [open] }],
+    });
+
+    expect(plan.results).toEqual([]);
+    expect(plan.inflight).toEqual([{ name: "batches/new", jobs: [open] }]);
+  });
+
+  it("does not finish a new work with an older catalog JD", () => {
+    const body = jd("Austin, TX");
+    const catalogJob = { ...alpha, jd: body, expired: false };
+    const open = { ...alpha, workId: "new-round" };
+    const empty = {
+      jobs: [],
+      opportunities: [],
+      queue: [],
+      inflight: [],
+      results: [],
+      failures: [],
+    };
+    const plan = planBatchRecovery(empty, {
+      ...empty,
+      jobs: [catalogJob],
+      opportunities: [{ ...alpha, expired: false, postedAt: "2026-11-01T00:00:00.000Z" }],
+      queue: [open],
+    });
+
+    expect(plan.results).toEqual([]);
+    expect(plan.queue).toEqual([open]);
+  });
+
+  it("keeps an existing cancellation file through the recovery commit", () => {
+    const repo = initRepo();
+    const cancelled = `${JSON.stringify({ workIds: ["round-1"], keys: [getJobKey(alpha.link)] }, null, 2)}\n`;
+    writeBatch(repo.work, {
+      "data/batch/queue.ndjson": ndjson([alpha]),
+      "data/batch/inflight.json": "[]\n",
+      "data/batch/results.ndjson": "",
+      "data/batch/failures.ndjson": "",
+      "data/jobs.ndjson": "",
+      "data/opportunities.ndjson": "",
+    });
+    commitAndPush(repo.work, "base");
+    writeBatch(repo.work, { "data/batch/cancelled.json": cancelled });
+
+    expect(recover(repo.work).status).toBe(0);
+    expect(readFileSync(path.join(repo.work, "data/batch/cancelled.json"), "utf8")).toBe(cancelled);
+    expect(git(repo.work, ["ls-files", "--", "data/batch/cancelled.json"])).toBe(
+      "data/batch/cancelled.json"
+    );
   });
 });

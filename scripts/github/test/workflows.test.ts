@@ -257,8 +257,22 @@ describe("publish routing", () => {
       board: true,
       notify: false,
     });
-    expect(routePush("edit opportunities", ["data/opportunities.ndjson"]).notify).toBe(false);
+    expect(routePush("edit opportunities", ["data/opportunities.ndjson"])).toEqual({
+      run: true,
+      board: true,
+      notify: true,
+    });
+    expect(routePush("edit opportunity archive", ["data/archive/opportunities-001.ndjson"])).toEqual({
+      run: true,
+      board: true,
+      notify: true,
+    });
     expect(routePush("edit archive", ["data/archive/opportunities-2026.ndjson"]).board).toBe(true);
+    expect(routePush("edit job archive", ["data/archive/jobs/jobs-002.ndjson"])).toEqual({
+      run: true,
+      board: true,
+      notify: true,
+    });
     expect(routePush("edit renderer", ["src/modules/board/render.ts"])).toEqual({
       run: true,
       board: true,

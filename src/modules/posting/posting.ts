@@ -20,9 +20,12 @@ export class Posting implements Job {
   link: string;
   location: string;
 
-  declare id?: number;
   declare country?: Job["country"];
   declare jd?: JD | null;
+  declare postedAt?: string;
+  declare expired?: boolean;
+  declare reopenedAt?: string;
+  declare stop?: Job["stop"];
 
   #dates: PostingDate[];
 
@@ -33,9 +36,12 @@ export class Posting implements Job {
     this.location = job.location;
     this.#dates = Array.isArray(dates) ? [...dates] : [dates];
 
-    if (job.id !== undefined) this.id = job.id;
     if (job.country !== undefined) this.country = job.country;
     if (job.jd !== undefined) this.jd = job.jd;
+    if (job.postedAt !== undefined) this.postedAt = job.postedAt;
+    if (job.expired !== undefined) this.expired = job.expired;
+    if (job.reopenedAt !== undefined) this.reopenedAt = job.reopenedAt;
+    if (job.stop !== undefined) this.stop = job.stop;
   }
 
   static from(job: Job, dates?: PostingDate | readonly PostingDate[]): Posting {
@@ -196,9 +202,12 @@ export class Posting implements Job {
       location: this.location,
     };
 
-    if (this.id !== undefined) job.id = this.id;
     if (this.country !== undefined) job.country = this.country;
     if (this.jd !== undefined) job.jd = this.jd;
+    if (this.postedAt !== undefined) job.postedAt = this.postedAt;
+    if (this.expired !== undefined) job.expired = this.expired;
+    if (this.reopenedAt !== undefined) job.reopenedAt = this.reopenedAt;
+    if (this.stop !== undefined) job.stop = this.stop;
 
     return job;
   }

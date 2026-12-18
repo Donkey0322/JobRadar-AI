@@ -51,6 +51,12 @@ vi.mock("@/store/paths", async () => {
     get JOB_PATH() {
       return nodePath.join(data(), "jobs.ndjson");
     },
+    get JOBS_JSON_PATH() {
+      return nodePath.join(data(), "jobs.json");
+    },
+    get JOB_CATALOG_ARCHIVE_PATH() {
+      return nodePath.join(data(), "archive", "jobs");
+    },
     get OPPORTUNITIES_PATH() {
       return nodePath.join(data(), "opportunities.ndjson");
     },
@@ -149,6 +155,15 @@ function jd(location: string): JD {
   };
 }
 
+function sameJob(job: Job) {
+  return expect.objectContaining({
+    company: job.company,
+    role: job.role,
+    link: job.link,
+    location: job.location,
+  });
+}
+
 function job(company: string, id: string): Job {
   return {
     company,
@@ -174,9 +189,8 @@ async function readNdjson<T>(file: string): Promise<T[]> {
   }
 }
 
-function storedJob(source: Job, id: number, location: string) {
+function storedJob(source: Job, location: string) {
   return {
-    id,
     company: source.company,
     role: source.role,
     link: source.link,
@@ -234,27 +248,23 @@ describe("batch rerun baseline", () => {
     expect(first).toMatchObject({ collected: 2, notified: 2, totalCost: 0.003, inflight: 0 });
     expect(await loadInflightBatches()).toEqual([]);
     expect(await loadBatchQueue()).toEqual([]);
-    expect(await readNdjson<Job>(JOB_PATH)).toEqual([
-      storedJob(alpha, 1, "Alpha HQ"),
-      storedJob(beta, 2, "Beta HQ"),
-    ]);
+    expect(await readNdjson<Job>(JOB_PATH)).toEqual([]);
     const opportunities = await readNdjson<Opportunity>(OPPORTUNITIES_PATH);
     expect(opportunities.map(({ postedAt: _postedAt, ...row }) => row)).toEqual([
-      { ...storedJob(alpha, 1, "Alpha HQ"), expired: false },
-      { ...storedJob(beta, 2, "Beta HQ"), expired: false },
+      { ...storedJob(alpha, "Alpha HQ"), expired: false },
+      { ...storedJob(beta, "Beta HQ"), expired: false },
     ]);
     expect(opportunities.map((row) => row.postedAt)).toEqual([
       expect.stringMatching(/^\d{4}-\d{2}-\d{2}T/),
       expect.stringMatching(/^\d{4}-\d{2}-\d{2}T/),
     ]);
 
-    const jobsAfterFirst = await fs.readFile(JOB_PATH, "utf-8");
     const opportunitiesAfterFirst = await fs.readFile(OPPORTUNITIES_PATH, "utf-8");
 
     const second = await processBatchQueue(0);
 
     expect(second).toMatchObject({ collected: 0, notified: 0, totalCost: 0, inflight: 0 });
-    expect(await fs.readFile(JOB_PATH, "utf-8")).toBe(jobsAfterFirst);
+    expect(await readNdjson<Job>(JOB_PATH)).toEqual([]);
     expect(await fs.readFile(OPPORTUNITIES_PATH, "utf-8")).toBe(opportunitiesAfterFirst);
     expect(await loadInflightBatches()).toEqual([]);
     expect(provider.generate).not.toHaveBeenCalled();
@@ -290,9 +300,9 @@ describe("batch rerun baseline", () => {
       await runBatch();
       await runBatch();
 
-      const jobsAfter = await fs.readFile(JOB_PATH, "utf-8");
+      const catalogAfter = await fs.readFile(OPPORTUNITIES_PATH, "utf-8");
       await runBatch();
-      expect(await fs.readFile(JOB_PATH, "utf-8")).toBe(jobsAfter);
+      expect(await fs.readFile(OPPORTUNITIES_PATH, "utf-8")).toBe(catalogAfter);
 
       const { markdown } = renderSummary({
         dir: summaryDir,
@@ -448,91 +458,78 @@ describe("batch rerun baseline", () => {
     ]);
   }
 
-  it("keeps the inflight file when jobs fail to store, then the rerun writes both datasets once", async () => {
+  it("keeps the inflight file when the catalog write fails, then the rerun writes it once", async () => {
     await saveDone([
       { key: getJobKey(alpha.link), result: JSON.stringify(jd("Alpha HQ")), cost: 0.001 },
       { key: getJobKey(beta.link), result: JSON.stringify(jd("Beta HQ")), cost: 0.002 },
     ]);
     const inflightBefore = await fs.readFile(BATCH_INFLIGHT_PATH, "utf-8");
-    const appendJobs = vi.spyOn(store.jobs, "append").mockImplementation(async () => {
-      throw new Error("injected interrupt before jobs are stored");
+    const appendCatalog = vi.spyOn(store.opportunities, "append").mockImplementation(async () => {
+      throw new Error("injected interrupt before the catalog is stored");
     });
 
-    await expect(processBatchQueue(0)).rejects.toThrow("injected interrupt before jobs are stored");
+    await expect(processBatchQueue(0)).rejects.toThrow("injected interrupt before the catalog is stored");
 
     expect(await fs.readFile(BATCH_INFLIGHT_PATH, "utf-8")).toBe(inflightBefore);
     expect(await loadInflightBatches()).toEqual([
-      expect.objectContaining({ name: "batches/done", jobs: [alpha, beta] }),
+      expect.objectContaining({ name: "batches/done", jobs: [sameJob(alpha), sameJob(beta)] }),
     ]);
     expect(await readNdjson<Job>(JOB_PATH)).toEqual([]);
     expect(await readNdjson<Opportunity>(OPPORTUNITIES_PATH)).toEqual([]);
-    appendJobs.mockRestore();
+    appendCatalog.mockRestore();
 
     const restart = await processBatchQueue(0);
 
     expect(restart).toMatchObject({ collected: 2, notified: 2, inflight: 0 });
-    expect(await readNdjson<Job>(JOB_PATH)).toEqual([
-      storedJob(alpha, 1, "Alpha HQ"),
-      storedJob(beta, 2, "Beta HQ"),
-    ]);
+    expect(await readNdjson<Job>(JOB_PATH)).toEqual([]);
     const opportunities = await readNdjson<Opportunity>(OPPORTUNITIES_PATH);
     expect(opportunities.map(({ postedAt: _postedAt, ...row }) => row)).toEqual([
-      { ...storedJob(alpha, 1, "Alpha HQ"), expired: false },
-      { ...storedJob(beta, 2, "Beta HQ"), expired: false },
+      { ...storedJob(alpha, "Alpha HQ"), expired: false },
+      { ...storedJob(beta, "Beta HQ"), expired: false },
     ]);
-    expect(new Set(opportunities.map((row) => row.id))).toEqual(new Set([1, 2]));
+    expect(opportunities.every((row) => !("id" in row))).toBe(true);
 
-    const jobsAfter = await fs.readFile(JOB_PATH, "utf-8");
     const opportunitiesAfter = await fs.readFile(OPPORTUNITIES_PATH, "utf-8");
     const again = await processBatchQueue(0);
 
     expect(again).toMatchObject({ collected: 0, notified: 0, inflight: 0 });
-    expect(await fs.readFile(JOB_PATH, "utf-8")).toBe(jobsAfter);
+    expect(await readNdjson<Job>(JOB_PATH)).toEqual([]);
     expect(await fs.readFile(OPPORTUNITIES_PATH, "utf-8")).toBe(opportunitiesAfter);
     expect(fetchMock).not.toHaveBeenCalled();
   });
 
-  it("keeps the inflight file when opportunities fail after jobs are stored, then the rerun fills only opportunities", async () => {
+  it("does not create the legacy jobs file when the only catalog write fails", async () => {
     await saveDone([
       { key: getJobKey(alpha.link), result: JSON.stringify(jd("Alpha HQ")), cost: 0.001 },
       { key: getJobKey(beta.link), result: JSON.stringify(jd("Beta HQ")), cost: 0.002 },
     ]);
     const inflightBefore = await fs.readFile(BATCH_INFLIGHT_PATH, "utf-8");
-    const appendOpportunities = vi
-      .spyOn(store.opportunities, "append")
-      .mockImplementation(async () => {
-        throw new Error("injected interrupt after jobs are stored");
-      });
+    const appendCatalog = vi.spyOn(store.opportunities, "append").mockImplementation(async () => {
+      throw new Error("injected interrupt before the catalog is stored");
+    });
 
-    await expect(processBatchQueue(0)).rejects.toThrow(
-      "injected interrupt after jobs are stored"
-    );
+    await expect(processBatchQueue(0)).rejects.toThrow("injected interrupt before the catalog is stored");
 
     expect(await fs.readFile(BATCH_INFLIGHT_PATH, "utf-8")).toBe(inflightBefore);
-    const jobsAfterFailure = await fs.readFile(JOB_PATH, "utf-8");
-    expect(await readNdjson<Job>(JOB_PATH)).toEqual([
-      storedJob(alpha, 1, "Alpha HQ"),
-      storedJob(beta, 2, "Beta HQ"),
-    ]);
+    await expect(fs.readFile(JOB_PATH, "utf-8")).rejects.toThrow(/ENOENT/);
     expect(await readNdjson<Opportunity>(OPPORTUNITIES_PATH)).toEqual([]);
-    appendOpportunities.mockRestore();
+    appendCatalog.mockRestore();
 
     const restart = await processBatchQueue(0);
 
     expect(restart).toMatchObject({ collected: 2, inflight: 0 });
-    expect(await fs.readFile(JOB_PATH, "utf-8")).toBe(jobsAfterFailure);
+    await expect(fs.readFile(JOB_PATH, "utf-8")).rejects.toThrow(/ENOENT/);
     const opportunities = await readNdjson<Opportunity>(OPPORTUNITIES_PATH);
     expect(opportunities.map(({ postedAt: _postedAt, ...row }) => row)).toEqual([
-      { ...storedJob(alpha, 1, "Alpha HQ"), expired: false },
-      { ...storedJob(beta, 2, "Beta HQ"), expired: false },
+      { ...storedJob(alpha, "Alpha HQ"), expired: false },
+      { ...storedJob(beta, "Beta HQ"), expired: false },
     ]);
-    expect(opportunities.map((row) => row.id)).toEqual([1, 2]);
 
     const opportunitiesAfter = await fs.readFile(OPPORTUNITIES_PATH, "utf-8");
     const again = await processBatchQueue(0);
 
     expect(again).toMatchObject({ collected: 0, notified: 0, inflight: 0 });
-    expect(await fs.readFile(JOB_PATH, "utf-8")).toBe(jobsAfterFailure);
+    await expect(fs.readFile(JOB_PATH, "utf-8")).rejects.toThrow(/ENOENT/);
     expect(await fs.readFile(OPPORTUNITIES_PATH, "utf-8")).toBe(opportunitiesAfter);
     expect(fetchMock).not.toHaveBeenCalled();
   });
@@ -564,7 +561,7 @@ describe("batch rerun baseline", () => {
     expect(collected.analyzed).toEqual([
       { job: alpha, jd: jd("Alpha first"), cost: 0.001 },
     ]);
-    expect(await loadBatchQueue()).toEqual([beta]);
+    expect(await loadBatchQueue()).toEqual([sameJob(beta)]);
     expect(logger.warn).toHaveBeenCalledWith(
       expect.objectContaining({
         key: getJobKey(alpha.link),
@@ -584,7 +581,7 @@ describe("batch rerun baseline", () => {
     const collected = await collectInflightBatches();
 
     expect(collected.analyzed).toEqual([{ job: beta, jd: jd("Beta keyed"), cost: 0.002 }]);
-    expect(await loadBatchQueue()).toEqual([alpha]);
+    expect(await loadBatchQueue()).toEqual([sameJob(alpha)]);
     expect(logger.warn).toHaveBeenCalledWith(
       expect.objectContaining({
         index: 1,
@@ -651,16 +648,16 @@ describe("batch rerun baseline", () => {
       return { name: "batches/quals" };
     });
 
-    const appendJobs = vi.spyOn(store.jobs, "append").mockImplementation(async () => {
-      throw new Error("injected interrupt before jobs are stored");
+    const appendCatalog = vi.spyOn(store.opportunities, "append").mockImplementation(async () => {
+      throw new Error("injected interrupt before the catalog is stored");
     });
 
-    await expect(processBatchQueue(0)).rejects.toThrow("injected interrupt before jobs are stored");
+    await expect(processBatchQueue(0)).rejects.toThrow("injected interrupt before the catalog is stored");
 
     expect(provider.submitBatch).toHaveBeenCalledTimes(1);
-    const afterJobsFailure = await loadInflightBatches();
-    expect(afterJobsFailure.map((batch) => batch.name)).toEqual(["batches/done", "batches/quals"]);
-    expect(afterJobsFailure[1]).toEqual(
+    const afterFailure = await loadInflightBatches();
+    expect(afterFailure.map((batch) => batch.name)).toEqual(["batches/done", "batches/quals"]);
+    expect(afterFailure[1]).toEqual(
       expect.objectContaining({
         name: "batches/quals",
         phase: "qualifications",
@@ -670,44 +667,18 @@ describe("batch rerun baseline", () => {
     expect(await readNdjson<Job>(JOB_PATH)).toEqual([]);
     expect(await readNdjson<Opportunity>(OPPORTUNITIES_PATH)).toEqual([]);
     expect(provider.batches.has("batches/quals")).toBe(true);
-    appendJobs.mockRestore();
-
-    const appendOpportunities = vi
-      .spyOn(store.opportunities, "append")
-      .mockImplementation(async () => {
-        throw new Error("injected interrupt after jobs are stored");
-      });
-
-    await expect(processBatchQueue(0)).rejects.toThrow("injected interrupt after jobs are stored");
-
-    expect(provider.submitBatch).toHaveBeenCalledTimes(1);
-    expect(await loadInflightBatches()).toEqual(afterJobsFailure);
-    const jobsAfterFailure = await fs.readFile(JOB_PATH, "utf-8");
-    expect(await readNdjson<Job>(JOB_PATH)).toEqual([
-      storedJob(alpha, 1, "Alpha HQ"),
-      {
-        id: 2,
-        company: beta.company,
-        role: beta.role,
-        link: beta.link,
-        location: beta.location,
-        jd: betaStored,
-      },
-    ]);
-    expect(await readNdjson<Opportunity>(OPPORTUNITIES_PATH)).toEqual([]);
-    appendOpportunities.mockRestore();
+    appendCatalog.mockRestore();
 
     const restart = await processBatchQueue(0);
 
     expect(provider.submitBatch).toHaveBeenCalledTimes(1);
     expect(restart).toMatchObject({ collected: 2, inflight: 0 });
-    expect(await fs.readFile(JOB_PATH, "utf-8")).toBe(jobsAfterFailure);
+    expect(await readNdjson<Job>(JOB_PATH)).toEqual([]);
     expect(await loadInflightBatches()).toEqual([]);
     const opportunities = await readNdjson<Opportunity>(OPPORTUNITIES_PATH);
     expect(opportunities.map(({ postedAt: _postedAt, ...row }) => row)).toEqual([
-      { ...storedJob(alpha, 1, "Alpha HQ"), expired: false },
+      { ...storedJob(alpha, "Alpha HQ"), expired: false },
       {
-        id: 2,
         company: beta.company,
         role: beta.role,
         link: beta.link,
@@ -716,13 +687,12 @@ describe("batch rerun baseline", () => {
         expired: false,
       },
     ]);
-    expect(opportunities.map((row) => row.id)).toEqual([1, 2]);
 
     const opportunitiesAfter = await fs.readFile(OPPORTUNITIES_PATH, "utf-8");
     const again = await processBatchQueue(0);
 
     expect(again).toMatchObject({ collected: 0, notified: 0, inflight: 0 });
-    expect(await fs.readFile(JOB_PATH, "utf-8")).toBe(jobsAfterFailure);
+    expect(await readNdjson<Job>(JOB_PATH)).toEqual([]);
     expect(await fs.readFile(OPPORTUNITIES_PATH, "utf-8")).toBe(opportunitiesAfter);
     expect(provider.submitBatch).toHaveBeenCalledTimes(1);
     expect(fetchMock).not.toHaveBeenCalled();
@@ -781,39 +751,28 @@ describe("batch rerun baseline", () => {
     });
     await saveInflightBatches([screenBatch, failedBatch, replacementBatch]);
     const inflightBefore = await fs.readFile(BATCH_INFLIGHT_PATH, "utf-8");
-    const appendJobs = vi.spyOn(store.jobs, "append").mockImplementation(async () => {
-      throw new Error("injected interrupt before jobs are stored");
+    const appendCatalog = vi.spyOn(store.opportunities, "append").mockImplementation(async () => {
+      throw new Error("injected interrupt before the catalog is stored");
     });
 
-    await expect(processBatchQueue(0)).rejects.toThrow("injected interrupt before jobs are stored");
+    await expect(processBatchQueue(0)).rejects.toThrow("injected interrupt before the catalog is stored");
 
     expect(provider.submitBatch).not.toHaveBeenCalled();
     expect(await fs.readFile(BATCH_INFLIGHT_PATH, "utf-8")).toBe(inflightBefore);
     expect(await loadInflightBatches()).toEqual([screenBatch, failedBatch, replacementBatch]);
     expect(await readNdjson<Job>(JOB_PATH)).toEqual([]);
     expect(await readNdjson<Opportunity>(OPPORTUNITIES_PATH)).toEqual([]);
-    appendJobs.mockRestore();
+    appendCatalog.mockRestore();
 
     const restart = await processBatchQueue(0);
 
     expect(provider.submitBatch).not.toHaveBeenCalled();
     expect(restart).toMatchObject({ collected: 2, inflight: 0 });
-    expect(await readNdjson<Job>(JOB_PATH)).toEqual([
-      storedJob(alpha, 1, "Alpha HQ"),
-      {
-        id: 2,
-        company: beta.company,
-        role: beta.role,
-        link: beta.link,
-        location: beta.location,
-        jd: betaStored,
-      },
-    ]);
+    expect(await readNdjson<Job>(JOB_PATH)).toEqual([]);
     const opportunities = await readNdjson<Opportunity>(OPPORTUNITIES_PATH);
     expect(opportunities.map(({ postedAt: _postedAt, ...row }) => row)).toEqual([
-      { ...storedJob(alpha, 1, "Alpha HQ"), expired: false },
+      { ...storedJob(alpha, "Alpha HQ"), expired: false },
       {
-        id: 2,
         company: beta.company,
         role: beta.role,
         link: beta.link,
@@ -822,15 +781,13 @@ describe("batch rerun baseline", () => {
         expired: false,
       },
     ]);
-    expect(new Set(opportunities.map((row) => row.id))).toEqual(new Set([1, 2]));
     expect(await loadInflightBatches()).toEqual([]);
 
-    const jobsAfter = await fs.readFile(JOB_PATH, "utf-8");
     const opportunitiesAfter = await fs.readFile(OPPORTUNITIES_PATH, "utf-8");
     const again = await processBatchQueue(0);
 
     expect(again).toMatchObject({ collected: 0, notified: 0, inflight: 0 });
-    expect(await fs.readFile(JOB_PATH, "utf-8")).toBe(jobsAfter);
+    expect(await readNdjson<Job>(JOB_PATH)).toEqual([]);
     expect(await fs.readFile(OPPORTUNITIES_PATH, "utf-8")).toBe(opportunitiesAfter);
     expect(provider.submitBatch).not.toHaveBeenCalled();
     expect(fetchMock).not.toHaveBeenCalled();
@@ -890,20 +847,10 @@ describe("batch rerun baseline", () => {
 
     expect(provider.submitBatch).toHaveBeenCalledTimes(1);
     expect(restart).toMatchObject({ collected: 1, inflight: 0 });
-    expect(await readNdjson<Job>(JOB_PATH)).toEqual([
-      {
-        id: 1,
-        company: beta.company,
-        role: beta.role,
-        link: beta.link,
-        location: beta.location,
-        jd: betaStored,
-      },
-    ]);
+    expect(await readNdjson<Job>(JOB_PATH)).toEqual([]);
     const opportunities = await readNdjson<Opportunity>(OPPORTUNITIES_PATH);
     expect(opportunities.map(({ postedAt: _postedAt, ...row }) => row)).toEqual([
       {
-        id: 1,
         company: beta.company,
         role: beta.role,
         link: beta.link,
@@ -1014,7 +961,7 @@ describe("batch retries of invalid AI results", () => {
   }
 
   const loadFailures = () => readNdjson<Record<string, unknown>>(BATCH_FAILURES_PATH);
-  const storedLinks = async () => (await readNdjson<Job>(JOB_PATH)).map((row) => row.link);
+  const storedLinks = async () => (await readNdjson<Opportunity>(OPPORTUNITIES_PATH)).map((row) => row.link);
 
   async function seedFailures(records: unknown[]) {
     await fs.mkdir(path.dirname(BATCH_FAILURES_PATH), { recursive: true });
@@ -1025,49 +972,23 @@ describe("batch retries of invalid AI results", () => {
     );
   }
 
-  /** Answers real-time calls in order per company, as a provider without a Batch API. */
-  function realtimeAnswers(answers: Record<string, string[]>, cost = 0.01) {
+  it("leaves queued jobs pending when the provider has no Batch API", async () => {
     provider.batchApi = false;
-    getRawJD.mockImplementation(async function (this: Posting) {
-      return { jd: `raw ${this.company}`, error: JD_FETCH_OK };
-    });
-    provider.generate.mockImplementation(async (prompt: string) => {
-      const company = Object.keys(answers).find((name) => prompt.includes(`raw ${name}`));
-      return { result: (company && answers[company]?.shift()) ?? null, cost };
-    });
-  }
+    await enqueueBatchJobs([alpha]);
 
-  const realtimeAttempt = (minute: number, cost: number, round = 0) => ({
-    ...attempt("", minute, cost, round),
-    id: expect.stringMatching(/^realtime:[0-9a-f-]{36}$/),
-  });
+    const result = await processBatchQueue(undefined, { wait: false });
 
-  it("reports a realtime fallback as analyzed now", async () => {
-    const summaryDir = path.join(paths.root, "summary-live");
-    const official = path.join(paths.root, "official-live.md");
-    await fs.writeFile(official, "OFFICIAL\n");
-    process.env.JOBRADAR_SUMMARY_DIR = summaryDir;
-    process.env.GITHUB_STEP_SUMMARY = official;
-
-    try {
-      realtimeAnswers({ Alpha: [validAlpha] });
-      await enqueueBatchJobs([alpha]);
-      await runBatch();
-
-      expect(provider.generate).toHaveBeenCalledTimes(1);
-      const live = renderSummary({
-        dir: summaryDir,
-        summaryPath: path.join(paths.root, "rendered-live.md"),
-      });
-      const liveHead = live.markdown.slice(0, live.markdown.indexOf("<details>"));
-      expect(liveHead).toContain("1 analyzed now");
-      expect(liveHead).toContain("0 collected");
-      expect(liveHead).toContain("0 replayed");
-      expect(await fs.readFile(official, "utf8")).toBe("OFFICIAL\n");
-    } finally {
-      delete process.env.JOBRADAR_SUMMARY_DIR;
-      delete process.env.GITHUB_STEP_SUMMARY;
-    }
+    expect(provider.generate).not.toHaveBeenCalled();
+    expect(provider.submitBatch).not.toHaveBeenCalled();
+    expect(result).toMatchObject({ submitted: 0, collected: 0, notified: 0, realtime: 0 });
+    expect(await loadBatchQueue()).toEqual([
+      expect.objectContaining({ link: alpha.link, workId: expect.any(String) }),
+    ]);
+    expect(await storedLinks()).toEqual([]);
+    expect(logger.warn).toHaveBeenCalledWith(
+      expect.objectContaining({ count: 1, reason: "batch-api-missing" }),
+      expect.stringContaining("no Batch API")
+    );
   });
 
   it("reports a saved-result replay without another AI call", async () => {
@@ -1076,20 +997,24 @@ describe("batch retries of invalid AI results", () => {
     await fs.writeFile(official, "OFFICIAL\n");
     process.env.JOBRADAR_SUMMARY_DIR = summaryDir;
     process.env.GITHUB_STEP_SUMMARY = official;
-    const appendOpportunities = vi.spyOn(store.opportunities, "append").mockImplementation(async () => {
-      throw new Error("injected interrupt after jobs are stored");
-    });
-
     try {
-      realtimeAnswers({ Alpha: [validAlpha, invalidAlpha] });
       await enqueueBatchJobs([alpha]);
-      await expect(runBatch()).rejects.toThrow("injected interrupt after jobs are stored");
-      appendOpportunities.mockRestore();
-      const calls = provider.generate.mock.calls.length;
+      await fs.mkdir(path.dirname(BATCH_RESULTS_PATH), { recursive: true });
+      await fs.writeFile(
+        BATCH_RESULTS_PATH,
+        `${JSON.stringify({
+          key: alphaKey,
+          job: alpha,
+          jd: jd("Alpha HQ"),
+          attemptId: "realtime:saved-alpha",
+          cost: 0.01,
+          analyzedAt: at(0),
+        })}\n`
+      );
 
       await runBatch();
 
-      expect(provider.generate).toHaveBeenCalledTimes(calls);
+      expect(provider.generate).not.toHaveBeenCalled();
       const replayed = renderSummary({
         dir: summaryDir,
         summaryPath: path.join(paths.root, "rendered-replay.md"),
@@ -1097,11 +1022,9 @@ describe("batch retries of invalid AI results", () => {
       const replayedHead = replayed.markdown.slice(0, replayed.markdown.indexOf("<details>"));
       expect(replayedHead).toContain("1 replayed");
       expect(replayedHead).not.toContain("1 analyzed now");
-      expect(replayedHead).toContain("reused 1 existing");
       expect(replayedHead).toContain("| Batch opportunities | 1 |");
       expect(await fs.readFile(official, "utf8")).toBe("OFFICIAL\n");
     } finally {
-      appendOpportunities.mockRestore();
       delete process.env.JOBRADAR_SUMMARY_DIR;
       delete process.env.GITHUB_STEP_SUMMARY;
     }
@@ -1145,7 +1068,7 @@ describe("batch retries of invalid AI results", () => {
 
     expect(first).toMatchObject({ collected: 1, totalCost: 0.002, inflight: 0 });
     expect(await loadInflightBatches()).toEqual([]);
-    expect(await loadBatchQueue()).toEqual([alpha]);
+    expect(await loadBatchQueue()).toEqual([sameJob(alpha)]);
     expect(await loadFailures()).toEqual([
       failure({
         attempts: [attempt("batches/done", 0, 0.001)],
@@ -1175,7 +1098,7 @@ describe("batch retries of invalid AI results", () => {
         lastFailedAt: at(1),
       }),
     ]);
-    expect(await loadBatchQueue()).toEqual([alpha]);
+    expect(await loadBatchQueue()).toEqual([sameJob(alpha)]);
 
     await submitAndCollect("batches/retry-2", invalidAlpha, 0.003, 2);
 
@@ -1218,7 +1141,7 @@ describe("batch retries of invalid AI results", () => {
     ]);
     expect(await loadBatchQueue()).toEqual([]);
     expect(await loadInflightBatches()).toEqual([
-      expect.objectContaining({ name: "batches/manual", jobs: [alpha] }),
+      expect.objectContaining({ name: "batches/manual", jobs: [sameJob(alpha)] }),
     ]);
 
     const collected = await processBatchQueue(0);
@@ -1232,12 +1155,12 @@ describe("batch retries of invalid AI results", () => {
   it("does not count an attempt or its cost twice when the same results are collected again", async () => {
     await saveFirstBatch();
     const inflightBefore = await loadInflightBatches();
-    const appendJobs = vi.spyOn(store.jobs, "append").mockImplementation(async () => {
-      throw new Error("injected interrupt before jobs are stored");
+    const appendCatalog = vi.spyOn(store.opportunities, "append").mockImplementation(async () => {
+      throw new Error("injected interrupt before the catalog is stored");
     });
 
-    await expect(processBatchQueue(0)).rejects.toThrow("injected interrupt before jobs are stored");
-    appendJobs.mockRestore();
+    await expect(processBatchQueue(0)).rejects.toThrow("injected interrupt before the catalog is stored");
+    appendCatalog.mockRestore();
 
     const recorded = [
       failure({ attempts: [attempt("batches/done", 0, 0.001)], cost: 0.001, lastFailedAt: at(0) }),
@@ -1250,13 +1173,13 @@ describe("batch retries of invalid AI results", () => {
 
     expect(restart).toMatchObject({ collected: 1, inflight: 0 });
     expect(await loadFailures()).toEqual(recorded);
-    expect(await loadBatchQueue()).toEqual([alpha]);
+    expect(await loadBatchQueue()).toEqual([sameJob(alpha)]);
 
     await saveInflightBatches(inflightBefore);
     await collectInflightBatches();
 
     expect(await loadFailures()).toEqual(recorded);
-    expect(await loadBatchQueue()).toEqual([alpha]);
+    expect(await loadBatchQueue()).toEqual([sameJob(alpha)]);
   });
 
   it("keeps the batch inflight when the failure record cannot be saved, then records it on rerun", async () => {
@@ -1278,7 +1201,7 @@ describe("batch retries of invalid AI results", () => {
     expect(await loadFailures()).toEqual(beforeCap);
     expect(await loadBatchQueue()).toEqual([]);
     expect(await loadInflightBatches()).toEqual([
-      expect.objectContaining({ name: "batches/retry-2", jobs: [alpha] }),
+      expect.objectContaining({ name: "batches/retry-2", jobs: [sameJob(alpha)] }),
     ]);
 
     await processBatchQueue(0);
@@ -1322,12 +1245,12 @@ describe("batch retries of invalid AI results", () => {
       { name: "batches/mixed", submittedAt: at(1), phase: "screen", jobs: [alpha, beta] },
     ]);
     vi.setSystemTime(new Date(at(2)));
-    const appendJobs = vi.spyOn(store.jobs, "append").mockImplementation(async () => {
-      throw new Error("injected interrupt before jobs are stored");
+    const appendCatalog = vi.spyOn(store.opportunities, "append").mockImplementation(async () => {
+      throw new Error("injected interrupt before the catalog is stored");
     });
 
-    await expect(processBatchQueue(0)).rejects.toThrow("injected interrupt before jobs are stored");
-    appendJobs.mockRestore();
+    await expect(processBatchQueue(0)).rejects.toThrow("injected interrupt before the catalog is stored");
+    appendCatalog.mockRestore();
 
     const firstRound = [
       attempt("batches/r0", 0, 0.001),
@@ -1343,7 +1266,7 @@ describe("batch retries of invalid AI results", () => {
       }),
     ]);
     expect(await loadInflightBatches()).toEqual([
-      expect.objectContaining({ name: "batches/mixed", jobs: [alpha, beta] }),
+      expect.objectContaining({ name: "batches/mixed", jobs: [sameJob(alpha), sameJob(beta)] }),
     ]);
 
     vi.setSystemTime(new Date(at(3)));
@@ -1361,7 +1284,7 @@ describe("batch retries of invalid AI results", () => {
     expect(await storedLinks()).toEqual([beta.link]);
     expect(await loadBatchQueue()).toEqual([]);
     expect(await loadInflightBatches()).toEqual([
-      expect.objectContaining({ name: "batches/manual-1", jobs: [alpha] }),
+      expect.objectContaining({ name: "batches/manual-1", jobs: [sameJob(alpha)] }),
     ]);
 
     vi.setSystemTime(new Date(at(4)));
@@ -1380,7 +1303,7 @@ describe("batch retries of invalid AI results", () => {
         manualRetries: 1,
       }),
     ]);
-    expect(await loadBatchQueue()).toEqual([alpha]);
+    expect(await loadBatchQueue()).toEqual([sameJob(alpha)]);
 
     await submitAndCollect("batches/manual-3", invalidAlpha, 0.004, 6);
 
@@ -1425,7 +1348,7 @@ describe("batch retries of invalid AI results", () => {
     saveFailures.mockRestore();
 
     expect(await loadFailures()).toEqual([setAside]);
-    expect(await loadBatchQueue()).toEqual([alpha]);
+    expect(await loadBatchQueue()).toEqual([sameJob(alpha)]);
 
     expect(await submitQueuedJobs()).toEqual({ submitted: 0, analyzed: [], failed: 0 });
     expect(provider.submitBatch).not.toHaveBeenCalled();
@@ -1438,7 +1361,7 @@ describe("batch retries of invalid AI results", () => {
 
     expect(await loadFailures()).toEqual([{ ...setAside, status: "retrying", manualRetries: 1 }]);
     expect(await loadInflightBatches()).toEqual([
-      expect.objectContaining({ name: "batches/manual", jobs: [alpha] }),
+      expect.objectContaining({ name: "batches/manual", jobs: [sameJob(alpha)] }),
     ]);
 
     await processBatchQueue(0);
@@ -1448,135 +1371,39 @@ describe("batch retries of invalid AI results", () => {
     expect(fetchMock).not.toHaveBeenCalled();
   });
 
-  it("retries invalid real-time answers without a Batch API, sets the job aside, and reruns it by hand", async () => {
-    realtimeAnswers({
-      Alpha: [invalidAlpha, invalidAlpha, invalidAlpha, validAlpha],
-      Beta: [JSON.stringify(jd("Beta HQ"))],
-    });
+  it("does not analyze queued jobs when the provider has no Batch API", async () => {
+    provider.batchApi = false;
     await enqueueBatchJobs([alpha, beta]);
 
-    const first = await processBatchQueue(undefined, { wait: false });
+    const result = await processBatchQueue(undefined, { wait: false });
 
-    // Beta's result keeps the submit loop going, so Alpha gets a second call in the same run.
-    expect(first).toMatchObject({ submitted: 0, notified: 1, totalCost: 0.01 });
-    expect(await storedLinks()).toEqual([beta.link]);
-    expect(await loadBatchQueue()).toEqual([alpha]);
-    expect(await loadFailures()).toEqual([
-      failure({
-        failure: { stage: "ai", reason: "invalid" },
-        attempts: [realtimeAttempt(0, 0.01), realtimeAttempt(0, 0.01)],
-        cost: 0.02,
-        lastFailedAt: at(0),
-      }),
-    ]);
-
-    vi.setSystemTime(new Date(at(1)));
-    await processBatchQueue(undefined, { wait: false });
-
-    const [setAside] = await loadFailures();
-    expect(setAside).toEqual(
-      failure({
-        status: "failed",
-        attempts: [realtimeAttempt(0, 0.01), realtimeAttempt(0, 0.01), realtimeAttempt(1, 0.01)],
-        cost: expect.closeTo(0.03),
-        lastFailedAt: at(1),
-      })
-    );
-    const ids = (setAside?.attempts as Array<{ id: string }>).map((item) => item.id);
-    expect(new Set(ids).size).toBe(3);
-    expect(await loadBatchQueue()).toEqual([]);
-    expect(provider.generate).toHaveBeenCalledTimes(4);
-
-    await processBatchQueue(undefined, { wait: false });
-
-    expect(provider.generate).toHaveBeenCalledTimes(4);
-
-    vi.setSystemTime(new Date(at(2)));
-    await runBatch({ retryFailed: true, submitOnly: true });
-
-    expect(provider.generate).toHaveBeenCalledTimes(5);
-    expect(await loadFailures()).toEqual([]);
-    expect(await loadBatchQueue()).toEqual([]);
-    expect(await storedLinks()).toEqual([beta.link, alpha.link]);
+    expect(provider.generate).not.toHaveBeenCalled();
     expect(provider.submitBatch).not.toHaveBeenCalled();
-    expect(fetchMock).not.toHaveBeenCalled();
-  });
-
-  it("keeps a real-time success queued and tracked until it is stored", async () => {
-    const tracked = failure({
-      attempts: [{ ...attempt("realtime:earlier", 0, 0.01) }],
-      cost: 0.01,
-      lastFailedAt: at(0),
-    });
-    await seedFailures([tracked]);
-    await enqueueBatchJobs([alpha]);
-    realtimeAnswers({ Alpha: [validAlpha, validAlpha] });
-    const appendJobs = vi.spyOn(store.jobs, "append").mockImplementation(async () => {
-      throw new Error("injected interrupt before jobs are stored");
-    });
-
-    await expect(processBatchQueue(undefined, { wait: false })).rejects.toThrow(
-      "injected interrupt before jobs are stored"
-    );
-    appendJobs.mockRestore();
-
-    expect(await loadBatchQueue()).toEqual([alpha]);
-    expect(await loadFailures()).toEqual([tracked]);
+    expect(result).toMatchObject({ submitted: 0, realtime: 0, notified: 0 });
+    expect((await loadBatchQueue()).map((job) => job.link).sort()).toEqual([alpha.link, beta.link].sort());
     expect(await storedLinks()).toEqual([]);
-
-    await processBatchQueue(undefined, { wait: false });
-
-    expect(await storedLinks()).toEqual([alpha.link]);
     expect(await loadFailures()).toEqual([]);
-    expect(await loadBatchQueue()).toEqual([]);
-  });
-
-  it("keeps a real-time job queued when its final failure cannot be saved", async () => {
-    const earlier = [attempt("realtime:a", 0, 0.01), attempt("realtime:b", 0, 0.01)];
-    const tracked = failure({
-      attempts: earlier,
-      cost: 0.02,
-      lastFailedAt: at(0),
-    });
-    await seedFailures([tracked]);
-    await enqueueBatchJobs([alpha]);
-    realtimeAnswers({ Alpha: [invalidAlpha, invalidAlpha] });
-    vi.setSystemTime(new Date(at(1)));
-    const saveFailures = vi
-      .spyOn(store.batchFailures, "save")
-      .mockRejectedValueOnce(new Error("injected interrupt while saving failures"));
-
-    await expect(processBatchQueue(undefined, { wait: false })).rejects.toThrow(
-      "injected interrupt while saving failures"
+    expect(logger.warn).toHaveBeenCalledWith(
+      expect.objectContaining({ reason: "batch-api-missing" }),
+      expect.stringContaining("no Batch API")
     );
-    saveFailures.mockRestore();
-
-    expect(await loadBatchQueue()).toEqual([alpha]);
-    expect(await loadFailures()).toEqual([tracked]);
-
-    await processBatchQueue(undefined, { wait: false });
-
-    expect(await loadFailures()).toEqual([
-      failure({
-        status: "failed",
-        attempts: [...earlier, realtimeAttempt(1, 0.01)],
-        cost: expect.closeTo(0.03),
-        lastFailedAt: at(1),
-      }),
-    ]);
-    expect(await loadBatchQueue()).toEqual([]);
   });
 
   describe("saved real-time results", () => {
     const loadResults = () => readNdjson<Record<string, unknown>>(BATCH_RESULTS_PATH);
-    const savedAlpha = (minute: number) => ({
+    const savedAlpha = {
       key: alphaKey,
       job: alpha,
       jd: jd("Alpha HQ"),
-      attemptId: expect.stringMatching(/^realtime:[0-9a-f-]{36}$/),
+      attemptId: "realtime:saved-alpha",
       cost: 0.01,
-      analyzedAt: at(minute),
-    });
+      analyzedAt: at(0),
+    };
+
+    async function seedSavedResult() {
+      await fs.mkdir(path.dirname(BATCH_RESULTS_PATH), { recursive: true });
+      await fs.writeFile(BATCH_RESULTS_PATH, `${JSON.stringify(savedAlpha)}\n`);
+    }
 
     /** Every data file with its content and modification time. */
     async function dataFiles() {
@@ -1595,11 +1422,12 @@ describe("batch retries of invalid AI results", () => {
     }
 
     async function expectStoredOnce() {
-      expect(await readNdjson<Job>(JOB_PATH)).toEqual([storedJob(alpha, 1, "Alpha HQ")]);
+      expect(await readNdjson<Job>(JOB_PATH)).toEqual([]);
       const opportunities = await readNdjson<Opportunity>(OPPORTUNITIES_PATH);
       expect(opportunities.map(({ postedAt: _postedAt, ...row }) => row)).toEqual([
-        { ...storedJob(alpha, 1, "Alpha HQ"), expired: false },
+        { ...storedJob(alpha, "Alpha HQ"), expired: false },
       ]);
+      expect(opportunities.every((row) => !("id" in row))).toBe(true);
       expect(await loadResults()).toEqual([]);
       expect(await loadFailures()).toEqual([]);
       expect(await loadBatchQueue()).toEqual([]);
@@ -1612,66 +1440,39 @@ describe("batch retries of invalid AI results", () => {
 
       const again = await processBatchQueue(undefined, { wait: false });
 
-      expect(again).toMatchObject({ notified: 0, totalCost: 0 });
+      expect(again).toMatchObject({ notified: 0, totalCost: 0, realtime: 0 });
       expect(await dataFiles()).toEqual(before);
       expect(provider.generate).toHaveBeenCalledTimes(calls);
       expect(getRawJD).toHaveBeenCalledTimes(fetches);
     }
 
-    it("stores the saved JD on rerun after jobs fail, even when the next AI answer is invalid", async () => {
+    it("stores a saved result after the catalog write fails, without calling the model", async () => {
       await enqueueBatchJobs([alpha]);
-      realtimeAnswers({ Alpha: [validAlpha, invalidAlpha] });
-      const appendJobs = vi.spyOn(store.jobs, "append").mockImplementation(async () => {
-        throw new Error("injected interrupt before jobs are stored");
+      await seedSavedResult();
+      const appendCatalog = vi.spyOn(store.opportunities, "append").mockImplementation(async () => {
+        throw new Error("injected interrupt before the catalog is stored");
       });
 
       await expect(processBatchQueue(undefined, { wait: false })).rejects.toThrow(
-        "injected interrupt before jobs are stored"
+        "injected interrupt before the catalog is stored"
       );
-      appendJobs.mockRestore();
+      appendCatalog.mockRestore();
 
-      expect(await loadResults()).toEqual([savedAlpha(0)]);
-      expect(await loadBatchQueue()).toEqual([alpha]);
+      expect(await loadResults()).toEqual([savedAlpha]);
+      expect(await loadBatchQueue()).toEqual([
+        expect.objectContaining({ link: alpha.link }),
+      ]);
       expect(await storedLinks()).toEqual([]);
 
-      vi.setSystemTime(new Date(at(1)));
       const rerun = await processBatchQueue(undefined, { wait: false });
 
-      expect(rerun).toMatchObject({ notified: 1, totalCost: 0.01 });
+      expect(rerun).toMatchObject({ notified: 1, totalCost: 0.01, replayed: 1, realtime: 0 });
       await expectStoredOnce();
-      expect(provider.generate).toHaveBeenCalledTimes(1);
-      expect(getRawJD).toHaveBeenCalledTimes(1);
+      expect(provider.generate).not.toHaveBeenCalled();
+      expect(getRawJD).not.toHaveBeenCalled();
 
       await expectQuietRerun();
       expect(fetchMock).not.toHaveBeenCalled();
-    });
-
-    it("fills opportunities with the same ID after they fail, without another AI call", async () => {
-      await enqueueBatchJobs([alpha]);
-      realtimeAnswers({ Alpha: [validAlpha, invalidAlpha] });
-      const appendOpportunities = vi
-        .spyOn(store.opportunities, "append")
-        .mockImplementation(async () => {
-          throw new Error("injected interrupt after jobs are stored");
-        });
-
-      await expect(processBatchQueue(undefined, { wait: false })).rejects.toThrow(
-        "injected interrupt after jobs are stored"
-      );
-      appendOpportunities.mockRestore();
-
-      const jobsAfterFailure = await fs.readFile(JOB_PATH, "utf-8");
-      expect(await readNdjson<Job>(JOB_PATH)).toEqual([storedJob(alpha, 1, "Alpha HQ")]);
-      expect(await readNdjson<Opportunity>(OPPORTUNITIES_PATH)).toEqual([]);
-      expect(await loadResults()).toEqual([savedAlpha(0)]);
-
-      await processBatchQueue(undefined, { wait: false });
-
-      expect(await fs.readFile(JOB_PATH, "utf-8")).toBe(jobsAfterFailure);
-      await expectStoredOnce();
-      expect(provider.generate).toHaveBeenCalledTimes(1);
-
-      await expectQuietRerun();
     });
 
     it.each([
@@ -1685,7 +1486,7 @@ describe("batch retries of invalid AI results", () => {
           failure({ attempts: [attempt("realtime:earlier", 0, 0.01)], cost: 0.01, lastFailedAt: at(0) }),
         ]);
         await enqueueBatchJobs([alpha]);
-        realtimeAnswers({ Alpha: [validAlpha, invalidAlpha] });
+        await seedSavedResult();
         const dataset = target() as { save(rows: Array<{ link?: string; key?: string }>): Promise<void> };
         const save = dataset.save.bind(dataset);
         const spy = vi.spyOn(dataset, "save").mockImplementation(async (rows) => {
@@ -1699,49 +1500,17 @@ describe("batch retries of invalid AI results", () => {
         );
         spy.mockRestore();
 
-        expect(await readNdjson<Job>(JOB_PATH)).toEqual([storedJob(alpha, 1, "Alpha HQ")]);
+        expect(await readNdjson<Job>(JOB_PATH)).toEqual([]);
         expect(await readNdjson<Opportunity>(OPPORTUNITIES_PATH)).toHaveLength(1);
-        expect(await loadResults()).toEqual([savedAlpha(0)]);
+        expect(await loadResults()).toEqual([savedAlpha]);
 
         await processBatchQueue(undefined, { wait: false });
 
         await expectStoredOnce();
-        expect(provider.generate).toHaveBeenCalledTimes(1);
+        expect(provider.generate).not.toHaveBeenCalled();
 
         await expectQuietRerun();
       }
     );
-
-    it("keeps the job queued and reports that the result was not saved when saving it fails", async () => {
-      vi.mocked(logger.error).mockClear();
-      await enqueueBatchJobs([alpha]);
-      realtimeAnswers({ Alpha: [validAlpha, validAlpha] });
-      const saveResults = vi
-        .spyOn(store.batchResults, "save")
-        .mockRejectedValueOnce(new Error("injected interrupt while saving the result"));
-
-      await expect(processBatchQueue(undefined, { wait: false })).rejects.toThrow(
-        "injected interrupt while saving the result"
-      );
-      saveResults.mockRestore();
-
-      expect(logger.error).toHaveBeenCalledWith(
-        expect.objectContaining({ url: alpha.link, cost: 0.01 }),
-        expect.stringContaining("Could not save the real-time result")
-      );
-      expect(await loadResults()).toEqual([]);
-      expect(await loadBatchQueue()).toEqual([alpha]);
-      expect(await storedLinks()).toEqual([]);
-
-      vi.setSystemTime(new Date(at(1)));
-      const rerun = await processBatchQueue(undefined, { wait: false });
-
-      // The unsaved answer is gone, so the rerun pays for a second AI call.
-      expect(provider.generate).toHaveBeenCalledTimes(2);
-      expect(rerun).toMatchObject({ notified: 1, totalCost: 0.01 });
-      await expectStoredOnce();
-
-      await expectQuietRerun();
-    });
   });
 });

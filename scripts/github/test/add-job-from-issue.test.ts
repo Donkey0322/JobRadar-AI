@@ -184,24 +184,19 @@ describe("add job from an issue", () => {
       expect(loggerMocks.error).not.toHaveBeenCalled();
       expect(enqueueBatchJobsMock).not.toHaveBeenCalled();
       expect(dataMocks.urls.save).toHaveBeenCalledWith(new Set());
-      expect(dataMocks.jobs.append).toHaveBeenCalledWith([]);
+      expect(dataMocks.jobs.append).not.toHaveBeenCalled();
       expect(buildCompanyListMock).not.toHaveBeenCalled();
       expect(exitSpy).not.toHaveBeenCalled();
     });
 
-    it("analyzes with the configured provider and model when AI is enabled", async () => {
+    it("records a non-candidate without calling AI or the batch queue when AI is enabled", async () => {
       await runIssue(ENABLED_CONFIG);
 
-      expect(fetchedUrls()).toEqual([JOB_URL]);
-      expect(ai.created.length).toBeGreaterThan(0);
-      expect(ai.created).toEqual(
-        ai.created.map(() => ({ provider: ENABLED_CONFIG.provider, apiKey: FAKE_API_KEY }))
-      );
-      expect(ai.generate).toHaveBeenCalled();
-      for (const call of ai.generate.mock.calls) {
-        expect(call[2]).toBe(ENABLED_CONFIG.model);
-      }
+      expect(fetchedUrls()).toEqual([]);
+      expect(ai.created).toEqual([]);
+      expect(ai.generate).not.toHaveBeenCalled();
       expect(enqueueBatchJobsMock).not.toHaveBeenCalled();
+      expect(dataMocks.jobs.append).not.toHaveBeenCalled();
       expect(dataMocks.urls.save).toHaveBeenCalledWith(new Set([JOB_URL]));
       expect(exitSpy).not.toHaveBeenCalled();
     });

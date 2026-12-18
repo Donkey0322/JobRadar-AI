@@ -122,6 +122,16 @@ const usaJd: JD = {
   season: "None",
 };
 
+function queuedLine(link: string): { workId?: string } {
+  const call = writeFileMock.mock.calls.find((args) => {
+    return String(args[0]).endsWith(`${path.sep}queue.ndjson`) && String(args[1]).includes(link);
+  });
+  const line = String(call?.[1] ?? "")
+    .split("\n")
+    .find((item) => item.includes(link));
+  return JSON.parse(line ?? "{}") as { workId?: string };
+}
+
 function makeJob(): Job {
   return {
     company: "Acme",
@@ -166,17 +176,15 @@ describe("batch-queue", () => {
 
     await enqueueBatchJobs([job, job]);
 
-    expect(writeFileMock).toHaveBeenCalledWith(
-      expect.stringContaining(`${path.sep}batch${path.sep}queue.ndjson`),
-      `${JSON.stringify({
-        company: job.company,
-        role: job.role,
-        link: job.link,
-        location: job.location,
-        country: "USA",
-      })}\n`,
-      "utf-8"
-    );
+    const stored = queuedLine(job.link);
+    expect(stored).toMatchObject({
+      company: job.company,
+      role: job.role,
+      link: job.link,
+      location: job.location,
+      country: "USA",
+    });
+    expect(stored.workId).toEqual(expect.any(String));
   });
 
   it("collects succeeded batch results and maps them back to jobs", async () => {
@@ -251,15 +259,13 @@ describe("batch-queue", () => {
 
     const { analyzed } = await collectInflightBatches();
 
-    expect(analyzeJDMock).toHaveBeenCalledTimes(1);
-    expect(analyzeJDMock).toHaveBeenCalledWith("raw jd", false, "Austin, TX");
-    expect(analyzed).toEqual([
-      expect.objectContaining({
-        job,
-        jd: usaJd,
-        cost: 0.021,
-      }),
-    ]);
+    expect(analyzeJDMock).not.toHaveBeenCalled();
+    expect(analyzed).toEqual([]);
+    expect(writeFileMock).toHaveBeenCalledWith(
+      expect.stringContaining(`${path.sep}batch${path.sep}queue.ndjson`),
+      expect.stringContaining(job.link),
+      "utf-8"
+    );
   });
 
   it("keeps the original batch cost when a spill retry returns nothing", async () => {
@@ -293,13 +299,13 @@ describe("batch-queue", () => {
 
     const { analyzed } = await collectInflightBatches();
 
-    expect(analyzeJDMock).toHaveBeenCalledTimes(1);
-    expect(analyzed).toEqual([
-      expect.objectContaining({
-        cost: 0.001,
-        jd: expect.objectContaining({ qualifications: ["Bachelor"] }),
-      }),
-    ]);
+    expect(analyzeJDMock).not.toHaveBeenCalled();
+    expect(analyzed).toEqual([]);
+    expect(writeFileMock).toHaveBeenCalledWith(
+      expect.stringContaining(`${path.sep}batch${path.sep}queue.ndjson`),
+      expect.stringContaining(job.link),
+      "utf-8"
+    );
   });
 
   it("does not retry a screening result that did not spill", async () => {
@@ -359,16 +365,13 @@ describe("batch-queue", () => {
 
     expect(analyzed).toEqual([]);
     expect(remaining).toEqual([]);
-    expect(writeFileMock).toHaveBeenCalledWith(
-      expect.stringContaining(`${path.sep}batch${path.sep}queue.ndjson`),
-      `${JSON.stringify({
-        company: job.company,
-        role: job.role,
-        link: job.link,
-        location: job.location,
-      })}\n`,
-      "utf-8"
-    );
+    expect(queuedLine(job.link)).toMatchObject({
+      company: job.company,
+      role: job.role,
+      link: job.link,
+      location: job.location,
+      workId: expect.any(String),
+    });
   });
 
   it("re-queues a job whose batch result breaks the JD rules and records the attempt", async () => {
@@ -424,11 +427,10 @@ describe("batch-queue", () => {
         manualRetries: 0,
       },
     ]);
-    expect(writeFileMock).toHaveBeenCalledWith(
-      expect.stringContaining(`${path.sep}batch${path.sep}queue.ndjson`),
-      `${JSON.stringify(job)}\n`,
-      "utf-8"
-    );
+    expect(queuedLine(job.link)).toMatchObject({
+      ...job,
+      workId: expect.any(String),
+    });
   });
 
   it("leaves the queue untouched when AI_MODE is DOWN", async () => {
@@ -498,27 +500,6 @@ describe("batch-queue", () => {
     );
   });
 
-  it("falls back to real-time analysis when the provider has no Batch API", async () => {
-    const job = makeJob();
-    readNdjsonFileIfExistsMock.mockResolvedValue([job]);
-    getRawJDMock.mockResolvedValue({ jd: "raw jd", error: JD_FETCH_OK });
-    getAIProviderMock.mockReturnValue({});
-    analyzeJDMock.mockResolvedValue({ result: JSON.stringify(usaJd), cost: 0.01 });
-
-    const result = await submitQueuedJobs();
-
-    expect(result.submitted).toBe(0);
-    expect(analyzeJDMock).toHaveBeenCalledWith("raw jd", true, "Austin, TX");
-    expect(result.analyzed).toEqual([
-      expect.objectContaining({
-        job,
-        jd: usaJd,
-        cost: 0.01,
-      }),
-    ]);
-    expect(getRawJDMock).toHaveBeenCalledTimes(1);
-  });
-
   it("keeps retryable JD fetch failures in the queue and drops the rest", async () => {
     const retryJob = makeJob();
     const dropJob = {
@@ -544,16 +525,25 @@ describe("batch-queue", () => {
     const result = await submitQueuedJobs();
 
     expect(result).toEqual({ submitted: 0, analyzed: [], failed: 1 });
-    expect(writeFileMock).toHaveBeenCalledWith(
-      expect.stringContaining(`${path.sep}batch${path.sep}queue.ndjson`),
-      `${JSON.stringify({
-        company: retryJob.company,
-        role: retryJob.role,
-        link: retryJob.link,
-        location: retryJob.location,
-      })}\n`,
-      "utf-8"
-    );
+    expect(queuedLine(retryJob.link)).toMatchObject({
+      company: retryJob.company,
+      role: retryJob.role,
+      link: retryJob.link,
+      location: retryJob.location,
+    });
+  });
+
+  it("keeps queued jobs pending when the provider has no Batch API", async () => {
+    const job = makeJob();
+    readNdjsonFileIfExistsMock.mockResolvedValue([job]);
+    getRawJDMock.mockResolvedValue({ jd: "raw jd", error: JD_FETCH_OK });
+    getAIProviderMock.mockReturnValue({});
+
+    const result = await submitQueuedJobs();
+
+    expect(result).toEqual({ submitted: 0, analyzed: [], failed: 0 });
+    expect(analyzeJDMock).not.toHaveBeenCalled();
+    expect(queuedLine(job.link)).toMatchObject({ link: job.link });
   });
 
   it("submits a qualification batch for screened jobs that will be notified", async () => {
@@ -708,12 +698,11 @@ describe("batch-queue", () => {
 
     const { analyzed } = await collectInflightBatches();
 
-    expect(analyzeQualificationsMock).toHaveBeenCalledTimes(1);
-    expect(analyzeQualificationsMock).toHaveBeenCalledWith("raw jd", false);
+    expect(analyzeQualificationsMock).not.toHaveBeenCalled();
     expect(analyzed).toEqual([
       expect.objectContaining({
-        cost: 0.025,
-        jd: expect.objectContaining({ qualifications: ["TypeScript"] }),
+        cost: 0.005,
+        jd: expect.objectContaining({ qualifications: null }),
       }),
     ]);
   });
@@ -759,11 +748,11 @@ describe("batch-queue", () => {
 
     const { analyzed } = await collectInflightBatches();
 
-    expect(analyzeQualificationsMock).toHaveBeenCalledTimes(1);
+    expect(analyzeQualificationsMock).not.toHaveBeenCalled();
     expect(analyzed).toEqual([
       expect.objectContaining({
-        cost: 0.025,
-        jd: screen,
+        cost: 0.005,
+        jd: expect.objectContaining({ qualifications: null }),
       }),
     ]);
   });
@@ -809,44 +798,26 @@ describe("batch-queue", () => {
 
     const { analyzed } = await collectInflightBatches();
 
-    expect(analyzeQualificationsMock).toHaveBeenCalledTimes(1);
-    expect(analyzeQualificationsMock).toHaveBeenCalledWith("raw jd", false);
+    expect(analyzeQualificationsMock).not.toHaveBeenCalled();
     expect(analyzed).toEqual([
       expect.objectContaining({
-        cost: 0.025,
-        jd: expect.objectContaining({ qualifications: ["TypeScript"] }),
+        cost: 0.005,
+        jd: expect.objectContaining({ qualifications: null }),
       }),
     ]);
   });
 
-  it("extracts qualifications in real time when the screened job will be notified", async () => {
+  it("does not extract qualifications in real time when the provider has no Batch API", async () => {
     const job = { ...makeJob(), role: "Junior Software Engineer" };
-    const screen: JD = {
-      citizenship: false,
-      sponsorship: true,
-      qualifications: null,
-      country: "USA",
-      location: "Austin, TX",
-      category: JobCategory.ENTRY_LEVEL,
-      season: "None",
-    };
     readNdjsonFileIfExistsMock.mockResolvedValue([job]);
     getRawJDMock.mockResolvedValue({ jd: "raw jd", error: JD_FETCH_OK });
     getAIProviderMock.mockReturnValue({});
-    analyzeJDMock.mockResolvedValue({ result: JSON.stringify(screen), cost: 0.01 });
-    analyzeQualificationsMock.mockResolvedValue({
-      result: JSON.stringify({ qualifications: ["TypeScript"] }),
-      cost: 0.02,
-    });
 
     const result = await submitQueuedJobs();
 
-    expect(analyzeQualificationsMock).toHaveBeenCalledWith("raw jd");
-    expect(result.analyzed).toEqual([
-      expect.objectContaining({
-        cost: 0.03,
-        jd: expect.objectContaining({ qualifications: ["TypeScript"] }),
-      }),
-    ]);
+    expect(analyzeJDMock).not.toHaveBeenCalled();
+    expect(analyzeQualificationsMock).not.toHaveBeenCalled();
+    expect(result).toEqual({ submitted: 0, analyzed: [], failed: 0 });
+    expect(queuedLine(job.link)).toMatchObject({ link: job.link });
   });
 });

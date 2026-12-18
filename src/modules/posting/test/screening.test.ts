@@ -205,23 +205,14 @@ describe("isTarget", () => {
 });
 
 describe("shouldBatchAnalyze", () => {
-  it("batches every target title when batch-only is enabled", () => {
-    expect(shouldBatchAnalyze("Software Engineer", true)).toBe(true);
-    expect(shouldBatchAnalyze("Software Engineer Intern", true)).toBe(
+  it("batches every notify candidate", () => {
+    expect(shouldBatchAnalyze("Software Engineer")).toBe(true);
+    expect(shouldBatchAnalyze("Software Engineer Intern")).toBe(
       isNotifyCandidate("Software Engineer Intern")
     );
-    expect(shouldBatchAnalyze("Junior Backend Engineer", true)).toBe(true);
-    expect(shouldBatchAnalyze("Software Engineer II", true)).toBe(false);
-    expect(shouldBatchAnalyze("Senior Software Engineer", true)).toBe(false);
-  });
-
-  it("batches only unspecified titles in hybrid mode", () => {
-    expect(shouldBatchAnalyze("Software Engineer", false)).toBe(true);
-    expect(shouldBatchAnalyze("Frontend Developer", false)).toBe(true);
-    expect(shouldBatchAnalyze("Software Engineer Intern", false)).toBe(false);
-    expect(shouldBatchAnalyze("Software Engineer II", false)).toBe(false);
-    expect(shouldBatchAnalyze("Senior Software Engineer", false)).toBe(false);
-    expect(shouldBatchAnalyze("Junior Backend Engineer", false)).toBe(false);
+    expect(shouldBatchAnalyze("Junior Backend Engineer")).toBe(true);
+    expect(shouldBatchAnalyze("Software Engineer II")).toBe(false);
+    expect(shouldBatchAnalyze("Senior Software Engineer")).toBe(false);
   });
 });
 

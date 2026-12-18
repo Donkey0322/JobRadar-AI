@@ -80,6 +80,12 @@ vi.mock("@/store/paths", async () => {
     get JOB_PATH() {
       return nodePath.join(data(), "jobs.ndjson");
     },
+    get JOBS_JSON_PATH() {
+      return nodePath.join(data(), "jobs.json");
+    },
+    get JOB_CATALOG_ARCHIVE_PATH() {
+      return nodePath.join(data(), "archive", "jobs");
+    },
     get OPPORTUNITIES_PATH() {
       return nodePath.join(data(), "opportunities.ndjson");
     },
@@ -180,7 +186,7 @@ describe("batch queue while AI is disabled", () => {
     }
   });
 
-  it("queues new batch jobs on ingest and keeps the queue for when AI is enabled again", async () => {
+  it("does not queue or write a catalog row while AI is disabled, and keeps the existing queue", async () => {
     expect(process.env.AI_MODE).toBeUndefined();
     expect(Posting.from(newJob).shouldBatchAnalyze()).toBe(true);
 
@@ -190,22 +196,21 @@ describe("batch queue while AI is disabled", () => {
     const keys = new Set<string>();
     const ingest = await processJobs({ jobs: [newJob], urls, keys, currentId: 0 });
 
-    expect(ingest).toMatchObject({ batched: 1, failed: 0, skipped: 0, count: 0 });
-    expect(urls).toEqual(new Set([newJob.link]));
-    expect(keys).toEqual(new Set([Posting.from(newJob).key()]));
-    expect(dataMocks.urls.save).toHaveBeenCalledWith(new Set([newJob.link]));
-    expect(dataMocks.opportunities.append).toHaveBeenCalledWith([
-      expect.objectContaining({ link: newJob.link }),
-    ]);
+    expect(ingest).toMatchObject({ batched: 0, failed: 0, skipped: 1, count: 0 });
+    expect(urls).toEqual(new Set());
+    expect(keys).toEqual(new Set());
+    expect(dataMocks.urls.save).toHaveBeenCalledWith(new Set());
+    expect(dataMocks.opportunities.append).not.toHaveBeenCalled();
+    expect(dataMocks.jobs.append).not.toHaveBeenCalled();
     expect(BATCH_QUEUE_PATH.startsWith(tmp.root)).toBe(true);
     expect(path.relative(process.cwd(), BATCH_QUEUE_PATH).startsWith("..")).toBe(true);
     expect(path.relative(process.cwd(), BATCH_INFLIGHT_PATH).startsWith("..")).toBe(true);
-    expect(await loadBatchQueue()).toEqual([queuedJob, newJob]);
+    expect(await loadBatchQueue()).toEqual([queuedJob]);
 
     const submit = await submitQueuedJobs();
 
     expect(submit).toEqual({ submitted: 0, analyzed: [], failed: 0 });
-    expect(await loadBatchQueue()).toEqual([queuedJob, newJob]);
+    expect(await loadBatchQueue()).toEqual([queuedJob]);
     expect(await loadInflightBatches()).toEqual([]);
     expect(ai.created).toEqual([]);
     expect(ai.generate).not.toHaveBeenCalled();

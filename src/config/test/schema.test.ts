@@ -140,7 +140,7 @@ describe("ConfigSchema", () => {
   it("should allow optional dashboard flags", () => {
     const result = ConfigSchema.safeParse(
       createValidConfig({
-        dashboard: { batchOnly: true, notify: false },
+        dashboard: { notify: false },
       })
     );
 

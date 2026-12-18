@@ -51,13 +51,18 @@ export interface BatchFailure {
   nextAttemptAt?: string;
 }
 
-export function toQueuedJob(job: Job): Job {
+export function toQueuedJob(job: Job & { workId?: string }): Job & { workId?: string } {
   return {
     company: job.company,
     role: job.role,
     link: job.link,
     location: job.location,
     ...(job.country ? { country: job.country } : {}),
+    ...(job.postedAt ? { postedAt: job.postedAt } : {}),
+    ...(job.expired !== undefined ? { expired: job.expired } : {}),
+    ...(job.reopenedAt ? { reopenedAt: job.reopenedAt } : {}),
+    ...(job.stop ? { stop: job.stop } : {}),
+    ...(job.workId ? { workId: job.workId } : {}),
   };
 }
 
@@ -153,6 +158,14 @@ export class BatchFailures {
     this.#records.set(current.key, next);
     this.#changed = true;
     return next;
+  }
+
+  /** Move the stored job onto a surviving alias without touching attempts or the round. */
+  relink(key: string, link: string) {
+    const current = this.#records.get(key);
+    if (!current || current.job.link === link) return;
+    this.#records.set(key, { ...current, job: { ...current.job, link } });
+    this.#changed = true;
   }
 
   clear(key: string) {

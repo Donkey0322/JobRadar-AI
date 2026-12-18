@@ -35,6 +35,12 @@ vi.mock("@/store/paths", async () => {
     get JOB_PATH() {
       return nodePath.join(data(), "jobs.ndjson");
     },
+    get JOBS_JSON_PATH() {
+      return nodePath.join(data(), "jobs.json");
+    },
+    get JOB_CATALOG_ARCHIVE_PATH() {
+      return nodePath.join(data(), "archive", "jobs");
+    },
     get OPPORTUNITIES_PATH() {
       return nodePath.join(data(), "opportunities.ndjson");
     },
@@ -295,10 +301,11 @@ describe("persistent JD fetch retries", () => {
     expect(await loadBatchQueue()).toEqual([]);
   });
 
-  it("counts a later AI failure against the attempts already used by fetches", async () => {
+  it("leaves a fetched job queued when the provider has no Batch API", async () => {
     const job = listing("508");
     await saveBatchQueue([job]);
     provider.batchApi = false;
+    const analyze = vi.spyOn(Posting.prototype, "analyze");
     fetchJD
       .mockResolvedValueOnce({
         jd: null,
@@ -309,25 +316,17 @@ describe("persistent JD fetch retries", () => {
         error: JD_FETCH_ERROR.fetch("timed out", "timeout"),
       })
       .mockResolvedValueOnce({ jd: "raw jd", error: JD_FETCH_OK });
-    vi.spyOn(Posting.prototype, "analyze").mockResolvedValue({
-      jd: null,
-      rawJD: "raw jd",
-      cost: 0.02,
-      error: JD_FETCH_OK,
-      failure: { stage: "ai", reason: "empty" },
-    });
 
     await submitQueuedJobs();
     await submitQueuedJobs();
     await submitQueuedJobs();
 
+    expect(analyze).not.toHaveBeenCalled();
     const record = (await failures()).get(job);
-    expect(record?.status).toBe("failed");
-    expect(record?.attempts.map((item) => item.failure.stage)).toEqual(["fetch", "fetch", "ai"]);
+    expect(record?.status).toBe("retrying");
+    expect(record?.attempts.map((item) => item.failure.stage)).toEqual(["fetch", "fetch"]);
+    expect((await loadBatchQueue()).map((item) => item.link)).toEqual([job.link]);
     expect(await opportunity(job.link)).toBeUndefined();
-    const calls = fetchJD.mock.calls.length;
-    await submitQueuedJobs();
-    expect(fetchJD).toHaveBeenCalledTimes(calls);
   });
 
   it("keeps retrying a 5xx after fetchPostingJD also fails to read the HTML page", async () => {

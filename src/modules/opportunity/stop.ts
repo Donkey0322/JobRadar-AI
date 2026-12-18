@@ -1,11 +1,9 @@
 import type { JDFetchStatus } from "@/modules/posting/jd";
-import type { Job, Opportunity, OpportunityStop } from "@/types";
+import type { Job, OpportunityStop } from "@/types";
 
 import { getJobKey } from "@/modules/ats/job-key";
 import { isExplicitJDRemoval, isTemporaryJDFetch } from "@/modules/posting/jd";
 import { opportunities } from "@/store/opportunities";
-import { ARCHIVE_PATH, OPPORTUNITIES_PATH } from "@/store/paths";
-import { loadNdjsonPartitions } from "@/utils/ndjson-archive";
 
 /** Stop record for a fetch that will not be tried again in this round. */
 export function terminalOpportunityStop(error: JDFetchStatus, at: string): OpportunityStop {
@@ -72,11 +70,7 @@ export function opportunityStopSaved(
  * An explicit 404 or 410 also marks the row expired. Other stops do not.
  */
 export async function saveOpportunityStop(job: Job, stop: OpportunityStop): Promise<void> {
-  const rows = await loadNdjsonPartitions<Opportunity>(
-    OPPORTUNITIES_PATH,
-    ARCHIVE_PATH,
-    "opportunities"
-  );
+  const rows = await opportunities.load();
   const key = getJobKey(job.link);
   let found = false;
   const next = rows.map((row) => {
@@ -99,8 +93,9 @@ export async function saveOpportunityStop(job: Job, stop: OpportunityStop): Prom
       link: job.link,
       location: job.location,
       ...(job.country ? { country: job.country } : {}),
-      postedAt: stop.at,
+      postedAt: job.postedAt ?? stop.at,
       expired: stop.reason === "gone",
+      jd: null,
       stop,
     });
   }

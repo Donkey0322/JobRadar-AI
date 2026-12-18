@@ -72,6 +72,7 @@ function job(
   fields: Pick<Opportunity, "company" | "role" | "link" | "postedAt" | "location"> & {
     expired?: boolean;
     jd?: JD | null;
+    reopenedAt?: string;
   }
 ): Opportunity {
   return {
@@ -98,6 +99,7 @@ const opportunities: Opportunity[] = [
     link: "https://careers.google.com/jobs/results/123",
     location: "Mountain View, CA",
     postedAt: "2026-03-01T18:00:00.000Z",
+    reopenedAt: "2026-03-01T18:00:00.000Z",
     jd: {
       citizenship: true,
       sponsorship: false,
@@ -114,6 +116,7 @@ const opportunities: Opportunity[] = [
     link: "https://example.com/jobs/helio",
     location: "New York, NY",
     postedAt: "2026-02-15T18:00:00.000Z",
+    reopenedAt: "2026-02-15T18:00:00.000Z",
     jd: {
       citizenship: null,
       sponsorship: null,

@@ -25,6 +25,12 @@ vi.mock("@/store/paths", async () => {
     get JOB_PATH() {
       return nodePath.join(data(), "jobs.ndjson");
     },
+    get JOBS_JSON_PATH() {
+      return nodePath.join(data(), "jobs.json");
+    },
+    get JOB_CATALOG_ARCHIVE_PATH() {
+      return nodePath.join(data(), "archive", "jobs");
+    },
     get OPPORTUNITIES_PATH() {
       return nodePath.join(data(), "opportunities.ndjson");
     },
@@ -61,7 +67,9 @@ vi.mock("@/utils/logger", () => ({
   logger: { error: vi.fn(), warn: vi.fn(), info: vi.fn() },
 }));
 
-import { batchInflight, batchQueue, companies, errorLog, jobs, opportunities, urls } from "@/store";
+import { formatCatalogJson } from "@/modules/catalog/files";
+import { batchInflight, batchQueue, companies, errorLog,jobs, opportunities, urls } from "@/store";
+import { writeMigratedCatalog } from "@/store/jobs";
 import {
   ARCHIVE_PATH,
   BATCH_INFLIGHT_PATH,
@@ -69,7 +77,9 @@ import {
   COMPANY_PATH,
   ERROR_LOG_PATH,
   JOB_ARCHIVE_CHUNK,
+  JOB_CATALOG_ARCHIVE_PATH,
   JOB_PATH,
+  JOBS_JSON_PATH,
   OPPORTUNITIES_PATH,
   URLS_PATH,
 } from "@/store/paths";
@@ -137,39 +147,46 @@ describe("store datasets", () => {
     expect(await readFile(URLS_PATH)).toEqual(first);
   });
 
-  it("round-trips jobs in file order and keeps append off an empty list", async () => {
+  it("keeps legacy writes off jobs.json until migration", async () => {
     const records = [job(1), job(2)];
     await jobs.replace(records);
-    const first = await readFile(JOB_PATH);
-    expect(first.toString()).toBe(ndjson(records));
-
-    await jobs.replace(await jobs.loadInFileOrder());
-    expect(await readFile(JOB_PATH)).toEqual(first);
-    expect(await jobs.load()).toEqual([...records].reverse());
+    await expect(readFile(JOBS_JSON_PATH)).rejects.toMatchObject({ code: "ENOENT" });
+    expect(await readFile(OPPORTUNITIES_PATH, "utf8")).toBe(ndjson(records));
+    expect(await jobs.load()).toEqual(records);
 
     await jobs.append([]);
-    expect(await readFile(JOB_PATH)).toEqual(first);
-
+    expect(await readFile(OPPORTUNITIES_PATH, "utf8")).toBe(ndjson(records));
     await jobs.append([job(3)]);
-    expect((await readFile(JOB_PATH)).toString()).toBe(
-      `${first.toString()}${JSON.stringify(job(3))}\n`
-    );
+    expect(await jobs.load()).toEqual([...records, job(3)]);
   });
 
-  it("rotates a full job chunk into the archive and round-trips those bytes", async () => {
+  it("round-trips the migrated catalog, including an archived chunk", async () => {
     const records = Array.from({ length: JOB_ARCHIVE_CHUNK + 1 }, (_, index) => job(index));
-    await jobs.append(records);
+    await writeMigratedCatalog(records);
 
-    const archived = await readFile(path.join(ARCHIVE_PATH, "jobs-001.ndjson"));
-    const hot = await readFile(JOB_PATH);
+    const archived = await readFile(path.join(JOB_CATALOG_ARCHIVE_PATH, "jobs-001.ndjson"));
+    const hot = await readFile(JOBS_JSON_PATH);
     expect(archived.toString()).toBe(ndjson(records.slice(0, JOB_ARCHIVE_CHUNK)));
-    expect(hot.toString()).toBe(ndjson(records.slice(JOB_ARCHIVE_CHUNK)));
+    expect(hot.toString()).toBe(await formatCatalogJson(records.slice(JOB_ARCHIVE_CHUNK)));
 
     const loaded = await jobs.loadInFileOrder();
-    await jobs.replace(loaded);
-    expect(await readFile(path.join(ARCHIVE_PATH, "jobs-001.ndjson"))).toEqual(archived);
-    expect(await readFile(JOB_PATH)).toEqual(hot);
     expect(loaded).toEqual(records);
+    await jobs.replace(loaded);
+    expect(await readFile(path.join(JOB_CATALOG_ARCHIVE_PATH, "jobs-001.ndjson"))).toEqual(archived);
+    expect(await readFile(JOBS_JSON_PATH)).toEqual(hot);
+  });
+
+  it("writes an empty catalog only when the new format is already active", async () => {
+    await jobs.append([]);
+    await expect(readFile(JOBS_JSON_PATH)).rejects.toMatchObject({ code: "ENOENT" });
+    await expect(readFile(JOB_PATH)).rejects.toMatchObject({ code: "ENOENT" });
+
+    await jobs.replace([]);
+    expect(await readFile(OPPORTUNITIES_PATH, "utf8")).toBe("");
+    await expect(readFile(JOBS_JSON_PATH)).rejects.toMatchObject({ code: "ENOENT" });
+
+    await writeMigratedCatalog([]);
+    expect(await readFile(JOBS_JSON_PATH, "utf8")).toBe("[]\n");
   });
 
   it("round-trips opportunities and leaves the file untouched on an empty append", async () => {
@@ -191,14 +208,6 @@ describe("store datasets", () => {
     await expect(rm(path.join(ARCHIVE_PATH, "opportunities-001.ndjson"))).rejects.toMatchObject({
       code: "ENOENT",
     });
-  });
-
-  it("writes an empty job file on replace and skips creating one on append", async () => {
-    await jobs.append([]);
-    await expect(readFile(JOB_PATH)).rejects.toMatchObject({ code: "ENOENT" });
-
-    await jobs.replace([]);
-    expect(await readFile(JOB_PATH, "utf8")).toBe("");
   });
 
   it("round-trips companies", async () => {

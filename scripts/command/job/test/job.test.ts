@@ -61,6 +61,14 @@ vi.mock("@/store", () => ({
   },
 }));
 
+vi.mock("@/modules/posting/batch/cancel", () => ({
+  cancelBatchWork: vi.fn(async () => undefined),
+}));
+
+vi.mock("@/modules/posting/batch/retarget", () => ({
+  retargetOpenBatchWork: vi.fn(async () => undefined),
+}));
+
 vi.mock("@/utils/logger", () => ({
   logger: {
     info: vi.fn(),
