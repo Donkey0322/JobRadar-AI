@@ -795,7 +795,7 @@ Each category page shows up to 300 of the latest opportunities.
     <span style="color:#374151;">
       📦 Generated from <code>jobs.json</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-19T05:11:14.033Z</code>
+      🕒 Last updated <code>2026-12-19T18:09:16.116Z</code>
     </span>
   </p>
 </div>
