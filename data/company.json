@@ -4854,7 +4854,12 @@
       "https://amazon.jobs/en/jobs/10627782",
       "https://amazon.jobs/en/jobs/10627787",
       "https://amazon.jobs/en/jobs/10628095",
+      "https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program",
       "https://amazon.jobs/en/jobs/10628407",
+      "https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program",
       "https://amazon.jobs/en/jobs/10628748",
       "https://amazon.jobs/en/jobs/10628771",
       "https://amazon.jobs/en/jobs/10628777",
@@ -4868,6 +4873,9 @@
       "https://amazon.jobs/en/jobs/10628915",
       "https://amazon.jobs/en/jobs/10628978",
       "https://amazon.jobs/en/jobs/10629030",
+      "https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program",
       "https://amazon.jobs/en/jobs/10630095",
       "https://amazon.jobs/en/jobs/10630181",
       "https://amazon.jobs/en/jobs/10630397",
@@ -8058,6 +8066,7 @@
       "https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6/apply",
       "https://apply.workable.com/digital-control/j/AB9A181560",
       "https://apply.workable.com/digital-control/j/AB9A181560/apply",
+      "https://apply.workable.com/evolv-technology/j/164E81E772/apply",
       "https://apply.workable.com/falcomm/j/41F139E6F7/apply",
       "https://apply.workable.com/falcomm/j/64D0E86EFE",
       "https://apply.workable.com/falcomm/j/64D0E86EFE/apply",
@@ -20208,6 +20217,7 @@
       "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Lysaker-Norway/Software-Engineer_2027413",
       "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Milpitas-California-US/Sr-Software-Engineer--Routing-Platform---Infrastructure_2022971-1",
       "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Embedded-Systems-I--Full-Time----United-States_2024231-1",
+      "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924",
       "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Technical-Leader---Network-Data-Plane---Hypershield_2025874",
       "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Stockholm-Sweden/Software-Engineer_2020686",
       "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Stockholm-Sweden/Software-Engineering-Technical-Leader_2018789",
@@ -30408,7 +30418,8 @@
       "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261431",
       "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261442",
       "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488",
-      "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496"
+      "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496",
+      "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498"
     ]
   },
   {
@@ -32143,6 +32154,16 @@
       "https://careers.heb.com/jobs/250764?icims=1",
       "https://careers.heb.com/jobs/254068?icims=1",
       "https://careers.heb.com/jobs/254785?icims=1"
+    ]
+  },
+  {
+    "name": "hedge",
+    "ats": "ashby",
+    "identifier": "hedge",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/hedge",
+    "urls": [
+      "https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc"
     ]
   },
   {
@@ -35327,6 +35348,7 @@
     "domain": "https://jackhenry.avature.net",
     "page": "",
     "urls": [
+      "https://jackhenry.avature.net/careers/JobDetail/17462",
       "https://jackhenry.avature.net/careers/JobDetail/17794"
     ]
   },
@@ -44448,6 +44470,16 @@
       "https://jobs.smartrecruiters.com/Mirantis/744000162118988",
       "https://jobs.smartrecruiters.com/Mirantis/744000162186029",
       "https://jobs.smartrecruiters.com/Mirantis/744000165107709"
+    ]
+  },
+  {
+    "name": "mirego",
+    "ats": "lever",
+    "identifier": "mirego",
+    "domain": "https://jobs.lever.co",
+    "page": "https://api.lever.co/v0/postings/mirego?mode=json",
+    "urls": [
+      "https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply"
     ]
   },
   {
@@ -60778,6 +60810,7 @@
       "https://www.tesla.com/careers/search/job/283274",
       "https://www.tesla.com/careers/search/job/283950",
       "https://www.tesla.com/careers/search/job/283994",
+      "https://www.tesla.com/careers/search/job/283995",
       "https://www.tesla.com/careers/search/job/283996",
       "https://www.tesla.com/careers/search/job/284003",
       "https://www.tesla.com/careers/search/job/284004",
@@ -60813,11 +60846,14 @@
       "https://www.tesla.com/careers/search/job/291706",
       "https://www.tesla.com/careers/search/job/291767",
       "https://www.tesla.com/careers/search/job/291830",
+      "https://www.tesla.com/careers/search/job/292366",
       "https://www.tesla.com/careers/search/job/293013",
       "https://www.tesla.com/careers/search/job/293227",
       "https://www.tesla.com/careers/search/job/293239",
       "https://www.tesla.com/careers/search/job/293242",
-      "https://www.tesla.com/careers/search/job/293401"
+      "https://www.tesla.com/careers/search/job/293388",
+      "https://www.tesla.com/careers/search/job/293401",
+      "https://www.tesla.com/careers/search/job/293427"
     ]
   },
   {
@@ -63260,6 +63296,16 @@
       "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---OR-Lake-Oswego/Software-Engineer_R57827",
       "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---OR-Lake-Oswego/Software-Engineering-Management_R57766",
       "https://trimble.wd1.myworkdayjobs.com/trimblecareers/job/US---Remote-CO/AI-Security-Engineer_R57475"
+    ]
+  },
+  {
+    "name": "TriNet",
+    "ats": "oraclecloud",
+    "identifier": "fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com",
+    "domain": "https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job",
+    "page": "https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547"
     ]
   },
   {
