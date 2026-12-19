@@ -1,107 +1,112 @@
 [
   {
-    "name": "batches/jzshpj1s29nvh9jibtgsq3nrm1bzfevbf31p",
-    "submittedAt": "2026-12-18T23:44:52.269Z",
+    "name": "batches/ea70p4szkliej314e00q51e7pdopxjcbvzyb",
+    "submittedAt": "2026-12-19T01:41:37.978Z",
     "phase": "screen",
     "jobs": [
       {
         "company": "Amazon",
-        "role": "Software Development Engineer, CLOS Fabric Engineering",
-        "link": "https://amazon.jobs/en/jobs/10633790",
-        "location": "US, CA, Santa Clara",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.258Z",
-        "workId": "cdfc5240-3240-4316-9a91-f579995fc471"
+        "role": "Junior Software Development Engineer Intern, Junior Developer Program",
+        "link": "https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program",
+        "location": "Arlington, VA</br>Herndon, VA",
+        "postedAt": "2026-12-19T01:39:43.559Z",
+        "workId": "1a3fc765-a8fd-45eb-b90f-8e823682beb6"
       },
       {
         "company": "Amazon",
-        "role": "Robotics Data Engineer, Frontier AI & Robotics (FAR)",
-        "link": "https://amazon.jobs/en/jobs/10632154",
-        "location": "US, CA, San Francisco",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.258Z",
-        "workId": "39778c88-0b22-49c4-bc57-5238c19c908c"
+        "role": "Junior Software Development Engineer Intern, Junior Developer Program",
+        "link": "https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program",
+        "location": "Sunnyvale, CA",
+        "postedAt": "2026-12-19T01:39:43.559Z",
+        "workId": "17d64128-3942-4b2d-9860-aefdb87d435b"
       },
       {
         "company": "Amazon",
-        "role": "Software Dev Engineer, Product Knowledge Store",
-        "link": "https://amazon.jobs/en/jobs/10633785",
-        "location": "US, WA, Seattle",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.258Z",
-        "workId": "215f7c3b-5517-40fc-bbf0-cd3118660664"
+        "role": "Junior Software Development Engineer Intern, Junior Developer Program",
+        "link": "https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program",
+        "location": "Seattle, WA</br>Bellevue, WA",
+        "postedAt": "2026-12-19T01:39:43.559Z",
+        "workId": "8698ffa9-cec3-485f-ae9d-bb8daf838d5f"
       },
       {
         "company": "Amazon",
-        "role": "Software Engineer I, Product Engineering - Discovery & Recommendations",
-        "link": "https://amazon.jobs/en/jobs/10633738",
-        "location": "US, CA, San Francisco",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.258Z",
-        "workId": "02246b34-010f-4793-b8d5-cbefcc800f24"
+        "role": "Junior Software Development Engineer Intern",
+        "link": "https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program",
+        "location": "Tempe, AZ",
+        "postedAt": "2026-12-19T01:39:43.559Z",
+        "workId": "a5fbe366-0136-4f83-b5fe-fcc2228096a5"
       },
       {
         "company": "Amazon",
-        "role": "Software Development Engineer - Apache Flink Engineer, Amazon Managed Service for Apache Flink",
-        "link": "https://amazon.jobs/en/jobs/10633727",
-        "location": "US, WA, Seattle",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.258Z",
-        "workId": "1057515d-8fb1-4ea1-8f28-b66fe4b8319a"
+        "role": "Junior Software Development Engineer Intern, Junior Developer Program",
+        "link": "https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program",
+        "location": "Austin, TX",
+        "postedAt": "2026-12-19T01:39:43.559Z",
+        "workId": "a55eb40b-66b5-4c6b-a01d-91f85ba532a5"
       },
       {
         "company": "Amazon",
-        "role": "Data Engineer I, Veritas, Security Tools Foundation",
-        "link": "https://amazon.jobs/en/jobs/10632128",
-        "location": "US, WA, Seattle",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.258Z",
-        "workId": "dfbff61a-83a1-46bf-a1e9-f1461f3179e8"
+        "role": "Junior Software Development Engineer Intern",
+        "link": "https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program",
+        "location": "San Luis Obispo, CA",
+        "postedAt": "2026-12-19T01:39:43.559Z",
+        "workId": "5891bc1f-67d5-4b52-8c56-dac420105774"
       },
       {
         "company": "Amazon",
-        "role": "Data Engineer, Secure Third-Party Tools",
-        "link": "https://amazon.jobs/en/jobs/10631461",
-        "location": "US, WA, Seattle",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.258Z",
-        "workId": "095a751f-7c4a-4c3c-b8d4-a5293fe1a562"
+        "role": "Junior Software Development Engineer Intern, Junior Developer Program",
+        "link": "https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program",
+        "location": "New York, NY",
+        "postedAt": "2026-12-19T01:39:43.559Z",
+        "workId": "1d72c386-911d-4f56-bf86-88168e1ce512"
       },
       {
         "company": "Amazon",
-        "role": "Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)",
-        "link": "https://amazon.jobs/en/jobs/10633721",
-        "location": "US, TX, Austin",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.258Z",
-        "workId": "48252e9a-cccf-4250-9076-04170efd075b"
+        "role": "Junior Software Development Engineer Intern, Junior Developer Program",
+        "link": "https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program",
+        "location": "Santa Cruz, CA",
+        "postedAt": "2026-12-19T01:39:43.559Z",
+        "workId": "7b6b41ef-2a35-4df5-8f2e-56933a23c249"
       },
       {
-        "company": "Amazon",
-        "role": "Applied Scientist- Robotics/AI Motor, Fauna",
-        "link": "https://amazon.jobs/en/jobs/10632618",
-        "location": "US, NY, New York",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.258Z",
-        "workId": "01d817f2-b298-440e-90ba-9706461fa3b1"
+        "company": "TriNet",
+        "role": "Associate Front-End Developer",
+        "link": "https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547",
+        "location": "Remote</br>Atlanta, GA",
+        "postedAt": "2026-12-19T01:39:43.559Z",
+        "workId": "11d1d928-b9bd-4611-9624-4a1da8dc0979"
       },
       {
-        "company": "Amazon",
-        "role": "Sr Software Engineer- Simulation, Fauna",
-        "link": "https://amazon.jobs/en/jobs/10632619",
-        "location": "US, NY, New York",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.258Z",
-        "workId": "a9c8d0b4-b33d-47bc-a8fb-398675e9ec12"
+        "company": "Hedge Specialty",
+        "role": "New Grad: Software Engineer",
+        "link": "https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc",
+        "location": "San Francisco, CA",
+        "postedAt": "2026-12-19T01:39:43.559Z",
+        "workId": "5fef8e49-e930-4f76-b4eb-798b3f1b2168"
       },
       {
-        "company": "Amazon",
-        "role": "Sr Software Engineer- Simulation, Fauna",
-        "link": "https://amazon.jobs/en/jobs/10632620",
-        "location": "US, NY, New York",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.258Z",
-        "workId": "5d8163a5-de79-40b8-ae6b-323670b98cee"
+        "company": "Mirego",
+        "role": "Software Developer Intern",
+        "link": "https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply",
+        "location": "Montreal, QC, CanadaQuébec City, QC, Canada",
+        "postedAt": "2026-12-19T01:39:43.560Z",
+        "workId": "04289c08-9c2b-4611-bd8a-3220e2d9a143"
+      },
+      {
+        "company": "GM Financial",
+        "role": "Software Development Engineer 1 - Multiple Teams",
+        "link": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498",
+        "location": "Irving, TX",
+        "postedAt": "2026-12-19T01:39:43.560Z",
+        "workId": "bd631279-6755-455d-af6c-1f50bd38c504"
+      },
+      {
+        "company": "Jack Henry",
+        "role": "Software Engineer Early Career",
+        "link": "https://jackhenry.avature.net/careers/JobDetail/17462",
+        "location": "Monett, MOSpringfield, MO",
+        "postedAt": "2026-12-19T01:39:43.560Z",
+        "workId": "8554d48e-86f2-47b7-83ee-7a9da9ead11e"
       },
       {
         "company": "Amazon",
@@ -114,246 +119,12 @@
       },
       {
         "company": "Amazon",
-        "role": "Jr. Software Development Engineer - Portland, OR, Jr. Developer Program",
-        "link": "https://amazon.jobs/en/jobs/10633691",
-        "location": "US, OR, Portland",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.258Z",
-        "workId": "197f6efc-d9e6-4010-97cc-aec9e704d2ce"
-      },
-      {
-        "company": "Amazon",
         "role": "Jr. Software Development Engineer - Detroit, MI, Jr. Developer Program",
         "link": "https://amazon.jobs/en/jobs/10633686",
         "location": "US, MI, Detroit",
         "country": "USA",
         "postedAt": "2026-12-18T23:43:05.258Z",
         "workId": "2da85896-2ea9-4c07-acf6-dab87ebb4a82"
-      },
-      {
-        "company": "Amazon",
-        "role": "Applied Scientist, Artificial General Intelligence, Frontier AI",
-        "link": "https://amazon.jobs/en/jobs/10633637",
-        "location": "US, WA, Bellevue",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.258Z",
-        "workId": "7977184d-0aa4-4ce2-867a-9e5c35416c60"
-      },
-      {
-        "company": "Amazon",
-        "role": "Data Engineer I, Advertising Demand Enablement & Product Ops (DEPO)",
-        "link": "https://amazon.jobs/en/jobs/10633563",
-        "location": "US, NY, New York",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.258Z",
-        "workId": "3849f247-dcfb-4b57-91f2-295f0bc48240"
-      },
-      {
-        "company": "Apex-technology-inc",
-        "role": "Software Engineering (FPGA) Internship (Summer 2027)",
-        "link": "https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064",
-        "location": "Los Angeles",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "7eabd4f1-8a8a-4496-b908-441811f2e5cd"
-      },
-      {
-        "company": "Apple",
-        "role": "Machine Learning Research Engineer, Siri Agent Modeling",
-        "link": "https://jobs.apple.com/en-us/details/200701048-0836/machine-learning-research-engineer-siri-agent-modeling?team=SFTWR",
-        "location": "Cupertino",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "1e90bf81-8c7f-4886-bb7d-8b0093dff6f8"
-      },
-      {
-        "company": "Benchling",
-        "role": "Software Engineer, Data Platform",
-        "link": "https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005",
-        "location": "San Francisco, CA",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "56974e90-4def-48fc-8ec7-86493a786a21"
-      },
-      {
-        "company": "Black Cape",
-        "role": "Awesome Data Engineer (Knowledge Graph Specialist)",
-        "link": "https://blackcape.applytojob.com/apply/5fB8hXZqn2",
-        "location": "Bethesda, MD",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "8ebbb6a1-b9c0-432b-9e90-cb136885184e"
-      },
-      {
-        "company": "Black Cape",
-        "role": "Exciting Forward Deployed Mission Analyst",
-        "link": "https://blackcape.applytojob.com/apply/yokbO1mWVx",
-        "location": "Honolulu, HI",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "80b60ec0-1aa5-4a16-a2a3-6b400ed8ce53"
-      },
-      {
-        "company": "Black Cape",
-        "role": "Talented Full Stack Software Engineer",
-        "link": "https://blackcape.applytojob.com/apply/MDV64Ap6xM",
-        "location": "Arlington, VA",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "c6a2b4a4-f5f5-4250-b4c3-f5f276f8106e"
-      },
-      {
-        "company": "Caci",
-        "role": "Software Test Engineer",
-        "link": "https://searchcareers.caci.com/careers/job/1443155202204?domain=caci.com&8fold_id=1443155202204",
-        "location": "Chantilly, VA, US",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "d2596c22-562f-4ef4-b089-9d17b702da57"
-      },
-      {
-        "company": "Caci",
-        "role": "Cyber Security Engineer",
-        "link": "https://searchcareers.caci.com/careers/job/1443155227991?domain=caci.com&8fold_id=1443155227991",
-        "location": "High Point, NC, US",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "926a07dd-35e6-4388-8c95-05f7c0c8b2be"
-      },
-      {
-        "company": "Caci",
-        "role": "Full Stack Developer",
-        "link": "https://searchcareers.caci.com/careers/job/1443155228794?domain=caci.com&8fold_id=1443155228794",
-        "location": "Washington, DC, US",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "7a717879-cd53-414c-9cd9-2487a26f09a9"
-      },
-      {
-        "company": "Caci",
-        "role": "Security Engineer",
-        "link": "https://searchcareers.caci.com/careers/job/1443155229019?domain=caci.com&8fold_id=1443155229019",
-        "location": "Washington, DC, US",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "114a461c-2213-4618-b8b2-0306998a1fcc"
-      },
-      {
-        "company": "Cisco",
-        "role": "Software Engineering Technical Leader",
-        "link": "https://careers.cisco.com/global/en/job/2034177?ph_id=2034177",
-        "location": "San Francisco, California, United States of America",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "9690c48a-a028-4728-abda-a95d82b4c351"
-      },
-      {
-        "company": "HPE",
-        "role": "Presales Systems Engineer",
-        "link": "https://careers.hpe.com/us/en/job/1216299?ph_id=1216299",
-        "location": "All, California, 00000",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "dc307afc-174d-4526-b1cf-c16ffb986a16"
-      },
-      {
-        "company": "Dell",
-        "role": "S8 - C Zone Advisory AI Data Specialist (FDE Unit)",
-        "link": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/301245",
-        "location": "NJ, United States",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "50cad0ea-9938-4503-8517-d4388720ebc0"
-      },
-      {
-        "company": "Eulerity",
-        "role": "Forward Deployed Engineer Intern",
-        "link": "https://job-boards.greenhouse.io/eulerity/jobs/4737533006",
-        "location": "New York, New York",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "eb8fc234-5a76-4874-8c76-e8468fe98873"
-      },
-      {
-        "company": "Forward",
-        "role": "UI Engineer Intern",
-        "link": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003",
-        "location": "Santa Clara",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "170abb98-27a0-488b-aec5-caddb2f46aad"
-      },
-      {
-        "company": "BAE Systems",
-        "role": "Information System Security Engineer (ISSE)",
-        "link": "https://jobs.baesystems.com/global/en/job/134079BR?ph_id=134079BR",
-        "location": "Hill AFB, Utah, United States",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "0517bfe6-0efa-4aae-ae90-b40bcd5e0a1a"
-      },
-      {
-        "company": "L3harris",
-        "role": "Specialist, Information Systems Security Engineer",
-        "link": "https://careers.l3harris.com/job/melbourne/specialist-information-systems-security-engineer/4832/104775645872",
-        "location": "Melbourne, FL",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "da98a599-1244-4d95-b5fd-e6052d6e8b7b"
-      },
-      {
-        "company": "Meta",
-        "role": "Software Engineer, Systems ML - AI Compilers",
-        "link": "https://www.metacareers.com/profile/job_details/2112263732733825",
-        "location": "Bellevue, WA, Menlo Park, CA, New York, NY",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "73d673b8-dbd4-4f56-8e48-dccc841b0147"
-      },
-      {
-        "company": "Meta",
-        "role": "Software Engineer, AI Kernels & Performance Optimization — MTIA Software (Technical Leadership)",
-        "link": "https://www.metacareers.com/profile/job_details/1460936037111355",
-        "location": "Menlo Park, CA, New York, NY",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "a2bc1a2e-d343-47da-835f-cedeaa5541ad"
-      },
-      {
-        "company": "Meta",
-        "role": "Security Engineer",
-        "link": "https://www.metacareers.com/profile/job_details/40971377985809315",
-        "location": "Menlo Park, CA, Washington, DC",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "cae47080-f034-4d39-9c13-392b2a6ce38c"
-      },
-      {
-        "company": "Meta",
-        "role": "Software Engineer, Machine Learning",
-        "link": "https://www.metacareers.com/profile/job_details/1133607676345910",
-        "location": "Redmond, WA, Burlingame, CA",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "db544807-b2fb-45fc-8746-a06231804570"
-      },
-      {
-        "company": "Micron",
-        "role": "Quality Systems Engineer",
-        "link": "https://micron.eightfold.ai/careers/job/44433938?domain=micron.com&8fold_id=44433938",
-        "location": "Boise, Idaho, United States of America",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "572bad58-74f6-4db5-937a-faa5587cd2a7"
-      },
-      {
-        "company": "Microsoft",
-        "role": "Security Solution Engineer",
-        "link": "https://apply.careers.microsoft.com/careers/job/1970393557070476?domain=microsoft.com&8fold_id=1970393557070476",
-        "location": "United States, Multiple Locations, Multiple Locations, United States, Washington, Redmond, United States, Texas, Dallas, United States, California, Mountain View, United States, District of Columbia, Washington D.C., United States, Georgia, Atlanta, United States, Florida, Fort Lauderdale, United States, New York, New York",
-        "country": "USA",
-        "postedAt": "2026-12-18T23:43:05.259Z",
-        "workId": "80e0dc7e-a749-4234-a109-3024a5a27ea1"
       }
     ]
   }
