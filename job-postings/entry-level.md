@@ -14,6 +14,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Everlaw</td>
+      <td width="420" align="left" valign="top">Software Engineer I<br /><img height="18" alt="reopen" src="https://img.shields.io/badge/reopen-eab308?style=plastic" /> <img height="18" alt="no visa" src="https://img.shields.io/badge/no%20visa-60a5fa?style=plastic" /></td>
+      <td width="180" align="left" valign="top">Oakland, CA</td>
+      <td width="120" align="left" valign="top"><a href="https://job-boards.greenhouse.io/everlaw/jobs/4705236006"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top">Dec 21</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">State of Georgia</td>
       <td width="420" align="left" valign="top">Data Engineer 1</td>
       <td width="180" align="left" valign="top">Atlanta, GA</td>
@@ -2106,17 +2113,10 @@
       <td width="120" align="left" valign="top"><a href="https://jobs.ashbyhq.com/old-mission-capital/cf9d4753-5dfd-4fb4-9f1c-54df3acc7203"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Dec 8</td>
     </tr>
-    <tr>
-      <td width="180" align="left" valign="top"><img height="28" alt="SpaceX" src="../assets/featured-badges/spacex.svg" /></td>
-      <td width="420" align="left" valign="top">Software Engineer (Thermal &amp; Fluid Analysis)<br /><img height="18" alt="citizen only" src="https://img.shields.io/badge/citizen%20only-ff6b6b?style=plastic" /></td>
-      <td width="180" align="left" valign="top">Starbase, TX</td>
-      <td width="120" align="left" valign="top"><a href="https://boards.greenhouse.io/spacex/jobs/8976476002?gh_jid=8976476002"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="120" align="left" valign="top">Dec 8</td>
-    </tr>
   </tbody>
 </table>
 <p><sub>Showing 300 of 4,412 opportunities in this section.</sub></p>
 
 ---
 
-<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-21T22:01:52.312Z</code></sub>
+<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-21T23:35:21.971Z</code></sub>
