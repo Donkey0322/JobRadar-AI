@@ -1,1 +1,137 @@
-[]
+[
+  {
+    "name": "batches/qvuxtfnpdq1vs42u5nydifsnzuvcpnnm8qpj",
+    "submittedAt": "2026-12-21T21:58:50.403Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "SportsMed Physical Therapy",
+        "role": "Data & Reporting Analyst Intern",
+        "link": "https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d",
+        "location": "Glen Rock, NJ",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "463b1883-ddfd-47a9-88af-e40eec126323"
+      },
+      {
+        "company": "Recruiting.paylocity.com",
+        "role": "Software Engineer Intern",
+        "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029",
+        "location": "Minneapolis, MN",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "d4a01ab5-2d5e-4ddf-bb51-52d39b44100e"
+      },
+      {
+        "company": "New Western Acquisitions",
+        "role": "Software Development Intern",
+        "link": "https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0",
+        "location": "Irving, TX",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "57063429-261a-4788-afda-ab5dc7c962ff"
+      },
+      {
+        "company": "Motional",
+        "role": "Engineer Intern, Infrastructure, Onboard Operating System",
+        "link": "https://motional.com/open-positions/?gh_jid=8240616003#/8240616003",
+        "location": "Boston, MA</br>Pittsburgh, PA",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "ee1812c3-9f76-41d3-bfd8-61bef4497877"
+      },
+      {
+        "company": "Motional",
+        "role": "Engineer Intern, Infrastructure, Data Foundry",
+        "link": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003",
+        "location": "Pittsburgh, PA",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "92a05ab3-c5f5-4bdc-904f-e252c508f78c"
+      },
+      {
+        "company": "Centerfield",
+        "role": "Software Engineer Intern",
+        "link": "https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb",
+        "location": "Los Angeles, CA",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "dc1ed15c-2a4e-4f2a-91dd-4352168e4f95"
+      },
+      {
+        "company": "Texas A&M University - College Station",
+        "role": "Software Applications Developer 1",
+        "link": "https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2",
+        "location": "College Station, TX",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "4ae0cd2b-0206-4691-a1ae-d26ba1b11561"
+      },
+      {
+        "company": "tastytrade",
+        "role": "Junior Software Engineer",
+        "link": "https://job-boards.greenhouse.io/tastytrade/jobs/6303681004",
+        "location": "Chicago, IL",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "adb3095a-406d-4bb9-915c-8ceda447f26f"
+      },
+      {
+        "company": "Tastylive",
+        "role": "Junior Software Engineer",
+        "link": "https://job-boards.greenhouse.io/tastylive/jobs/6303684004",
+        "location": "Chicago, IL",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "81ca7b74-c980-470b-aafd-89a7a1e6122c"
+      },
+      {
+        "company": "Meow",
+        "role": "Software Engineer 🛂",
+        "link": "https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f",
+        "location": "New York, NY",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "75efe55c-c00b-4c95-9b94-f286f0a3df6d"
+      },
+      {
+        "company": "ION Group",
+        "role": "New Grad 2027: Software Developer, Leadership Development Program",
+        "link": "https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98",
+        "location": "Uniondale, NY",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "d1e84f66-c454-4f78-b6d1-adc6988e94b2"
+      },
+      {
+        "company": "State Street",
+        "role": "Software Engineer/AI Engineering Technology Intern",
+        "link": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460",
+        "location": "Boston, MAQuincy, MA",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "201acf18-11dc-4766-a031-76d866819cda"
+      },
+      {
+        "company": "NCR Voyix",
+        "role": "Software Engineer Intern",
+        "link": "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242",
+        "location": "Bath, UK",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "720390e4-7cc2-4c1a-9f3b-4076701156d5"
+      },
+      {
+        "company": "Motorola Solutions",
+        "role": "Front End Software Engineer Intern",
+        "link": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544",
+        "location": "Glasgow, UK",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "20a0a431-7578-49a8-8a62-6a78eae1a4d2"
+      },
+      {
+        "company": "Motional",
+        "role": "Research Engineer Intern - PhD, Infrastructure 🎓",
+        "link": "https://motional.com/open-positions/?gh_jid=8240747003",
+        "location": "Boston, MAPittsburgh, PA",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "50fa1c3d-0efc-4aa7-81a7-99187d8e9e3b"
+      },
+      {
+        "company": "State of Georgia",
+        "role": "Data Engineer 1",
+        "link": "https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528",
+        "location": "Atlanta, GA",
+        "postedAt": "2026-12-21T21:57:10.010Z",
+        "workId": "9a77d419-e7e0-457a-b859-706819d54b90"
+      }
+    ]
+  }
+]
