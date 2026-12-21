@@ -8814,6 +8814,7 @@
       "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Dynamic-Systems-and-Servo-Analysis-Researcher_J-00350854",
       "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Embedded-Software-Engineer_J-00352651",
       "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462",
+      "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361",
       "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Senior-Cloud-Engineer_J-00341708-1",
       "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/System-Integration-and-Test-Engineer-Back-End-Nights---6-00-PM---6-00-AM--Wednesday--Thursday--Friday--and-every-other-Saturday-_J-00353212",
       "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Vaccum-Systems-Engineer_J-00351740",
@@ -11005,7 +11006,8 @@
       "https://baxter.wd1.myworkdayjobs.com/baxter/job/United-States-of-America---Remote/Sr-Site-Reliability-Engineer---US-West-Coast_JR-214178-1",
       "https://baxter.wd1.myworkdayjobs.com/baxter/job/Warsaw-Masovian/Data-Analyst_JR-212654-1",
       "https://baxter.wd1.myworkdayjobs.com/baxter/job/Warsaw-Masovian/Data-Analyst_JR-212737-1",
-      "https://baxter.wd1.myworkdayjobs.com/baxter/job/Warsaw-Masovian/Global-Pharmacovigilance-Data-Analyst_JR-212004-1"
+      "https://baxter.wd1.myworkdayjobs.com/baxter/job/Warsaw-Masovian/Global-Pharmacovigilance-Data-Analyst_JR-212004-1",
+      "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1"
     ]
   },
   {
@@ -19615,6 +19617,7 @@
     "domain": "https://jobs.ashbyhq.com",
     "page": "https://api.ashbyhq.com/posting-api/job-board/centerfield",
     "urls": [
+      "https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb",
       "https://jobs.ashbyhq.com/centerfield/13b90415-27cd-482d-bc9f-6674fb7b4757",
       "https://jobs.ashbyhq.com/centerfield/600782a4-45ae-424f-ade2-f8217825ae32"
     ]
@@ -30122,6 +30125,16 @@
     ]
   },
   {
+    "name": "georgia",
+    "ats": "workday",
+    "identifier": "georgia-tgc",
+    "domain": "https://georgia.wd5.myworkdayjobs.com/TGC",
+    "page": "https://georgia.wd5.myworkdayjobs.com/wday/cxs/georgia/TGC/jobs",
+    "urls": [
+      "https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528"
+    ]
+  },
+  {
     "name": "GeoSpectrum Technologies, Inc",
     "ats": "bamboohr",
     "identifier": "geospectrum",
@@ -35310,6 +35323,16 @@
     ]
   },
   {
+    "name": "ion",
+    "ats": "lever",
+    "identifier": "ion",
+    "domain": "https://jobs.lever.co",
+    "page": "https://api.lever.co/v0/postings/ion?mode=json",
+    "urls": [
+      "https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98"
+    ]
+  },
+  {
     "name": "IPConfigure",
     "ats": "bamboohr",
     "identifier": "ipconfigure",
@@ -37759,6 +37782,7 @@
     "domain": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada",
     "page": "https://talentmanagementsolution.wd3.myworkdayjobs.com/wday/cxs/talentmanagementsolution/JonasSoftwareCanada/jobs",
     "urls": [
+      "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
       "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Remote---Canada/Forward-Deployed-Engineer_R54287-1",
       "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Remote---Canada/Interactive-Web-Designer-Developer_R54557",
       "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Remote-Canada-ON/AI-First-DevOps-Engineer_R52793",
@@ -43244,7 +43268,8 @@
     "page": "https://api.ashbyhq.com/posting-api/job-board/meow",
     "urls": [
       "https://jobs.ashbyhq.com/meow/09ed72a6-32f0-4215-bd13-c23ac18c87e1",
-      "https://jobs.ashbyhq.com/meow/56e3b840-11a0-4e98-baca-44e8e26b5218/application?embed=true"
+      "https://jobs.ashbyhq.com/meow/56e3b840-11a0-4e98-baca-44e8e26b5218/application?embed=true",
+      "https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f"
     ]
   },
   {
@@ -45185,6 +45210,18 @@
     ]
   },
   {
+    "name": "motional",
+    "ats": "greenhouse",
+    "identifier": "motional",
+    "domain": "https://motional.com",
+    "page": "https://boards-api.greenhouse.io/v1/boards/motional/jobs",
+    "urls": [
+      "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003",
+      "https://motional.com/open-positions/?gh_jid=8240616003#/8240616003",
+      "https://motional.com/open-positions/?gh_jid=8240747003"
+    ]
+  },
+  {
     "name": "motorolasolutions",
     "ats": "workday",
     "identifier": "motorolasolutions-careers",
@@ -45278,6 +45315,7 @@
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Graduate-Software-Engineer_R65351",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Graduate-Software-Engineer_R68006",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Graduate-Systems-Engineer--Guardian-Mobile-_R65951",
+      "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Software-Engineer_R66979",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Software-Engineer_R70224",
       "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Software-Test-Engineer_R67356",
@@ -46060,6 +46098,7 @@
     "urls": [
       "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Edge-Software-Engineer_R0159213",
       "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Developer-I_R0157940",
+      "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242",
       "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BELGRADE-SRB/DevOps-Engineer_R0158416",
       "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BELGRADE-SRB/Site-Reliability--Engineer--I-_R0158986-2"
     ]
@@ -46724,6 +46763,16 @@
     "urls": [
       "https://job-boards.greenhouse.io/newtonresearch/jobs/5430842008",
       "https://job-boards.greenhouse.io/newtonresearch/jobs/5442149008"
+    ]
+  },
+  {
+    "name": "newwesterncorporate",
+    "ats": "lever",
+    "identifier": "newwesterncorporate",
+    "domain": "https://jobs.lever.co",
+    "page": "https://api.lever.co/v0/postings/newwesterncorporate?mode=json",
+    "urls": [
+      "https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0"
     ]
   },
   {
@@ -49586,6 +49635,16 @@
       "https://jobs.lever.co/palantir/f75cb0d2-6608-450b-848e-0f27937c930d",
       "https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382",
       "https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e/apply"
+    ]
+  },
+  {
+    "name": "paloaltonetworks",
+    "ats": "radancy",
+    "identifier": "jobs.paloaltonetworks.com",
+    "domain": "https://jobs.paloaltonetworks.com",
+    "page": "https://jobs.paloaltonetworks.com/en/search-jobs/resultspost",
+    "urls": [
+      "https://jobs.paloaltonetworks.com/en/job/bengaluru/devops-engineer-prisma-airs-netsec/47263/104875854320"
     ]
   },
   {
@@ -52851,9 +52910,12 @@
     "domain": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents",
     "page": "https://rbc.wd3.myworkdayjobs.com/wday/cxs/rbc/ExternalPrivatePostingStudents/jobs",
     "urls": [
+      "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/Machine-Learning-Software-Engineer---New-Grad_R-0000195033",
       "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Winter-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000184676-3",
       "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332",
+      "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391",
       "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Machine-Learning-Software-Engineer--Winter-2027-Co-op--4-Months-_R-0000191740",
+      "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Software-Engineer---New-Grad_R-0000195493",
       "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011",
       "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115",
       "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Insurance--Summer-Data-Analyst--4-months-_R-0000195187",
@@ -52939,7 +53001,8 @@
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4663112",
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4669574",
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129",
-      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206"
+      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206",
+      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029"
     ]
   },
   {
@@ -54915,6 +54978,7 @@
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-WOBURN-WB2--225-Presidential-Way--GODDARD-BLDG/Software-Quality-Engineer-onsite-Woburn--MA_01886862",
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-WOBURN-WB2--225-Presidential-Way--GODDARD-BLDG/Systems-Engineering-Intern--Onsite_01875985",
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Network-Systems-Engineering-Intern--Onsite_01873238",
+      "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343",
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-FORT-MEADE-9800-CUST--9800-Savage-Rd--SAVAGE-External-Site/Lowband-Software-Support-Engineer--Onsite-_01878586",
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-FULTON-8170--8170-Maple-Lawn-Blvd--MAPLE-LAWN-Ste-190-200--300/Sr-Software-Engineer--Onsite-_01865870",
       "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-FULTON-8170--8170-Maple-Lawn-Blvd--MAPLE-LAWN-Ste-190-200--300/Sr-Software-Engineer--Onsite-_01878364",
@@ -58967,6 +59031,16 @@
     ]
   },
   {
+    "name": "spineandsportsmed",
+    "ats": "lever",
+    "identifier": "spineandsportsmed",
+    "domain": "https://jobs.lever.co",
+    "page": "https://api.lever.co/v0/postings/spineandsportsmed?mode=json",
+    "urls": [
+      "https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d"
+    ]
+  },
+  {
     "name": "Spirit AeroSystems",
     "ats": "icims",
     "identifier": "careers.spiritaero.com",
@@ -59470,6 +59544,7 @@
     "domain": "https://statestreet.wd1.myworkdayjobs.com/Global",
     "page": "https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
     "urls": [
+      "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460",
       "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Investment-Management---Data-Scientist---Summer-Internship-2027_R-801213",
       "https://statestreet.wd1.myworkdayjobs.com/Global/job/Hangzhou-China/Software-Engineering-Intern_R-801346",
       "https://statestreet.wd1.myworkdayjobs.com/Global/job/Melbourne-Australia/Cloud-Network-Engineer--Off_R-802142-1",
@@ -60675,6 +60750,16 @@
     "urls": []
   },
   {
+    "name": "tamus",
+    "ats": "workday",
+    "identifier": "tamus-tamu_external",
+    "domain": "https://tamus.wd1.myworkdayjobs.com/TAMU_External",
+    "page": "https://tamus.wd1.myworkdayjobs.com/wday/cxs/tamus/TAMU_External/jobs",
+    "urls": [
+      "https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2"
+    ]
+  },
+  {
     "name": "tandemdiabetes",
     "ats": "workday",
     "identifier": "tandemdiabetes-tandemdiabetes",
@@ -60745,6 +60830,26 @@
       "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Engineer---Backend-with-Gen-Ai_R0000479586",
       "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Sr-Data-Analyst_R0000444688-1",
       "https://target.wd5.myworkdayjobs.com/targetcareers/job/Tower-02-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Sr-Engineer--Backend_R0000387032"
+    ]
+  },
+  {
+    "name": "tastylive",
+    "ats": "greenhouse",
+    "identifier": "tastylive",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/tastylive/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/tastylive/jobs/6303684004"
+    ]
+  },
+  {
+    "name": "tastytrade",
+    "ats": "greenhouse",
+    "identifier": "tastytrade",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/tastytrade/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/tastytrade/jobs/6303681004"
     ]
   },
   {
@@ -61149,7 +61254,8 @@
       "https://www.tesla.com/careers/search/job/293388",
       "https://www.tesla.com/careers/search/job/293401",
       "https://www.tesla.com/careers/search/job/293427",
-      "https://www.tesla.com/careers/search/job/293527"
+      "https://www.tesla.com/careers/search/job/293527",
+      "https://www.tesla.com/careers/search/job/293546"
     ]
   },
   {
