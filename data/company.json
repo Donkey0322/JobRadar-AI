@@ -1342,6 +1342,7 @@
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131503",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131618",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131642",
+      "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/131707",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99115397",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99121268",
       "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99121647",
@@ -18650,6 +18651,7 @@
     "page": "https://careers.itw.com",
     "urls": [
       "https://careers.itw.com/global/en/job/JR11356",
+      "https://careers.itw.com/global/en/job/JR11781",
       "https://careers.itw.com/us/en/job/JR10060?ph_id=JR10060",
       "https://careers.itw.com/us/en/job/JR10122?ph_id=JR10122",
       "https://careers.itw.com/us/en/job/JR10129?ph_id=JR10129",
@@ -19384,6 +19386,16 @@
       "https://job-boards.greenhouse.io/cartesiansystems/jobs/4411549009",
       "https://job-boards.greenhouse.io/cartesiansystems/jobs/4454342009",
       "https://job-boards.greenhouse.io/cartesiansystems/jobs/4516933009"
+    ]
+  },
+  {
+    "name": "castandcrew",
+    "ats": "workday",
+    "identifier": "castandcrew-castandcrew",
+    "domain": "https://castandcrew.wd503.myworkdayjobs.com/CastandCrew",
+    "page": "https://castandcrew.wd503.myworkdayjobs.com/wday/cxs/castandcrew/CastandCrew/jobs",
+    "urls": [
+      "https://castandcrew.wd503.myworkdayjobs.com/CastandCrew/job/California/Junior-Software-Engineer_JR100785-1"
     ]
   },
   {
@@ -35374,7 +35386,8 @@
       "https://jobs.smartrecruiters.com/Intuitive/744000141337499",
       "https://jobs.smartrecruiters.com/Intuitive/744000141577259",
       "https://jobs.smartrecruiters.com/Intuitive/744000141966694",
-      "https://jobs.smartrecruiters.com/Intuitive/744000159218439"
+      "https://jobs.smartrecruiters.com/Intuitive/744000159218439",
+      "https://jobs.smartrecruiters.com/Intuitive/744000168572679"
     ]
   },
   {
@@ -35606,6 +35619,7 @@
     "urls": [
       "https://itw.wd5.myworkdayjobs.com/external/job/Appleton-1635-W-Spencer/Software-Engineering-Intern_JR10122",
       "https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356",
+      "https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781",
       "https://itw.wd5.myworkdayjobs.com/external/job/Rogers---55374/Software-Engineering-Intern_JR10129"
     ]
   },
@@ -37748,7 +37762,8 @@
       "https://jobs.nvidia.com/careers/job/893399093853",
       "https://jobs.nvidia.com/careers/job/893399093857",
       "https://jobs.nvidia.com/careers/job/893399096562",
-      "https://jobs.nvidia.com/careers/job/893399385902"
+      "https://jobs.nvidia.com/careers/job/893399385902",
+      "https://jobs.nvidia.com/careers/job/893399494207"
     ]
   },
   {
@@ -53238,6 +53253,7 @@
     "page": "https://rbc.wd3.myworkdayjobs.com/wday/cxs/rbc/RBCEARLYTALENT1/jobs",
     "urls": [
       "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Data-Engineer--RBC-Amplify-2027--Toronto_R-0000191192-1",
+      "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931",
       "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--Global-Equities--AI-Engineer--16-Months--Co-op-_R-0000187401-1",
       "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1"
     ]
@@ -60539,7 +60555,8 @@
     "urls": [
       "https://sunlife.wd3.myworkdayjobs.com/Campus/job/Waterloo-Ontario/Student--Associate-DevOps-Engineer--Winter-2027-_JR00127798",
       "https://sunlife.wd3.myworkdayjobs.com/campus/job/Toronto-Ontario/Student--Data-Analyst--Winter-Summer-Fall-2027-_JR00129284",
-      "https://sunlife.wd3.myworkdayjobs.com/campus/job/Toronto-Ontario/Student--Software-Engineer---Security--Winter-2027-_JR00129065"
+      "https://sunlife.wd3.myworkdayjobs.com/campus/job/Toronto-Ontario/Student--Software-Engineer---Security--Winter-2027-_JR00129065",
+      "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313"
     ]
   },
   {
@@ -61250,6 +61267,17 @@
       "https://techinsights.applytojob.com/apply/I6ZoEBBOzy",
       "https://techinsights.applytojob.com/apply/L2rylA4EmC",
       "https://techinsights.applytojob.com/apply/bhcd7JN3Lw"
+    ]
+  },
+  {
+    "name": "techo-bloc",
+    "ats": "smartrecruiters",
+    "identifier": "techo-bloc",
+    "domain": "https://jobs.smartrecruiters.com",
+    "page": "https://api.smartrecruiters.com/v1/companies/techo-bloc/postings",
+    "urls": [
+      "https://jobs.smartrecruiters.com/techo-bloc/744000168556881",
+      "https://jobs.smartrecruiters.com/techo-bloc/744000168557576"
     ]
   },
   {
@@ -64913,6 +64941,16 @@
       "https://jobs.ulalaunch.com/job/IT-Systems-Engineer-TM/1447723400/",
       "https://jobs.ulalaunch.com/job/Pueblo-Systems-Test-Engineer-1-CO-81001/1436247500/",
       "https://jobs.ulalaunch.com/job/Pueblo-Systems-Test-Engineer-1-CO-81001/1453418900/"
+    ]
+  },
+  {
+    "name": "United Mailing Services",
+    "ats": "bamboohr",
+    "identifier": "unitedmailingservices",
+    "domain": "https://unitedmailingservices.bamboohr.com",
+    "page": "https://unitedmailingservices.bamboohr.com/careers/list",
+    "urls": [
+      "https://unitedmailingservices.bamboohr.com/careers/48"
     ]
   },
   {
