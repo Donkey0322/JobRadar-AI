@@ -11880,13 +11880,15 @@
       "https://jobs.bmwgroup.com/job/Debrecen-Junior-Forward-Deployed-Engineer-Quality-Management-Systems/1413834233/",
       "https://jobs.bmwgroup.com/job/Debrecen-SAP-Software-Engineer-Logistics/1455484633/",
       "https://jobs.bmwgroup.com/job/Greenville-FG-AM-ERP-Software-Engineer-Specialist-%28SAP-FICO-Techno-Functional%29-Sout/1147968801/",
+      "https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors",
       "https://jobs.bmwgroup.com/job/M%C3%BCnchen-AI-Infrastructure-Engineer-%28fmx%29-BY-80809/1427039333/",
       "https://jobs.bmwgroup.com/job/M%C3%BCnchen-Werkstudent-Datenerfassung-und-Data-Engineering-in-der-Fahrzeugentwicklung-%28wmx%29-BY-80809/1463374933/",
       "https://jobs.bmwgroup.com/job/M%C3%BCnchen-Werkstudent-Web-Development-KPI-Evaluation-Autonomous-Driving-%28wmx%29-BY-80809/1445696133/",
       "https://jobs.bmwgroup.com/job/Munich-Intern-AI-Based-Context-Engineering-%28fmx%29-BY-80809/1450588733/",
       "https://jobs.bmwgroup.com/job/Munich-Intern-Machine-Learning-for-CAD-Understanding-and-Engineering-AI-%28wmx%29-BY-80809/1458865633/",
       "https://jobs.bmwgroup.com/job/Pretoria-System-Analyst/1426415833/",
-      "https://jobs.bmwgroup.com/job/Stockholm%2C-Sollentuna-Customer-Data-&-Analyst-Delegate/1454818533/"
+      "https://jobs.bmwgroup.com/job/Stockholm%2C-Sollentuna-Customer-Data-&-Analyst-Delegate/1454818533/",
+      "https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors"
     ]
   },
   {
@@ -20139,6 +20141,16 @@
     ]
   },
   {
+    "name": "Churchill Downs Incorporated",
+    "ats": "successfactors",
+    "identifier": "jobs.churchilldowns.com",
+    "domain": "https://jobs.churchilldowns.com",
+    "page": "https://jobs.churchilldowns.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.churchilldowns.com/job/Louisville-Junior-Data-Analyst-KY-40222/1455831600/?ats=successfactors"
+    ]
+  },
+  {
     "name": "cibc",
     "ats": "workday",
     "identifier": "cibc-campus",
@@ -25406,6 +25418,16 @@
       "https://elekta.wd3.myworkdayjobs.com/elekta_careers/job/Shanghai/Software-Development-Engineer_R2026-0958-1",
       "https://elekta.wd3.myworkdayjobs.com/elekta_careers/job/Veenendaal/Biocompatibility-Engineer_R2026-1391",
       "https://elekta.wd3.myworkdayjobs.com/elekta_careers/job/Veenendaal/Software-Engineer_R2026-1510-1"
+    ]
+  },
+  {
+    "name": "elementbiosciences",
+    "ats": "greenhouse",
+    "identifier": "elementbiosciences",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/elementbiosciences/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004"
     ]
   },
   {
@@ -37466,6 +37488,16 @@
     ]
   },
   {
+    "name": "jobs.dayforcehcm.com",
+    "ats": "none",
+    "identifier": "jobs.dayforcehcm.com",
+    "domain": "https://jobs.dayforcehcm.com",
+    "page": "",
+    "urls": [
+      "https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780"
+    ]
+  },
+  {
     "name": "jobs.dover.com",
     "ats": "none",
     "identifier": "jobs.dover.com",
@@ -45857,6 +45889,16 @@
       "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Pune-India/Data-Analyst---Indirect-Procurement_R2617984",
       "https://myhrabc.wd5.myworkdayjobs.com/global/job/NCEE--Poland--Remote/Site-Reliability-Engineer_R265182",
       "https://myhrabc.wd5.myworkdayjobs.com/global/job/Remote-Poland/Software-Engineer-1_R2616789"
+    ]
+  },
+  {
+    "name": "myjobs.adp.com",
+    "ats": "none",
+    "identifier": "myjobs.adp.com",
+    "domain": "https://myjobs.adp.com",
+    "page": "",
+    "urls": [
+      "https://myjobs.adp.com/bessemer/job/5001244571500"
     ]
   },
   {
@@ -56445,6 +56487,7 @@
       "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/",
       "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-%28Bachelor's-Level%2C-Early-Career%29-CO-80501/1437750000/",
       "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-%28Master's-Level%2C-Early-Career%29-CO-80501/1437729300/",
+      "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors",
       "https://seagatecareers.com/job/Longmont-Firmware-Development-Engineering-Intern-Summer-2026-CO-80501/1348189200/?feedId=325900",
       "https://seagatecareers.com/job/Nakhon-Ratchasima-AI-Data-Engineering-Intern-%28Slider-PPE-Korat%29/1361017900/",
       "https://seagatecareers.com/job/Nakhon-Ratchasima-Computer-Engineering-Computer-Science-Intern-Infrastructure-and-DevOps-Engineering/1442617900/",
@@ -61349,6 +61392,7 @@
       "https://www.tesla.com/careers/search/job/293401",
       "https://www.tesla.com/careers/search/job/293427",
       "https://www.tesla.com/careers/search/job/293527",
+      "https://www.tesla.com/careers/search/job/293543",
       "https://www.tesla.com/careers/search/job/293546"
     ]
   },
@@ -68290,6 +68334,17 @@
     "page": "https://boards-api.greenhouse.io/v1/boards/yugabyte/jobs",
     "urls": [
       "https://job-boards.greenhouse.io/yugabyte/jobs/4679058006"
+    ]
+  },
+  {
+    "name": "Yunex Traffic",
+    "ats": "successfactors",
+    "identifier": "jobs.yunextraffic.com",
+    "domain": "https://jobs.yunextraffic.com",
+    "page": "https://jobs.yunextraffic.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Data-Analytics-Engineer-BH23-6BU/1376915157/?ats=successfactors",
+      "https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Software-Engineer-BH23-6BU/1376915557/?ats=successfactors"
     ]
   },
   {
