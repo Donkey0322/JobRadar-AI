@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "name": "batches/9sqb47idjpza72wqunbkbdb3i6r7gi5293cf",
+    "submittedAt": "2026-12-22T03:09:34.514Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Element Biosciences",
+        "role": "Software Development Intern",
+        "link": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004",
+        "location": "San Diego, CA",
+        "postedAt": "2026-12-22T03:08:08.116Z",
+        "workId": "8cf34ff2-7b21-45ed-a359-666be7eec2e3"
+      },
+      {
+        "company": "Yunex Traffic",
+        "role": "Data Analytics Engineer Apprentice",
+        "link": "https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Data-Analytics-Engineer-BH23-6BU/1376915157/?ats=successfactors",
+        "location": "Dorset, UK",
+        "postedAt": "2026-12-22T03:08:08.116Z",
+        "workId": "53302e06-ac74-44e8-b845-7bf0b9bcd720"
+      },
+      {
+        "company": "Yunex Traffic",
+        "role": "Software Engineer Apprentice",
+        "link": "https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Software-Engineer-BH23-6BU/1376915557/?ats=successfactors",
+        "location": "England, UK",
+        "postedAt": "2026-12-22T03:08:08.116Z",
+        "workId": "e962cf4b-b57a-4458-b02d-d987ade0482e"
+      },
+      {
+        "company": "Churchill Downs",
+        "role": "Junior Data Analyst",
+        "link": "https://jobs.churchilldowns.com/job/Louisville-Junior-Data-Analyst-KY-40222/1455831600/?ats=successfactors",
+        "location": "Louisville, KY",
+        "postedAt": "2026-12-22T03:08:08.116Z",
+        "workId": "35d5788f-5fde-46f1-8758-7a375be55116"
+      }
+    ]
+  }
+]
