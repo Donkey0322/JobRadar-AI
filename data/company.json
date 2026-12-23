@@ -2352,6 +2352,7 @@
       "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineer_R2625768",
       "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/AI-Engineer_R2626141",
       "https://amat.wd1.myworkdayjobs.com/External/job/SingaporeSGP/Data-Analyst--Global-Forward-Network_R2626946",
+      "https://amat.wd1.myworkdayjobs.com/External/job/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1",
       "https://amat.wd1.myworkdayjobs.com/External/job/TainanTWN/System-Engineer_R2625505",
       "https://amat.wd1.myworkdayjobs.com/External/job/TempeAZ/System-Engineer_R2625860",
       "https://amat.wd1.myworkdayjobs.com/External/job/TempeAZ/Systems-Engineer_R2626802",
@@ -8206,6 +8207,7 @@
     "domain": "https://apply.deloitte.com",
     "page": "",
     "urls": [
+      "https://apply.deloitte.com/en_US/careers/JobDetail/Backend-Developer-Palantir/368406",
       "https://apply.deloitte.com/en_US/careers/JobDetail/Consultant-II-Backend-Software-Engineering-Tax-Transformation/359699",
       "https://apply.deloitte.com/en_US/careers/JobDetail/Internal-Services-Associate-Software-Engineering-Summer-Fall-2027/376512"
     ]
@@ -11614,6 +11616,16 @@
     ]
   },
   {
+    "name": "biointellisense",
+    "ats": "lever",
+    "identifier": "biointellisense",
+    "domain": "https://jobs.lever.co",
+    "page": "https://api.lever.co/v0/postings/biointellisense?mode=json",
+    "urls": [
+      "https://jobs.lever.co/biointellisense/52cc3af7-e615-4f5f-9d4a-5eec094b3e28"
+    ]
+  },
+  {
     "name": "biorad",
     "ats": "icims",
     "identifier": "biorad",
@@ -13440,6 +13452,16 @@
       "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-MI---Bloomfield-Hills/Acoustic-Systems-Engineering-Co-op_R29347",
       "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/US-MI---Bloomfield-Hills/Software-Customer-Resident-Engineer_R29154",
       "https://boseallaboutme.wd503.myworkdayjobs.com/bose_careers/job/United-States-Work-from-Home/Machine-Learning---AI-Engineer_R29361"
+    ]
+  },
+  {
+    "name": "bosonai",
+    "ats": "lever",
+    "identifier": "bosonai",
+    "domain": "https://jobs.lever.co",
+    "page": "https://api.lever.co/v0/postings/bosonai?mode=json",
+    "urls": [
+      "https://jobs.lever.co/bosonai/2b520a0f-556a-4dc2-a5a7-d8845a921335"
     ]
   },
   {
@@ -15523,6 +15545,7 @@
     "domain": "https://campus-americas.icims.com",
     "page": "https://campus-americas.icims.com/jobs/search",
     "urls": [
+      "https://campus-americas.icims.com/jobs/25813/software-engineer%2C-2027-graduate-u.s./job",
       "https://campus-americas.icims.com/jobs/25998/data-engineer%2c-2027-graduate-u.s/job",
       "https://campus-americas.icims.com/jobs/26272/data-engineer-intern%2c-2027-summer-u.s./job"
     ]
@@ -15599,6 +15622,10 @@
     "domain": "https://job-boards.greenhouse.io",
     "page": "https://boards-api.greenhouse.io/v1/boards/canonical/jobs",
     "urls": [
+      "https://job-boards.greenhouse.io/canonical/jobs/1861978",
+      "https://job-boards.greenhouse.io/canonical/jobs/3257589",
+      "https://job-boards.greenhouse.io/canonical/jobs/4647417",
+      "https://job-boards.greenhouse.io/canonical/jobs/6222476",
       "https://job-boards.greenhouse.io/canonical/jobs/8456286"
     ]
   },
@@ -19424,6 +19451,14 @@
     ]
   },
   {
+    "name": "cargurus",
+    "ats": "greenhouse",
+    "identifier": "cargurus",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/cargurus/jobs",
+    "urls": []
+  },
+  {
     "name": "cariadinc",
     "ats": "greenhouse",
     "identifier": "cariadinc",
@@ -20198,6 +20233,7 @@
     "domain": "https://chewy.wd5.myworkdayjobs.com/External",
     "page": "https://chewy.wd5.myworkdayjobs.com/wday/cxs/chewy/External/jobs",
     "urls": [
+      "https://chewy.wd5.myworkdayjobs.com/External/job/Bellevue-WA/Software-Engineer-I_R30985-1",
       "https://chewy.wd5.myworkdayjobs.com/External/job/Boston-MA/Software-Engineer-I--Full-Stack--Promotions_R31442"
     ]
   },
@@ -21569,6 +21605,14 @@
     "urls": [
       "https://www.clever.com/about/careers?gh_jid=8392881"
     ]
+  },
+  {
+    "name": "clickhouse",
+    "ats": "ashby",
+    "identifier": "clickhouse",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/clickhouse",
+    "urls": []
   },
   {
     "name": "cliftonlarsonallen",
@@ -24771,6 +24815,16 @@
     ]
   },
   {
+    "name": "Doppel",
+    "ats": "ashby",
+    "identifier": "Doppel",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/Doppel",
+    "urls": [
+      "https://jobs.ashbyhq.com/Doppel/aba5c986-7e85-4f79-8553-e85634400b78"
+    ]
+  },
+  {
     "name": "dorsia",
     "ats": "greenhouse",
     "identifier": "dorsia",
@@ -25920,6 +25974,14 @@
       "https://careers-empowerai.icims.com/jobs/9807/ai---ml-engineer/job",
       "https://careers-empowerai.icims.com/jobs/9808/site-reliability-engineer/job"
     ]
+  },
+  {
+    "name": "Empowerly",
+    "ats": "rippling",
+    "identifier": "empowerly",
+    "domain": "https://ats.rippling.com",
+    "page": "https://api.rippling.com/platform/api/ats/v1/board/empowerly/jobs",
+    "urls": []
   },
   {
     "name": "EncephaloInvestments",
@@ -27675,6 +27737,16 @@
     "urls": []
   },
   {
+    "name": "faropoint",
+    "ats": "greenhouse",
+    "identifier": "faropoint",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/faropoint/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/faropoint/jobs/5309821007"
+    ]
+  },
+  {
     "name": "faros-ai",
     "ats": "ashby",
     "identifier": "faros-ai",
@@ -28170,6 +28242,16 @@
       "https://fiserv.wd5.myworkdayjobs.com/ext/job/Sunnyvale-California/Sr-Fullstack-Engineer_R-10403886",
       "https://fiserv.wd5.myworkdayjobs.com/ext/job/Thane-India/Data-Scientist---Professional-I_R-10401131",
       "https://fiserv.wd5.myworkdayjobs.com/ext/job/Washington-District-of-Columbia/AI-Data-Science---Advisor_R-10403920"
+    ]
+  },
+  {
+    "name": "Fitch Group",
+    "ats": "successfactors",
+    "identifier": "careers.fitch.group",
+    "domain": "https://careers.fitch.group",
+    "page": "https://careers.fitch.group/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers.fitch.group/job/New-York-Engineering-&-Quality-Software-Engineer,-Full-Stack-AI-NY-10001/1463571133/"
     ]
   },
   {
@@ -32911,7 +32993,10 @@
     "identifier": "higher.gs.com",
     "domain": "https://higher.gs.com",
     "page": "",
-    "urls": []
+    "urls": [
+      "https://higher.gs.com/roles/188640",
+      "https://higher.gs.com/roles/191632"
+    ]
   },
   {
     "name": "highmarkhealth",
@@ -38011,7 +38096,9 @@
     "identifier": "jobs.lenovo.com",
     "domain": "https://jobs.lenovo.com",
     "page": "",
-    "urls": []
+    "urls": [
+      "https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Engineer/82510"
+    ]
   },
   {
     "name": "jobs.nvidia.com",
@@ -38581,6 +38668,16 @@
     "urls": [
       "https://job-boards.greenhouse.io/katalyst/jobs/6185969004",
       "https://job-boards.greenhouse.io/katalyst/jobs/6186135004"
+    ]
+  },
+  {
+    "name": "kayak",
+    "ats": "ashby",
+    "identifier": "kayak",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/kayak",
+    "urls": [
+      "https://jobs.ashbyhq.com/kayak/85165d45-de15-444d-8a5e-b7fdb8f3cf1e"
     ]
   },
   {
@@ -40575,6 +40672,16 @@
     "urls": [
       "https://jobs.ashbyhq.com/linqapp/1a03a9ee-1bdb-42a6-98db-a14d4536fdc5",
       "https://jobs.ashbyhq.com/linqapp/a80957d5-94b1-4be4-9d1b-f396ec3b36eb"
+    ]
+  },
+  {
+    "name": "litera",
+    "ats": "workday",
+    "identifier": "litera-litera_careers",
+    "domain": "https://litera.wd12.myworkdayjobs.com/Litera_Careers",
+    "page": "https://litera.wd12.myworkdayjobs.com/wday/cxs/litera/Litera_Careers/jobs",
+    "urls": [
+      "https://litera.wd12.myworkdayjobs.com/Litera_Careers/job/Associate-Software-Engineer_R-501347"
     ]
   },
   {
@@ -48177,6 +48284,7 @@
       "https://jobs.ashbyhq.com/nooks/0ad57946-1c63-43be-b3f1-b96f127f8955",
       "https://jobs.ashbyhq.com/nooks/311d6e70-5cfa-4e80-89f6-fe00ac1f9f53",
       "https://jobs.ashbyhq.com/nooks/6cdc7c9c-d782-415c-91c5-12bdcc31a7b0",
+      "https://jobs.ashbyhq.com/nooks/a46fd3d9-400c-4f99-bb83-2042a4e12ab3",
       "https://jobs.ashbyhq.com/nooks/ae2fb7a5-d854-48a3-9948-9585143602eb"
     ]
   },
@@ -49530,6 +49638,16 @@
     ]
   },
   {
+    "name": "opendoor",
+    "ats": "rippling",
+    "identifier": "opendoor",
+    "domain": "https://ats.rippling.com",
+    "page": "https://api.rippling.com/platform/api/ats/v1/board/opendoor/jobs",
+    "urls": [
+      "https://ats.rippling.com/opendoor/jobs/84685958-6420-4a9e-a231-dc7943a3e6ad"
+    ]
+  },
+  {
     "name": "opengov",
     "ats": "ashby",
     "identifier": "opengov",
@@ -50219,6 +50337,7 @@
     "urls": [
       "https://jobs.lever.co/palantir/030ece08-c341-4959-bdfe-314e89b691ce",
       "https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa",
+      "https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6",
       "https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf/apply",
       "https://jobs.lever.co/palantir/29630180-0f10-4826-801f-12e226d3c7f1",
       "https://jobs.lever.co/palantir/2aa14e4f-d406-486e-9aa8-6ff3358d70a0/apply",
@@ -50236,6 +50355,7 @@
       "https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e",
       "https://jobs.lever.co/palantir/491a0133-b580-45c3-9fd4-2314faf82fb9",
       "https://jobs.lever.co/palantir/4d29249a-d7e8-4c39-880d-3b35d7b2f6f6",
+      "https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af",
       "https://jobs.lever.co/palantir/53fb4c05-f949-4146-a046-5c063c36a628",
       "https://jobs.lever.co/palantir/599b1907-aba1-4303-837b-66e69a521636/apply",
       "https://jobs.lever.co/palantir/5b0f37e6-8569-4a62-9e38-c5a4edc67dcf",
@@ -50257,6 +50377,7 @@
       "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac",
       "https://jobs.lever.co/palantir/9265acce-12cd-4179-8c50-55d15963532b/apply",
       "https://jobs.lever.co/palantir/9410b487-c6c0-4178-903c-3311ce6b1861/apply",
+      "https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92",
       "https://jobs.lever.co/palantir/98c244fc-444b-43ba-b152-30227191170b",
       "https://jobs.lever.co/palantir/9aadca04-df88-4b46-95d8-c3b2628b30b0",
       "https://jobs.lever.co/palantir/9e40d77f-b07c-437b-98e7-def9b0184d89",
@@ -51377,6 +51498,14 @@
     ]
   },
   {
+    "name": "perplexity",
+    "ats": "ashby",
+    "identifier": "perplexity",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/perplexity",
+    "urls": []
+  },
+  {
     "name": "persona",
     "ats": "ashby",
     "identifier": "persona",
@@ -51775,6 +51904,17 @@
     "page": "https://api.lever.co/v0/postings/pivotal?mode=json",
     "urls": [
       "https://jobs.lever.co/pivotal/3a80913d-886a-4d22-bf5e-9a011b157ec4"
+    ]
+  },
+  {
+    "name": "plaid",
+    "ats": "ashby",
+    "identifier": "plaid",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/plaid",
+    "urls": [
+      "https://jobs.ashbyhq.com/plaid/664df3be-6be0-432f-8a35-ec7af986fd0d",
+      "https://jobs.ashbyhq.com/plaid/7e10c0b5-a09a-4e07-aaa8-899a7f82a0c9"
     ]
   },
   {
@@ -54227,6 +54367,16 @@
       "https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Software-Development-Engineer_R_107133",
       "https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Software-Development-Engineer_R_107161",
       "https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Sr-Software-Development-Engineer--SCOUT_R_107132"
+    ]
+  },
+  {
+    "name": "render",
+    "ats": "ashby",
+    "identifier": "render",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/render",
+    "urls": [
+      "https://jobs.ashbyhq.com/render/566c3a20-bfc3-4ba0-a6f4-d378e05a5525"
     ]
   },
   {
@@ -57174,6 +57324,7 @@
     "domain": "https://sec.wd3.myworkdayjobs.com/samsung_careers",
     "page": "https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/samsung_careers/jobs",
     "urls": [
+      "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Software-Developer-Engineer_R122139",
       "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/12100-Samsung-Blvd-Austin-TX-USA/Cyber-Security-Engineer_R118362",
       "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/12100-Samsung-Blvd-Austin-TX-USA/EHS-Software-Engineer_R122175",
       "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/12100-Samsung-Blvd-Austin-TX-USA/Engineer--Site-Reliability-Engineering_R123070",
@@ -58050,7 +58201,8 @@
       "https://careers-sig.icims.com/jobs/11555/job?mobile=true&needsRedirect=false",
       "https://careers-sig.icims.com/jobs/12839/applied-ai-research-engineer%7c-experienced-hire/job",
       "https://careers-sig.icims.com/jobs/15710/associate-linux-windows-engineer-%7c-platform-services-%7c-experienced-hire/job",
-      "https://careers-sig.icims.com/jobs/9407/associate-linux-window-engineer-%7c-platform-services-%7c-experienced-hire/job"
+      "https://careers-sig.icims.com/jobs/9407/associate-linux-window-engineer-%7c-platform-services-%7c-experienced-hire/job",
+      "https://careers.sig.com/jobs/11068?lang=en-us"
     ]
   },
   {
@@ -58374,6 +58526,16 @@
     ]
   },
   {
+    "name": "slash-financial",
+    "ats": "ashby",
+    "identifier": "slash-financial",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/slash-financial",
+    "urls": [
+      "https://jobs.ashbyhq.com/slash-financial/4867bcc7-e437-40f5-ab33-3b75869cca52"
+    ]
+  },
+  {
     "name": "slihrms",
     "ats": "workday",
     "identifier": "slihrms-careers",
@@ -58417,6 +58579,16 @@
       "https://slihrms.wd3.myworkdayjobs.com/careers/job/USFLTallahassee3522-Thomasville-Rd/Software-Developer_R-167152",
       "https://slihrms.wd3.myworkdayjobs.com/careers/job/USGAAtlanta2018-Powers-Ferry-Rd/Water-Infrastructure-Engineering-Intern---Summer-2027_R-163480-1",
       "https://slihrms.wd3.myworkdayjobs.com/careers/job/USNVHenderson/Water-Infrastructure-Engineering-Intern---Summer-2027_R-160500-2"
+    ]
+  },
+  {
+    "name": "smartsheet",
+    "ats": "greenhouse",
+    "identifier": "smartsheet",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/smartsheet/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/smartsheet/jobs/8347710"
     ]
   },
   {
@@ -58907,6 +59079,7 @@
     "urls": [
       "https://sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Software-Engineering-Intern--Boston-_R2882-1",
       "https://sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Software-Partner-Engineering-Intern--Boston-_R2886-1",
+      "https://sonos.wd1.myworkdayjobs.com/Sonos/job/Junior-Software-Development-Engineer--Web_R2912",
       "https://sonos.wd1.myworkdayjobs.com/Sonos/job/Seattle-WA/Data-Engineering-Intern--Seattle-_R2897-1",
       "https://sonos.wd1.myworkdayjobs.com/Sonos/job/Seattle-WA/Software-Engineering-Intern--Seattle-_R2885"
     ]
@@ -64658,6 +64831,14 @@
     "urls": []
   },
   {
+    "name": "trm-labs",
+    "ats": "ashby",
+    "identifier": "trm-labs",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/trm-labs",
+    "urls": []
+  },
+  {
     "name": "trueanomalyinc",
     "ats": "greenhouse",
     "identifier": "trueanomalyinc",
@@ -64789,6 +64970,16 @@
       "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Software-Engineer-I_JR2915",
       "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Silver-Spring-MD/Software-Engineer-I_JR2898",
       "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Software-Engineer-I_JR2890"
+    ]
+  },
+  {
+    "name": "TSMC",
+    "ats": "successfactors",
+    "identifier": "ro.careers.tsmc.com",
+    "domain": "https://ro.careers.tsmc.com",
+    "page": "https://ro.careers.tsmc.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://ro.careers.tsmc.com/job/Phoenix-Fullstack-Software-Engineer-AZ-85083/1210813601/"
     ]
   },
   {
@@ -65231,6 +65422,14 @@
     ]
   },
   {
+    "name": "ultimagenomics",
+    "ats": "greenhouse",
+    "identifier": "ultimagenomics",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/ultimagenomics/jobs",
+    "urls": []
+  },
+  {
     "name": "ultra",
     "ats": "workday",
     "identifier": "ultra-uiccareers",
@@ -65300,6 +65499,14 @@
     "identifier": "uneekor",
     "domain": "https://uneekor.bamboohr.com",
     "page": "https://uneekor.bamboohr.com/careers/list",
+    "urls": []
+  },
+  {
+    "name": "uniphore",
+    "ats": "workday",
+    "identifier": "uniphore-uniphore",
+    "domain": "https://uniphore.wd503.myworkdayjobs.com/Uniphore",
+    "page": "https://uniphore.wd503.myworkdayjobs.com/wday/cxs/uniphore/Uniphore/jobs",
     "urls": []
   },
   {
@@ -67782,6 +67989,16 @@
     ]
   },
   {
+    "name": "webAI",
+    "ats": "ashby",
+    "identifier": "webAI",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/webAI",
+    "urls": [
+      "https://jobs.ashbyhq.com/webAI/571ff25a-c3ad-44f5-8f35-f4a7944899df"
+    ]
+  },
+  {
     "name": "webfx",
     "ats": "lever",
     "identifier": "webfx",
@@ -68231,6 +68448,7 @@
     "domain": "https://wgu.wd5.myworkdayjobs.com/external",
     "page": "https://wgu.wd5.myworkdayjobs.com/wday/cxs/wgu/external/jobs",
     "urls": [
+      "https://wgu.wd5.myworkdayjobs.com/External/job/Associate-Software-Engineer_JR-026835",
       "https://wgu.wd5.myworkdayjobs.com/external/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026548",
       "https://wgu.wd5.myworkdayjobs.com/external/job/Salt-Lake-City-UT/Data-Engineer_JR-026442",
       "https://wgu.wd5.myworkdayjobs.com/external/job/Salt-Lake-City-UT/IAR-Data-Analyst_JR-026205",
@@ -68408,7 +68626,9 @@
     "identifier": "wonderbotz.applytojob.com",
     "domain": "https://wonderbotz.applytojob.com",
     "page": "https://wonderbotz.applytojob.com/apply/jobs",
-    "urls": []
+    "urls": [
+      "https://wonderbotz.applytojob.com/apply/RrI9QanYDY"
+    ]
   },
   {
     "name": "workday",
