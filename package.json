@@ -10,6 +10,7 @@
     "jobctl": "tsx scripts/command/index.ts",
     "test": "vitest run",
     "test:ai-eval": "vitest run --config vitest.eval.config.mjs",
+    "test:contract": "vitest run --config vitest.integration.config.mjs --reporter=verbose src/modules/employer",
     "typecheck": "tsc --noEmit",
     "lint": "eslint ."
   },

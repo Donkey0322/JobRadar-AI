@@ -1,0 +1,27 @@
+name: Contract Check
+run-name: 🔌 Contract Check
+
+# Checks live career sites against the listing schemas. CI leaves these tests
+# out, so a rate limit or outage at a third-party site cannot fail it.
+on:
+  schedule:
+    - cron: "30 15 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup pnpm and Node
+        uses: ./.github/actions/setup-jobradar
+
+      - name: Check live response schemas
+        run: pnpm test:contract

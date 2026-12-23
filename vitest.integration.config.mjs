@@ -4,7 +4,11 @@ import { defineConfig } from "vitest/config";
 export default defineConfig({
   test: {
     environment: "node",
-    include: ["scripts/completion/test/**/*.integration.test.ts"],
+    // Each suite has its own needs, so pass a path to run one of them.
+    include: [
+      "scripts/completion/test/**/*.integration.test.ts",
+      "src/modules/employer/**/*.integration.test.ts",
+    ],
   },
   resolve: {
     alias: {

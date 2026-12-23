@@ -86,6 +86,7 @@ Automatic screening and qualifications use provider Batch APIs. A provider witho
 | [Publish data changes](./.github/workflows/publish-data.yml) | Direct pushes to board inputs or catalog files. A config or renderer change refreshes the board. Catalog changes, including archive-only changes, also trigger candidate selection |
 | [Publish Jobs](./.github/workflows/publish-jobs.yml) | Manual publication of `data_sha`, optionally starting at `from_sha`. Disable the `notify` input to refresh without sending |
 | [Maintenance](./.github/workflows/maintenance.yml) | Scheduled clean at midnight UTC on days 1, 15 and 29 when present. Manual options also include deduplication, company refresh and board refresh |
+| [Contract Check](./.github/workflows/contract-check.yml) | Mondays at 15:30 UTC or manually. Checks live career sites against the listing schemas with `pnpm test:contract`. A site that returns 429 or 5xx is skipped |
 
 Workflow schedules use UTC. The [routing script](./.github/scripts/workflow-route.mjs) recognizes the exact Jobs cron strings and checks California local time across daylight saving changes. Update both places together. Manual discovery bypasses that time gate. ATS discovery normally looks back two days, or three at the Monday midnight catch-up.
 

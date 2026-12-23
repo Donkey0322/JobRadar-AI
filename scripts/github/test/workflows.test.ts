@@ -895,6 +895,7 @@ describe("workflow inventory", () => {
       "batch.yml",
       "check-setup.yml",
       "ci.yml",
+      "contract-check.yml",
       "jobs.yml",
       "maintenance.yml",
       "publish-data.yml",
@@ -906,6 +907,8 @@ describe("workflow inventory", () => {
     expect(ci).toContain("pnpm typecheck");
     expect(ci).toContain("pnpm test");
     expect(ci).toContain("pnpm lint");
+    expect(ci).not.toContain("test:contract");
+    expect(workflow("contract-check.yml")).toContain("pnpm test:contract");
     expect(ci).toContain('"data/**"');
     expect(ci).toContain('"README.md"');
 

@@ -150,6 +150,7 @@ function listing(link: string): Opportunity {
 describe("alias batch and last-url delete", () => {
   afterEach(async () => {
     vi.restoreAllMocks();
+    vi.unstubAllGlobals();
     await rm(path.join(paths.root, "data"), { recursive: true, force: true });
   });
 
@@ -277,6 +278,8 @@ describe("alias batch and last-url delete", () => {
   });
 
   it("drops a catalog row stored under another URL when the last alias is deleted", async () => {
+    // Company mapping looks for a Greenhouse board on the posting page.
+    vi.stubGlobal("fetch", vi.fn().mockResolvedValue(new Response("", { status: 404 })));
     await mkdir(path.join(paths.root, "data"), { recursive: true });
     await urls.save(new Set([kept]));
     await opportunities.replace([listing(removed)]);

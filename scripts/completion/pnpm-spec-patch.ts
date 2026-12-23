@@ -31,7 +31,7 @@
  *
  *   EASY_COMPLETE_BUNDLE=<autocomplete bundle> \
  *   EASY_COMPLETE_PNPM_SPEC=<pnpm.js the app loads> \
- *   pnpm exec vitest run --config vitest.integration.config.mjs
+ *   pnpm exec vitest run --config vitest.integration.config.mjs scripts/completion
  */
 
 const INSTALLED_GENERATE_SPEC =

@@ -65,6 +65,7 @@ describe("jobctl maintenance commands", () => {
       "jobctl",
       "test",
       "test:ai-eval",
+      "test:contract",
       "typecheck",
       "lint",
     ]);

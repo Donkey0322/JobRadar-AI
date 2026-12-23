@@ -2,13 +2,16 @@
  * Contract tests — hit live endpoints and assert the raw response parses
  * successfully against the Zod response schema defined in each fetcher module.
  *
- * These tests require network access and are intentionally slow.
- * Run in isolation:
- *   pnpm vitest run src/modules/employer/listing/custom/test/fetch.test.ts
+ * These tests require network access and are intentionally slow, so `pnpm test`
+ * does not include them. Contract Check runs them weekly. Run them on purpose:
+ *   pnpm test:contract
+ *
+ * HTTP 429 and 5xx skip the test: the site gave no response to check. Any other
+ * failure, including a schema mismatch, fails it.
  */
 
 import * as cheerio from "cheerio";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, type TestContext } from "vitest";
 
 import type { ZodType } from "zod";
 
@@ -22,13 +25,28 @@ import { TikTokCompany, TikTokResponseSchema } from "../tiktok";
 
 const TIMEOUT = 30_000;
 
+type Skip = TestContext["skip"];
+
+/** Fetch once, without retries. Skip when the site is rate limiting or down. */
+async function fetchLive(
+  skip: Skip,
+  input: Parameters<typeof fetch>[0],
+  init?: RequestInit
+): Promise<Response> {
+  const res = await fetch(input, init);
+  skip(res.status === 429 || res.status >= 500, `site unavailable: HTTP ${res.status}`);
+  expect(res.ok, `HTTP ${res.status}`).toBe(true);
+
+  return res;
+}
+
 async function fetchJsonContract<T>(
+  skip: Skip,
   input: Parameters<typeof fetch>[0],
   schema: ZodType<T>,
   init?: RequestInit
 ): Promise<T> {
-  const res = await fetch(input, init);
-  expect(res.ok, `HTTP ${res.status}`).toBe(true);
+  const res = await fetchLive(skip, input, init);
 
   const result = schema.safeParse(await res.json());
   expect(result.success, JSON.stringify(result.error?.issues)).toBe(true);
@@ -47,8 +65,8 @@ async function fetchJsonContract<T>(
 describe("Amazon", () => {
   it(
     "response matches AmazonResponseSchema",
-    async () => {
-      const data = await fetchJsonContract(AmazonCompany.page, AmazonResponseSchema, {
+    async ({ skip }) => {
+      const data = await fetchJsonContract(skip, AmazonCompany.page, AmazonResponseSchema, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -71,12 +89,12 @@ describe("Amazon", () => {
 describe("Netflix", () => {
   it(
     "response matches NetflixResponseSchema",
-    async () => {
+    async ({ skip }) => {
       const url = new URL(NetflixCompany.page);
       url.searchParams.set("sort_by", "new");
       url.searchParams.set("num", "1");
 
-      const data = await fetchJsonContract(url, NetflixResponseSchema, {
+      const data = await fetchJsonContract(skip, url, NetflixResponseSchema, {
         headers: { Accept: "application/json" },
       });
 
@@ -95,8 +113,8 @@ describe("Netflix", () => {
 describe("TikTok", () => {
   it(
     "response matches TikTokResponseSchema",
-    async () => {
-      const data = await fetchJsonContract(TikTokCompany.page, TikTokResponseSchema, {
+    async ({ skip }) => {
+      const data = await fetchJsonContract(skip, TikTokCompany.page, TikTokResponseSchema, {
         method: "POST",
         headers: {
           accept: "*/*",
@@ -134,8 +152,8 @@ describe("TikTok", () => {
 describe("ByteDance", () => {
   it(
     "response matches ByteDanceResponseSchema",
-    async () => {
-      const data = await fetchJsonContract(ByteDanceCompany.page, ByteDanceResponseSchema, {
+    async ({ skip }) => {
+      const data = await fetchJsonContract(skip, ByteDanceCompany.page, ByteDanceResponseSchema, {
         method: "POST",
         headers: {
           accept: "*/*",
@@ -173,20 +191,18 @@ describe("ByteDance", () => {
 describe("Apple", () => {
   it(
     "first parsed job matches AppleJobSchema",
-    async () => {
+    async ({ skip }) => {
       const url = new URL(AppleCompany.page);
       url.searchParams.set("sort", "newest");
       url.searchParams.set("page", "1");
 
-      const res = await fetch(url.toString(), {
+      const res = await fetchLive(skip, url.toString(), {
         headers: {
           "User-Agent":
             "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/120 Safari/537.36",
           Accept: "text/html,application/xhtml+xml",
         },
       });
-
-      expect(res.ok, `HTTP ${res.status}`).toBe(true);
 
       const jobs = parseAppleJobs(await res.text());
 
@@ -203,14 +219,12 @@ describe("Apple", () => {
 describe("Google", () => {
   it(
     "first extracted job matches GoogleJobSchema",
-    async () => {
+    async ({ skip }) => {
       const url = new URL(GoogleCompany.page);
       url.searchParams.set("sort_by", "date");
       url.searchParams.set("page", "1");
 
-      const res = await fetch(url.toString());
-
-      expect(res.ok, `HTTP ${res.status}`).toBe(true);
+      const res = await fetchLive(skip, url.toString());
 
       const $ = cheerio.load(await res.text());
       const anchor = $("a[href*='jobs/results/']").first();
@@ -261,12 +275,10 @@ describe("Google", () => {
 describe("Meta", () => {
   it(
     "careers page loads and contains LSD token",
-    async () => {
-      const res = await fetch(MetaCompany.page, {
+    async ({ skip }) => {
+      const res = await fetchLive(skip, MetaCompany.page, {
         headers: { "user-agent": "Mozilla/5.0", accept: "text/html" },
       });
-
-      expect(res.ok, `HTTP ${res.status}`).toBe(true);
 
       const html = await res.text();
       const lsdPattern = /\["LSD",\[\],\{"token":"([^"]+)"\}|name="lsd"\s+value="([^"]+)"/;
