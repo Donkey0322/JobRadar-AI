@@ -1,1 +1,65 @@
-[]
+[
+  {
+    "name": "batches/lvwf06mxtux951kl44hqp44w074ahudd6ysv",
+    "submittedAt": "2026-12-23T23:59:00.145Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Recruiting.ultipro.com",
+        "role": "Data Analyst Intern",
+        "link": "https://recruiting.ultipro.com/vms1001vms/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b",
+        "location": "Houston, TX",
+        "postedAt": "2026-12-23T23:57:20.990Z",
+        "workId": "7811fa96-debf-499e-a49e-5ceaad4b3164"
+      },
+      {
+        "company": "PCL Construction",
+        "role": "Student AI Developer Intern",
+        "link": "https://careers.pcl.com/job/Edmonton-Student-AI-Developer-AB/1460986200",
+        "location": "Edmonton, Canada",
+        "postedAt": "2026-12-23T23:57:20.991Z",
+        "workId": "a5227a34-3a47-4960-9050-f74ce61cec67"
+      },
+      {
+        "company": "PlanetiQ",
+        "role": "Embedded Software Engineer",
+        "link": "https://planetiq.breezy.hr/p/b6db8f4ee7dd-entry-level-embedded-software-engineer",
+        "location": "Golden, CO",
+        "postedAt": "2026-12-23T23:57:20.991Z",
+        "workId": "cf172b60-58d9-4592-bfad-20b8b7d57782"
+      },
+      {
+        "company": "PlanetiQ",
+        "role": "Full-Stack Software Engineer",
+        "link": "https://planetiq.breezy.hr/p/5df2cc644ea5-entry-level-full-stack-software-engineer",
+        "location": "Golden, CO",
+        "postedAt": "2026-12-23T23:57:20.991Z",
+        "workId": "87da68cc-7229-41d8-99e5-bef53c36a96d"
+      },
+      {
+        "company": "Cognitiv",
+        "role": "New Grad 2027: Machine Learning Engineer, Features",
+        "link": "https://job-boards.greenhouse.io/cognitiv/jobs/4567394009",
+        "location": "San Mateo, CA",
+        "postedAt": "2026-12-23T23:57:20.991Z",
+        "workId": "20f8302d-167a-4b20-b827-a42cd01d065c"
+      },
+      {
+        "company": "KIPP DC",
+        "role": "Data Analyst Intern",
+        "link": "https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027",
+        "location": "Washington, DC",
+        "postedAt": "2026-12-23T23:57:20.991Z",
+        "workId": "f8e76dfe-d5dd-40b3-b1b3-785a303346d3"
+      },
+      {
+        "company": "Genuine Parts Company",
+        "role": "Software Engineer 1",
+        "link": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860",
+        "location": "Birmingham, AL",
+        "postedAt": "2026-12-23T23:57:20.991Z",
+        "workId": "70f2f276-09ef-4985-ae69-906d619f4319"
+      }
+    ]
+  }
+]
