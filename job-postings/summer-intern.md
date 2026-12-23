@@ -14,6 +14,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Tapestry</td>
+      <td width="420" align="left" valign="top">Software Engineer Intern, Backend</td>
+      <td width="180" align="left" valign="top">New York, NY</td>
+      <td width="120" align="left" valign="top"><a href="https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top">Dec 22</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Micron</td>
       <td width="420" align="left" valign="top">Intern - System Engineer, HBM</td>
       <td width="180" align="left" valign="top">Boise, ID</td>
@@ -2106,17 +2113,10 @@
       <td width="120" align="left" valign="top"><a href="https://careers.jhuapl.edu/jobs/59991?icims=1"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Dec 7</td>
     </tr>
-    <tr>
-      <td width="180" align="left" valign="top">L3Harris</td>
-      <td width="420" align="left" valign="top">Systems Engineering Intern</td>
-      <td width="180" align="left" valign="top">Forest, VA</td>
-      <td width="120" align="left" valign="top"><a href="https://jobs.l3harris.com/job/Forest-Systems-Engineering-Intern-VA-24551/1412833300/"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="120" align="left" valign="top">Dec 7</td>
-    </tr>
   </tbody>
 </table>
-<p><sub>Showing 300 of 2,712 opportunities in this section.</sub></p>
+<p><sub>Showing 300 of 2,713 opportunities in this section.</sub></p>
 
 ---
 
-<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-23T00:34:55.850Z</code></sub>
+<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-23T00:36:56.687Z</code></sub>
