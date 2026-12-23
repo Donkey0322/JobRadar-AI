@@ -57321,8 +57321,8 @@
     "name": "sec",
     "ats": "workday",
     "identifier": "sec-samsung_careers",
-    "domain": "https://sec.wd3.myworkdayjobs.com/samsung_careers",
-    "page": "https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/samsung_careers/jobs",
+    "domain": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers",
+    "page": "https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs",
     "urls": [
       "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Software-Developer-Engineer_R122139",
       "https://sec.wd3.myworkdayjobs.com/samsung_careers/job/12100-Samsung-Blvd-Austin-TX-USA/Cyber-Security-Engineer_R118362",
@@ -68445,8 +68445,8 @@
     "name": "wgu",
     "ats": "workday",
     "identifier": "wgu-external",
-    "domain": "https://wgu.wd5.myworkdayjobs.com/external",
-    "page": "https://wgu.wd5.myworkdayjobs.com/wday/cxs/wgu/external/jobs",
+    "domain": "https://wgu.wd5.myworkdayjobs.com/External",
+    "page": "https://wgu.wd5.myworkdayjobs.com/wday/cxs/wgu/External/jobs",
     "urls": [
       "https://wgu.wd5.myworkdayjobs.com/External/job/Associate-Software-Engineer_JR-026835",
       "https://wgu.wd5.myworkdayjobs.com/external/job/Salt-Lake-City-UT/Associate-Software-Engineer_JR-026548",
