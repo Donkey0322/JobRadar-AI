@@ -1877,5 +1877,6 @@
 {"company":"TTP","role":"Secure AI Platform Engineer","link":"https://jobs.smartrecruiters.com/TTP1/744000168765731","location":"Melbourn, England, United Kingdom","country":"UK","postedAt":"2026-12-23T15:48:27.346Z","expired":false},
 {"company":"TTP","role":"Data Engineer – AI & Knowledge Systems","link":"https://jobs.smartrecruiters.com/TTP1/744000168766624","location":"Cambridge, England, United Kingdom","country":"UK","postedAt":"2026-12-23T15:48:27.346Z","expired":false},
 {"company":"TTP","role":"AI & Application Security Engineer","link":"https://jobs.smartrecruiters.com/TTP1/744000168765920","location":"Melbourn, England, United Kingdom","country":"UK","postedAt":"2026-12-23T15:48:27.346Z","expired":false},
-{"company":"TTP","role":"Forward Deployed AI Engineer","link":"https://jobs.smartrecruiters.com/TTP1/744000168765681","location":"Cambridge, England, United Kingdom","country":"UK","postedAt":"2026-12-23T15:48:27.346Z","expired":false}
+{"company":"TTP","role":"Forward Deployed AI Engineer","link":"https://jobs.smartrecruiters.com/TTP1/744000168765681","location":"Cambridge, England, United Kingdom","country":"UK","postedAt":"2026-12-23T15:48:27.346Z","expired":false},
+{"company":"Amazon","role":"Software Development Engineer, Kiro","link":"https://amazon.jobs/en/jobs/10630465","location":"US, WA, Seattle","country":"USA","postedAt":"2026-12-23T15:48:27.345Z","expired":false,"jd":null,"stop":{"reason":"undetermined","code":404,"failure":"closed","at":"2026-12-23T15:50:09.701Z"}}
 ]

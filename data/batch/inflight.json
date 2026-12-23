@@ -1,1 +1,216 @@
-[]
+[
+  {
+    "name": "batches/1m7g39u1yztzl83ahcbwc3o1oka55k83aien",
+    "submittedAt": "2026-12-23T15:50:14.012Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Caci",
+        "role": "Technical Intelligence Analyst (Radar & EW Systems) Journeyman",
+        "link": "https://searchcareers.caci.com/careers/job/1443155357859?domain=caci.com&8fold_id=1443155357859",
+        "location": "Aberdeen Proving Ground, MD, US",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.345Z",
+        "workId": "85afaf02-37bd-4775-8db3-715804c2b941"
+      },
+      {
+        "company": "Ford Global",
+        "role": "SAP Security Engineer, Ford Energy",
+        "link": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74883",
+        "location": "Dearborn, MI, United States",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.345Z",
+        "workId": "8b6fc064-2dc0-49cd-9d43-f43d5c316aa0"
+      },
+      {
+        "company": "Google",
+        "role": "Cloud Platforms and Infrastructure Engineer, PSO NorthAm",
+        "link": "https://www.google.com/about/careers/applications/jobs/results/114576367210635974-cloud-platforms-and-infrastructure-engineer-pso-northam?sort_by=date&page=1",
+        "location": "Atlanta, GA, USA; Austin, TX, USA; +5 more; +4 more",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.345Z",
+        "workId": "a14199ac-4bc1-448e-81ec-d58885e272c5"
+      },
+      {
+        "company": "Jobgether",
+        "role": "AI-Enabled Business Development Specialist",
+        "link": "https://jobs.lever.co/jobgether/a0f7c710-0929-49d8-a66a-f34bbcbb5789",
+        "location": "US",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.345Z",
+        "workId": "b38938b2-d2b2-4ed3-bdc9-4b6b3066150e"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Full Stack Developer",
+        "link": "https://jobs.lever.co/jobgether/210ec97a-6dcd-4d00-9820-980d5d002ece",
+        "location": "US",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.345Z",
+        "workId": "edd3e284-c480-4f14-b10d-23f9ad38fa81"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.lever.co/jobgether/c535f9b1-2b53-4e01-8abc-fa8ad5c75029",
+        "location": "US",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.345Z",
+        "workId": "f0290a14-369a-45ab-949a-7e88b3de2d21"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Platform Engineer",
+        "link": "https://jobs.lever.co/jobgether/cf312b5d-0506-4470-b2cf-b577b14466da",
+        "location": "US",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.345Z",
+        "workId": "053b0f1a-a00d-4a2f-b636-aa8870ccce79"
+      },
+      {
+        "company": "BAE Systems",
+        "role": "Data Scientist (Expert)",
+        "link": "https://jobs.baesystems.com/global/en/job/134355BR?ph_id=134355BR",
+        "location": "Herndon, Virginia, United States",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.345Z",
+        "workId": "7d158613-e59c-456a-8026-60aef94e380c"
+      },
+      {
+        "company": "BAE Systems",
+        "role": "System Safety Engineer",
+        "link": "https://jobs.baesystems.com/global/en/job/133958BR?ph_id=133958BR",
+        "location": "Washington, District Of Columbia, United States",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.346Z",
+        "workId": "9e71100b-b666-4161-b347-0e38595a07ce"
+      },
+      {
+        "company": "BAE Systems",
+        "role": "Software Developer (Expert)",
+        "link": "https://jobs.baesystems.com/global/en/job/134357BR?ph_id=134357BR",
+        "location": "Herndon, Virginia, United States",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.346Z",
+        "workId": "e59713d4-0a53-4830-ae1c-e3ecedaa6920"
+      },
+      {
+        "company": "BAE Systems",
+        "role": "Systems Engineering Internship - Summer 2027",
+        "link": "https://jobs.baesystems.com/global/en/job/134135BR?ph_id=134135BR",
+        "location": "Hudson, New Hampshire, United States",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.346Z",
+        "workId": "e1c78c29-e75a-4b23-9103-bd24b8373adb"
+      },
+      {
+        "company": "L3harris",
+        "role": "Specialist, Software Engineering",
+        "link": "https://careers.l3harris.com/job/palm-bay/specialist-software-engineering/4832/104968395856",
+        "location": "Palm Bay, Brevard, FL",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.346Z",
+        "workId": "2ab1903f-077a-43dc-adf0-5f45e213fd3d"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Systems Engineering Asc Mgr - L4",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478470612?domain=lockheedmartin.com&8fold_id=996478470612",
+        "location": "Littleton, CO",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.346Z",
+        "workId": "98fa6490-b395-45db-ba44-efdfc1f85bbd"
+      },
+      {
+        "company": "Lockheedmartin",
+        "role": "Software Engineer Sr - E3",
+        "link": "https://lockheedmartin.eightfold.ai/careers/job/996478695797?domain=lockheedmartin.com&8fold_id=996478695797",
+        "location": "Huntsville, AL",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.346Z",
+        "workId": "e8e869e9-f29d-492d-bf83-b411919451f1"
+      },
+      {
+        "company": "Lyft",
+        "role": "Data Scientist, Causal Inference - Lyft Go",
+        "link": "https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002",
+        "location": "San Francisco, CA",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.346Z",
+        "workId": "fc554aa6-d155-472e-abc0-5f8aa5f4e0f9"
+      },
+      {
+        "company": "Lyft",
+        "role": "Data Scientist, Causal Inference - Lyft Go",
+        "link": "https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002",
+        "location": "New York, NY",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.346Z",
+        "workId": "3094d765-f25b-458b-a34f-33a34a35c328"
+      },
+      {
+        "company": "Mitsubishi Heavy Industries, Ltd.",
+        "role": "Salesforce System Developer & Administrator",
+        "link": "https://mhicareers.com/job/Lake-Mary-Salesforce-System-Developer-&-Administrator-FL-32746/1469066233/",
+        "location": "Lake Mary, FL, US, 32746",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.346Z",
+        "workId": "574bdc08-37be-4396-b05e-6d788470ea68"
+      },
+      {
+        "company": "SAIC",
+        "role": "Systems Engineer",
+        "link": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620273",
+        "location": "Little Rock, AR, United States",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.346Z",
+        "workId": "4c9c917e-309d-4214-a735-633bae20ffa0"
+      },
+      {
+        "company": "Schonfeld",
+        "role": "Data Analyst",
+        "link": "https://job-boards.greenhouse.io/schonfeld/jobs/8511406",
+        "location": "New York, New York, United States",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.346Z",
+        "workId": "32b570d4-c50a-4c2a-98c9-e360837687d6"
+      },
+      {
+        "company": "Spscommerce",
+        "role": "Software Engineer Intern",
+        "link": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
+        "location": "US MN Minneapolis Office",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.346Z",
+        "workId": "d1893b88-95b4-4125-a695-9c58692e1f92"
+      },
+      {
+        "company": "Starbucks",
+        "role": "full stack engineer I, Data & AI Experience Engineering (Seattle, WA)",
+        "link": "https://apply.starbucks.com/careers/job/481082499488?domain=starbucks.com&8fold_id=481082499488",
+        "location": "2401 Utah Ave S #800, Seattle, Washington, United States",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.346Z",
+        "workId": "329cab3a-f624-46ae-b625-33e78524d612"
+      },
+      {
+        "company": "United Educators",
+        "role": "Data Engineering Intern",
+        "link": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007",
+        "location": "Bethesda, Maryland",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.346Z",
+        "workId": "e533db58-a245-4a41-b33f-4a829c67f8e6"
+      },
+      {
+        "company": "Wyetech",
+        "role": "CSWE3-Cloud Software Engineer – AWS DevOps & CI/CD",
+        "link": "https://wyetech.applytojob.com/apply/06aJ06L41u",
+        "location": "Annapolis Junction, MD",
+        "country": "USA",
+        "postedAt": "2026-12-23T15:48:27.346Z",
+        "workId": "5a344ba6-4639-4d9a-8b9b-15ddeeb96d10"
+      }
+    ]
+  }
+]
