@@ -14,6 +14,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Zendrop</td>
+      <td width="420" align="left" valign="top">AI-First Fullstack Developer 🛂<br /><img height="18" alt="citizen only" src="https://img.shields.io/badge/citizen%20only-ff6b6b?style=plastic" /> <img height="18" alt="no visa" src="https://img.shields.io/badge/no%20visa-60a5fa?style=plastic" /></td>
+      <td width="180" align="left" valign="top">West Palm Beach, FL</td>
+      <td width="120" align="left" valign="top"><a href="https://zendrop.bamboohr.com/careers/53"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top">Dec 22</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Nc</td>
       <td width="420" align="left" valign="top">Business Systems Analyst I (Wake County) -- Temporary</td>
       <td width="180" align="left" valign="top">Raleigh, NC</td>
@@ -2106,17 +2113,10 @@
       <td width="120" align="left" valign="top"><a href="https://johndeere.eightfold.ai/careers/job/137484852441?domain=johndeere.com&amp;8fold_id=137484852441"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Dec 9</td>
     </tr>
-    <tr>
-      <td width="180" align="left" valign="top">Lockheedmartin</td>
-      <td width="420" align="left" valign="top">Software Engineer Asc - Early Career<br /><img height="18" alt="citizen only" src="https://img.shields.io/badge/citizen%20only-ff6b6b?style=plastic" /></td>
-      <td width="180" align="left" valign="top">Orlando, FL</td>
-      <td width="120" align="left" valign="top"><a href="https://lockheedmartin.eightfold.ai/careers/job/996477795467?domain=lockheedmartin.com&amp;8fold_id=996477795467"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="120" align="left" valign="top">Dec 9</td>
-    </tr>
   </tbody>
 </table>
-<p><sub>Showing 300 of 4,441 opportunities in this section.</sub></p>
+<p><sub>Showing 300 of 4,442 opportunities in this section.</sub></p>
 
 ---
 
-<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-23T03:58:09.592Z</code></sub>
+<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-23T04:00:28.888Z</code></sub>
