@@ -806,6 +806,7 @@
       "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Dir--Software-Development_R171468",
       "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Founding-Full-Stack-Engineer--Creator-Services_R171895",
       "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Software-Development-Engineer-4_R171262",
+      "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
       "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519",
       "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Security-Engineer_R173001",
       "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666",
@@ -8242,6 +8243,7 @@
       "https://apply.workable.com/digital-control/j/AB9A181560",
       "https://apply.workable.com/digital-control/j/AB9A181560/apply",
       "https://apply.workable.com/evolv-technology/j/164E81E772/apply",
+      "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
       "https://apply.workable.com/falcomm/j/41F139E6F7/apply",
       "https://apply.workable.com/falcomm/j/64D0E86EFE",
       "https://apply.workable.com/falcomm/j/64D0E86EFE/apply",
@@ -8265,6 +8267,7 @@
       "https://apply.workable.com/j/E81C7F7D3B",
       "https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply",
       "https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F",
+      "https://apply.workable.com/neurohire-dot-a-i/j/18DFD3E095",
       "https://apply.workable.com/neurohire-dot-a-i/j/59974A3466",
       "https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE",
       "https://apply.workable.com/persimmons-ai/j/E8AF3CDFB3",
@@ -13902,6 +13905,16 @@
     "urls": [
       "https://job-boards.greenhouse.io/businessolverinvitationonly/jobs/7564864",
       "https://job-boards.greenhouse.io/businessolverinvitationonly/jobs/8189738"
+    ]
+  },
+  {
+    "name": "bydeluxe",
+    "ats": "workday",
+    "identifier": "bydeluxe-deluxe_external",
+    "domain": "https://bydeluxe.wd5.myworkdayjobs.com/Deluxe_External",
+    "page": "https://bydeluxe.wd5.myworkdayjobs.com/wday/cxs/bydeluxe/Deluxe_External/jobs",
+    "urls": [
+      "https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016578"
     ]
   },
   {
@@ -21960,6 +21973,16 @@
     ]
   },
   {
+    "name": "cognitiv",
+    "ats": "greenhouse",
+    "identifier": "cognitiv",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/cognitiv/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/cognitiv/jobs/4567394009"
+    ]
+  },
+  {
     "name": "cohere",
     "ats": "ashby",
     "identifier": "cohere",
@@ -29183,6 +29206,16 @@
     ]
   },
   {
+    "name": "frostbank",
+    "ats": "workday",
+    "identifier": "frostbank-external",
+    "domain": "https://frostbank.wd5.myworkdayjobs.com/External",
+    "page": "https://frostbank.wd5.myworkdayjobs.com/wday/cxs/frostbank/External/jobs",
+    "urls": [
+      "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568"
+    ]
+  },
+  {
     "name": "fspco-op012325",
     "ats": "greenhouse",
     "identifier": "fspco-op012325",
@@ -30502,6 +30535,7 @@
     "domain": "https://genpt.wd1.myworkdayjobs.com/careers",
     "page": "https://genpt.wd1.myworkdayjobs.com/wday/cxs/genpt/careers/jobs",
     "urls": [
+      "https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860",
       "https://genpt.wd1.myworkdayjobs.com/careers/job/Atlanta-GA-USA/System-Support-Analyst---Global-Industrial_R26_0000031852",
       "https://genpt.wd1.myworkdayjobs.com/careers/job/Birmingham-AL-USA/BI-Data-Analyst_R26_0000026974",
       "https://genpt.wd1.myworkdayjobs.com/careers/job/Birmingham-AL-USA/BI-Data-Analyst_R26_0000027053",
@@ -35289,6 +35323,7 @@
       "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/CAD-EDA-Tools-Software-Engineer_JR0288234-1",
       "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-PhD-Intern_JR0286730",
       "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/Software-Application-Development-Engineer_JR0288523",
+      "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0290324",
       "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887",
       "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Engineering-PhD-Intern-New-2027_JR0287458-1",
       "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/System-Technology---Research-Engineer--PhD-Intern-_JR0286791",
@@ -39129,6 +39164,16 @@
       "https://jobs.smartrecruiters.com/Kioxia/744000151102382",
       "https://jobs.smartrecruiters.com/Kioxia/744000162174521",
       "https://jobs.smartrecruiters.com/Kioxia/744000162785519"
+    ]
+  },
+  {
+    "name": "KIPP DC",
+    "ats": "jazzhr",
+    "identifier": "kippdc.applytojob.com",
+    "domain": "https://kippdc.applytojob.com",
+    "page": "https://kippdc.applytojob.com/apply/jobs",
+    "urls": [
+      "https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027"
     ]
   },
   {
@@ -46500,6 +46545,7 @@
       "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Oakville-ON/Business-Insights-Data-Developer_R2616131-1",
       "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Pune-India/AI-Developer-1_R2617120",
       "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Pune-India/Data-Analyst---Indirect-Procurement_R2617984",
+      "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Remote-Pennsylvania/Engineer-I--Full-Stack-Engineering_R2621677-1",
       "https://myhrabc.wd5.myworkdayjobs.com/global/job/NCEE--Poland--Remote/Site-Reliability-Engineer_R265182",
       "https://myhrabc.wd5.myworkdayjobs.com/global/job/Remote-Poland/Software-Engineer-1_R2616789"
     ]
@@ -51082,6 +51128,16 @@
     ]
   },
   {
+    "name": "PCL Construction",
+    "ats": "successfactors",
+    "identifier": "careers.pcl.com",
+    "domain": "https://careers.pcl.com",
+    "page": "https://careers.pcl.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers.pcl.com/job/Edmonton-Student-AI-Developer-AB/1460986200"
+    ]
+  },
+  {
     "name": "pdtpartners",
     "ats": "greenhouse",
     "identifier": "pdtpartners",
@@ -51928,6 +51984,17 @@
     "urls": [
       "https://jobs.ashbyhq.com/plaid/664df3be-6be0-432f-8a35-ec7af986fd0d",
       "https://jobs.ashbyhq.com/plaid/7e10c0b5-a09a-4e07-aaa8-899a7f82a0c9"
+    ]
+  },
+  {
+    "name": "planetiq.breezy.hr",
+    "ats": "none",
+    "identifier": "planetiq.breezy.hr",
+    "domain": "https://planetiq.breezy.hr",
+    "page": "",
+    "urls": [
+      "https://planetiq.breezy.hr/p/5df2cc644ea5-entry-level-full-stack-software-engineer",
+      "https://planetiq.breezy.hr/p/b6db8f4ee7dd-entry-level-embedded-software-engineer"
     ]
   },
   {
@@ -53916,7 +53983,8 @@
       "https://recruiting.ultipro.com/ame1095achm/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f4a85f67-8ec0-4763-89e3-64742aaf23e0",
       "https://recruiting.ultipro.com/asc1003/JobBoard/57b0d3c6-a250-9a6a-7787-1093a619de01/OpportunityDetail?opportunityId=df8da3fd-cd4d-48ac-a5fa-b519199f9389",
       "https://recruiting.ultipro.com/for1024frtf/JobBoard/10967d5b-ac04-43a2-81f2-e75751559c2c/OpportunityDetail?opportunityId=601c6970-e03c-4729-a394-2b475070fa7b",
-      "https://recruiting.ultipro.com/nce1000ncem/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354"
+      "https://recruiting.ultipro.com/nce1000ncem/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354",
+      "https://recruiting.ultipro.com/vms1001vms/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b"
     ]
   },
   {
