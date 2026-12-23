@@ -5095,6 +5095,7 @@
       "https://www.amazon.jobs/en/jobs/10502826/post-silicon-systems-validation-engineer-i-annapurna-labs",
       "https://www.amazon.jobs/en/jobs/10557132/security-engineer-2027-us",
       "https://www.amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us",
+      "https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
       "https://www.amazon.jobs/en/jobs/3101249/software-development-engineer-internship-winter-2026-us",
       "https://www.amazon.jobs/en/jobs/3136815/robotics-software-development-engineer-intern-2026-toronto"
     ]
@@ -25843,6 +25844,16 @@
     ]
   },
   {
+    "name": "Encepta",
+    "ats": "bamboohr",
+    "identifier": "encepta",
+    "domain": "https://encepta.bamboohr.com",
+    "page": "https://encepta.bamboohr.com/careers/list",
+    "urls": [
+      "https://encepta.bamboohr.com/careers/189"
+    ]
+  },
+  {
     "name": "endeavorai",
     "ats": "ashby",
     "identifier": "endeavorai",
@@ -38619,7 +38630,8 @@
     "page": "https://api.lever.co/v0/postings/kepler?mode=json",
     "urls": [
       "https://jobs.lever.co/kepler/0e996df4-b304-45e1-9ef5-c75a2a6710fa",
-      "https://jobs.lever.co/kepler/5514238a-8301-49f1-8116-26d38ea0900c"
+      "https://jobs.lever.co/kepler/5514238a-8301-49f1-8116-26d38ea0900c",
+      "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7"
     ]
   },
   {
@@ -61270,6 +61282,16 @@
     ]
   },
   {
+    "name": "Tangram Flex",
+    "ats": "bamboohr",
+    "identifier": "tangramflex",
+    "domain": "https://tangramflex.bamboohr.com",
+    "page": "https://tangramflex.bamboohr.com/careers/list",
+    "urls": [
+      "https://tangramflex.bamboohr.com/careers/157/"
+    ]
+  },
+  {
     "name": "tanium",
     "ats": "greenhouse",
     "identifier": "tanium",
@@ -61281,6 +61303,16 @@
       "https://job-boards.greenhouse.io/tanium/jobs/8181017",
       "https://job-boards.greenhouse.io/tanium/jobs/8232146",
       "https://job-boards.greenhouse.io/tanium/jobs/8335066"
+    ]
+  },
+  {
+    "name": "tapestryenergy",
+    "ats": "greenhouse",
+    "identifier": "tapestryenergy",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/tapestryenergy/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002"
     ]
   },
   {
@@ -63638,6 +63670,7 @@
     "domain": "https://tmobile.wd1.myworkdayjobs.com/External",
     "page": "https://tmobile.wd1.myworkdayjobs.com/wday/cxs/tmobile/External/jobs",
     "urls": [
+      "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505",
       "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ380650",
       "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ380652",
       "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Software-Engineer_REQ380065-1",
