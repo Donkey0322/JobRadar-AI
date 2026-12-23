@@ -1,1 +1,64 @@
-[]
+[
+  {
+    "name": "batches/oqa7gga78tynkd47ii5a45yyt30hqtmrsrcm",
+    "submittedAt": "2026-12-23T19:49:19.487Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Jobs.nvidia.com",
+        "role": "New Grad 2027: Software Engineer, Full Stack",
+        "link": "https://jobs.nvidia.com/careers/job/893399525317",
+        "location": "Santa Clara, CA",
+        "postedAt": "2026-12-23T19:47:45.958Z",
+        "workId": "70a2772f-ea26-4932-9112-bcf0b965591d"
+      },
+      {
+        "company": "Veolia",
+        "role": "Manufacturing Software Engineer Intern",
+        "link": "https://jobs.smartrecruiters.com/Veolia/744000168774989",
+        "location": "Boulder, CO",
+        "postedAt": "2026-12-23T19:47:45.959Z",
+        "workId": "7eba3be6-cdc3-4f3b-b54e-bd2f63177707"
+      },
+      {
+        "company": "Aflac",
+        "role": "IT Data Engineer 1 - AI/LLM",
+        "link": "https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors",
+        "location": "Remote in USAUnited States",
+        "postedAt": "2026-12-23T19:47:45.959Z",
+        "workId": "7e6d15f9-ac4e-4b15-827c-64ed735d1e6b"
+      }
+    ]
+  },
+  {
+    "name": "batches/wwmmjw8o5pdwala8bp716b887an9160ibfms",
+    "submittedAt": "2026-12-23T19:49:22.700Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Neurocrine Biosciences",
+        "role": "R&D IT Analyst & Applied AI Intern",
+        "link": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599",
+        "location": "San Diego, CA",
+        "postedAt": "2026-12-23T19:47:45.959Z",
+        "workId": "05f8b317-1928-4a71-89aa-2403195b028a"
+      },
+      {
+        "company": "Neurocrine Biosciences",
+        "role": "Clinical Solutions Data Engineering Intern",
+        "link": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597",
+        "location": "San Diego, CA",
+        "postedAt": "2026-12-23T19:47:45.959Z",
+        "workId": "25085177-a153-4d6a-b403-f23293de1da9"
+      },
+      {
+        "company": "Motorola Solutions",
+        "role": "Data Scientist Intern",
+        "link": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914",
+        "location": "Schaumburg, IL",
+        "postedAt": "2026-12-23T19:47:45.959Z",
+        "workId": "416ddd38-986d-4e8c-997e-5979807c4369"
+      }
+    ]
+  }
+]
