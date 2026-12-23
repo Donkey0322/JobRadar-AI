@@ -69005,6 +69005,16 @@
     ]
   },
   {
+    "name": "Zendrop",
+    "ats": "bamboohr",
+    "identifier": "zendrop",
+    "domain": "https://zendrop.bamboohr.com",
+    "page": "https://zendrop.bamboohr.com/careers/list",
+    "urls": [
+      "https://zendrop.bamboohr.com/careers/53"
+    ]
+  },
+  {
     "name": "Zensar",
     "ats": "oraclecloud",
     "identifier": "fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com",
