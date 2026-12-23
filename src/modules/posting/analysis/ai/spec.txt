@@ -25,6 +25,8 @@ Return:
 - false only if the description itself says that citizenship, permanent residency, or clearance is not required
 - null in every other case, including when the description never mentions them
 
+A required clearance counts as true wherever it appears, including a data field such as "Minimum Clearance Required: Secret", and when the candidate only has to be able to obtain it.
+A job also counts as true when employment is conditional on access to export-controlled information.
 Do not treat general work authorization, legal right to work, or employment eligibility as citizenship requirement.
 The absence of a citizenship requirement is null, not false.
 A description that only discusses work authorization, visa sponsorship, CPT, or OPT is also null.
@@ -164,6 +166,7 @@ Return "entry level" if the role explicitly targets:
 - campus hiring
 - early career programs
 - 0-2 years of experience
+- 1+ years, or a range that starts at 0 or 1 year, such as 1-3 or 1-4 years, as the overall experience requirement
 - no professional experience required
 - internship, coursework, academic, or project experience accepted
 
