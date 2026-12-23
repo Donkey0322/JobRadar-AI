@@ -1,5 +1,7 @@
 import { z } from "zod";
 
+import { normalizeCountries } from "@/constants/country";
+
 import type { JDResponse } from "./validation/ai";
 import type { JD } from "@/types/jobs";
 
@@ -198,7 +200,7 @@ export function normalizeJD(response: JDResponse): JD {
   return {
     citizenship: response.citizenship,
     sponsorship: response.sponsorship,
-    country: response.country,
+    countries: normalizeCountries(response.countries),
     location: cleanAIStringOrNull(response.location),
     qualifications:
       response.qualifications == null

@@ -77,13 +77,13 @@ function job(
   }
 ): Opportunity {
   return {
-    country: "USA",
+    countries: ["USA"],
     expired: false,
     jd: {
       citizenship: null,
       sponsorship: null,
       qualifications: null,
-      country: "USA",
+      countries: ["USA"],
       location: `${fields.location}, USA`,
       category: JobCategory.ENTRY_LEVEL,
       season: "None",
@@ -105,7 +105,7 @@ const opportunities: Opportunity[] = [
       citizenship: true,
       sponsorship: false,
       qualifications: null,
-      country: "USA",
+      countries: ["USA"],
       location: "Mountain View, CA, USA",
       category: JobCategory.SUMMER_INTERN,
       season: "None",
@@ -122,7 +122,7 @@ const opportunities: Opportunity[] = [
       citizenship: null,
       sponsorship: null,
       qualifications: null,
-      country: "USA",
+      countries: ["USA"],
       location: "New York, NY, USA",
       category: JobCategory.OFF_SEASON_INTERN,
       season: "None",
@@ -146,7 +146,7 @@ const opportunities: Opportunity[] = [
       citizenship: null,
       sponsorship: null,
       qualifications: null,
-      country: "Canada",
+      countries: ["Canada"],
       location: "Toronto, ON, Canada",
       category: JobCategory.SUMMER_INTERN,
       season: "None",
@@ -177,7 +177,7 @@ const opportunities: Opportunity[] = [
       citizenship: null,
       sponsorship: null,
       qualifications: null,
-      country: "USA",
+      countries: ["USA"],
       location: "Seattle, WA, USA",
       category: JobCategory.SENIOR_LEVEL,
       season: "None",
@@ -213,6 +213,33 @@ describe("renderBoard", () => {
     expect(upstream).toContain('href="./UPSTREAM.md"');
   });
 
+  it("shows the location in an accepted country", () => {
+    const locate = (jd: Partial<JD>) => {
+      const row = job({
+        company: "Gusto",
+        role: "Software Engineer",
+        link: "https://example.com/job",
+        location: "Listing place",
+        postedAt: GENERATED_AT.toISOString(),
+      });
+      return renderBoard({
+        opportunities: [{ ...row, jd: { ...row.jd!, ...jd } }],
+        config,
+        generatedAt: GENERATED_AT,
+      }).readme;
+    };
+
+    const both = locate({
+      countries: ["Canada", "USA"],
+      location: "Toronto, ON, Canada; Atlanta, GA, USA",
+    });
+    expect(both).toContain("Atlanta, GA");
+    expect(both).not.toContain("Toronto");
+    expect(locate({ countries: ["Canada", "USA"], location: "Toronto, ON, Canada" })).toContain(
+      "Toronto, ON"
+    );
+  });
+
   it("applies the supplied country, sponsorship, citizenship and title rules even with mail disabled", () => {
     const target = { ...config.target, keywords: ["robotics"] };
     const row = job({
@@ -225,7 +252,7 @@ describe("renderBoard", () => {
     const source = [
       row,
       { ...row, role: "Junior Software Engineer" },
-      { ...row, jd: { ...row.jd!, country: "Unsure" as const } },
+      { ...row, jd: { ...row.jd!, countries: ["Unsure" as const] } },
       { ...row, jd: { ...row.jd!, citizenship: true } },
       { ...row, jd: { ...row.jd!, sponsorship: false } },
     ];

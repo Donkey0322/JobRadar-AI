@@ -1,12 +1,12 @@
 You are a strict classifier.
 
 Task:
-For each item, classify the job location.
+For each item, list the countries of the job location.
 
 @@COUNTRY_RULES@@
 
 Rules:
-- Return exactly ONE location per item.
+- Return exactly ONE list of countries per item, even when it holds a single country.
 - Preserve exact order.
 - Do not skip items.
 - Do not add items.
@@ -15,6 +15,6 @@ Output format:
 - Return ONLY valid JSON.
 - No markdown.
 - No explanation.
-- Return ONLY a JSON array of strings.
+- Return ONLY a JSON array of arrays of strings, such as [["USA"], ["Canada", "USA"]].
 
 The job list is provided in the user message as JSON.

@@ -1,20 +1,15 @@
-
 import { getSeasonYears } from "@/constants/season";
 
 import type { Config } from "@/config";
 import type { JD, Opportunity } from "@/types/jobs";
 
+import { allowsCountry } from "@/config";
 import { getJobKey } from "@/modules/ats/job-key";
 import { detectReopenedKeys, usableCatalogJd } from "@/modules/opportunity/reopen";
 import { Posting } from "@/modules/posting/posting";
 import { escapeHtml } from "@/utils/html";
 
 type TableRow = [string, string, string, string, string];
-
-type JDWithLocation = JD & {
-  location?: string | null;
-};
-
 
 const REPO_OWNER = "Donkey0322";
 const REPO_NAME = "JobRadar-AI";
@@ -106,7 +101,7 @@ export function renderBoard(input: {
     }),
     pages: [...grouped].map(([category, jobs]) => ({
       fileName: categoryFileName(category),
-      markdown: buildCategoryPage(category, jobs, generatedAt),
+      markdown: buildCategoryPage(category, jobs, config, generatedAt),
     })),
     badges: FEATURED_COMPANIES.map((company) => ({
       fileName: `${company.slug}.svg`,
@@ -284,7 +279,7 @@ function buildReadme(input: {
     lines.push(`No jobs matched the current filters.`);
     lines.push("");
   } else {
-    lines.push(...buildCategorySections(grouped));
+    lines.push(...buildCategorySections(grouped, config));
   }
 
   lines.push(`<!-- TABLE_END -->`);
@@ -294,27 +289,31 @@ function buildReadme(input: {
   return lines.join("\n");
 }
 
-function buildCategorySections(grouped: Map<string, Opportunity[]>): string[] {
+function buildCategorySections(
+  grouped: Map<string, Opportunity[]>,
+  config: Config
+): string[] {
   const lines: string[] = [];
 
   for (const [category, jobs] of grouped) {
     lines.push(`### ${formatCategoryTitle(category)}`);
     lines.push("");
-    lines.push(...buildOpportunityTable(jobs));
+    lines.push(...buildOpportunityTable(jobs, config));
     lines.push("");
   }
 
   return lines;
 }
 
-function buildOpportunityTable(jobs: Opportunity[]): string[] {
-  return buildLimitedOpportunityTable(jobs, MAX_JOBS_PER_README_SECTION, ".");
+function buildOpportunityTable(jobs: Opportunity[], config: Config): string[] {
+  return buildLimitedOpportunityTable(jobs, MAX_JOBS_PER_README_SECTION, ".", config);
 }
 
 function buildLimitedOpportunityTable(
   jobs: Opportunity[],
   limit: number,
-  assetBasePath: string
+  assetBasePath: string,
+  config: Config
 ): string[] {
   const visibleJobs = jobs.slice(0, limit);
 
@@ -330,7 +329,7 @@ function buildLimitedOpportunityTable(
     rows.push([
       companyCell,
       formatRoleCell(job),
-      escapeHtml(formatLocation(job)),
+      escapeHtml(formatLocation(job, config)),
       formatApplyButton(job),
       formatDate(job.postedAt),
     ]);
@@ -357,14 +356,19 @@ function buildCategoryPageLinks(grouped: Map<string, Opportunity[]>): string[] {
 }
 
 
-function buildCategoryPage(category: string, jobs: Opportunity[], generatedAt: Date): string {
+function buildCategoryPage(
+  category: string,
+  jobs: Opportunity[],
+  config: Config,
+  generatedAt: Date
+): string {
   const title = formatCategoryTitle(category);
   const lines = [
     `# ${title} jobs`,
     ``,
     `[← Back to the main job board](../README.md)`,
     ``,
-    ...buildLimitedOpportunityTable(jobs, MAX_JOBS_PER_CATEGORY_PAGE, ".."),
+    ...buildLimitedOpportunityTable(jobs, MAX_JOBS_PER_CATEGORY_PAGE, "..", config),
     ``,
     `---`,
     ``,
@@ -509,9 +513,19 @@ function formatJobBadges(jd?: JD | null): string[] {
   return badges;
 }
 
-function formatLocation(job: Opportunity): string {
-  const parsedLocation = (job.jd as JDWithLocation | null | undefined)?.location;
-  const location = parsedLocation?.trim() || job.location?.trim();
+/** The JD holds one place per country. Show the first one in a country this board accepts. */
+function allowedLocation(jd: JD | null | undefined, config: Config): string | undefined {
+  const countries = jd?.countries ?? [];
+  const places = jd?.location?.split(";").map((place) => place.trim()) ?? [];
+
+  if (countries.length < 2 || places.length !== countries.length) return jd?.location?.trim();
+
+  const index = countries.findIndex((country) => allowsCountry(country, config));
+  return places[Math.max(index, 0)];
+}
+
+function formatLocation(job: Opportunity, config: Config): string {
+  const location = allowedLocation(job.jd, config) || job.location?.trim();
 
   if (!location) return "-";
 

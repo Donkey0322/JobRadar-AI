@@ -56,7 +56,7 @@ describe("analyzeJD quality", () => {
 
     expect(parsed.jd.citizenship).toBe(expected.citizenship);
     expect(parsed.jd.sponsorship).toBe(expected.sponsorship);
-    expect(parsed.jd.country).toBe(expected.country);
+    expect(parsed.jd.countries).toEqual(expected.countries);
     expect(parsed.jd.category).toBe(expected.category);
     expect(parsed.jd.season).toBe(expected.season);
 

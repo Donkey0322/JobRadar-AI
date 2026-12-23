@@ -8,6 +8,7 @@ const sendMail = vi.hoisted(() => vi.fn(async () => ({})));
 const getNewJobsFromDiff = vi.hoisted(() => vi.fn());
 
 vi.mock("@/config", () => ({
+  allowedCountries: () => [],
   CONFIG: {
     dashboard: { notify: true },
     sender: { email: "from@example.com" },

@@ -27,7 +27,7 @@ const job: Job = {
 const screen = {
   citizenship: false,
   sponsorship: null,
-  country: "USA",
+  countries: ["USA"],
   location: "Austin, TX",
   category: "entry level",
   season: "None",
@@ -78,6 +78,6 @@ describe("analyzePosting failures", () => {
 
     expect(analysis.failure).toBeNull();
     expect(analysis.error).toEqual(JD_FETCH_OK);
-    expect(analysis.jd).toMatchObject({ country: "USA", category: "entry level" });
+    expect(analysis.jd).toMatchObject({ countries: ["USA"], category: "entry level" });
   });
 });

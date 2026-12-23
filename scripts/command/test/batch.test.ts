@@ -37,7 +37,7 @@ const usaJd: JD = {
   citizenship: false,
   sponsorship: true,
   qualifications: ["Bachelor's degree"],
-  country: "USA",
+  countries: ["USA"],
   location: "Austin, TX",
   category: JobCategory.ENTRY_LEVEL,
   season: "None",

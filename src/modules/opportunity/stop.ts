@@ -92,7 +92,7 @@ export async function saveOpportunityStop(job: Job, stop: OpportunityStop): Prom
       role: job.role,
       link: job.link,
       location: job.location,
-      ...(job.country ? { country: job.country } : {}),
+      ...(job.countries ? { countries: job.countries } : {}),
       postedAt: job.postedAt ?? stop.at,
       expired: stop.reason === "gone",
       jd: null,

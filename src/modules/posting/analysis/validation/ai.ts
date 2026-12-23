@@ -23,7 +23,7 @@ function seasonTerm(season: string): string | null {
 export const JDFieldsSchema = z.object({
   citizenship: z.boolean().nullable(),
   sponsorship: z.boolean().nullable(),
-  country: z.enum(COUNTRIES),
+  countries: z.array(z.enum(COUNTRIES)).min(1),
   location: z.string().nullable(),
   qualifications: z.array(z.string()).nullish(),
   category: z.enum(JOB_CATEGORIES),
@@ -57,7 +57,7 @@ export function normalizeSeason<S extends string>(category: JobCategory, season:
 
 /**
  * A stored JD in the current shape, held to the same intern season rule as a new
- * answer. Seasons of past years stay valid. JDs written before country and category
+ * answer. Seasons of past years stay valid. JDs written before countries and category
  * existed (May 2026: location "Other", season "Senior Level") do not.
  */
 const StoredJDSchema = JDFieldsSchema.extend({

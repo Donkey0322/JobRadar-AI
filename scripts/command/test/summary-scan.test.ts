@@ -141,9 +141,12 @@ describe("scan and sync summaries", () => {
     await syncDiscover();
 
     const { filter } = processJobs.mock.lastCall![0];
-    expect(filter({ country: "USA" })).toBe(false);
-    expect(filter({ country: "Unsure" })).toBe(false);
-    expect(filter({ country: "India" })).toBe(true);
+    expect(filter({ countries: ["USA"] })).toBe(false);
+    expect(filter({ countries: ["Canada", "USA"] })).toBe(false);
+    expect(filter({ countries: ["Unsure"] })).toBe(false);
+    expect(filter({ countries: ["India"] })).toBe(true);
+    expect(filter({ countries: ["Spain", "UK"] })).toBe(true);
+    expect(filter({})).toBe(false);
   });
 
   it("marks the scan partial when a listing failed and analysis succeeded", async () => {

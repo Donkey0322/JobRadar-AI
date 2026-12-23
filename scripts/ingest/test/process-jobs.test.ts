@@ -68,7 +68,7 @@ const usaJd: JD = {
   citizenship: null,
   sponsorship: null,
   qualifications: ["Bachelor's degree in Computer Science"],
-  country: "USA",
+  countries: ["USA"],
   location: "San Francisco, CA, USA",
   category: JobCategory.ENTRY_LEVEL,
   season: "None",
@@ -187,7 +187,7 @@ describe("processJobs", () => {
   it("still records location-filtered jobs without a JD so they are not retried", async () => {
     const job = makeJob("singapore");
     job.location = "Singapore";
-    job.country = "Singapore";
+    job.countries = ["Singapore"];
 
     const result = await processJobs({
       jobs: [job],
@@ -202,7 +202,7 @@ describe("processJobs", () => {
       expect.objectContaining({
         link: job.link,
         location: "Singapore",
-        country: "Singapore",
+        countries: ["Singapore"],
         expired: false,
       }),
     ]);
@@ -371,7 +371,7 @@ describe("processJobs", () => {
       jd: undefined,
       id: undefined,
     };
-    const seniorJd: JD = { ...usaJd, country: "India", category: JobCategory.SENIOR_LEVEL };
+    const seniorJd: JD = { ...usaJd, countries: ["India"], category: JobCategory.SENIOR_LEVEL };
     dataMocks.jobs.loadInFileOrder.mockResolvedValue([stored]);
 
     const result = await persistAnalyzedJobs([{ job: reposted, jd: seniorJd, cost: 0.002 }]);

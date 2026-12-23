@@ -148,7 +148,7 @@ function jd(location: string): JD {
     citizenship: false,
     sponsorship: true,
     qualifications: ["Bachelor's degree"],
-    country: "USA",
+    countries: ["USA"],
     location,
     category: JobCategory.SUMMER_INTERN,
     season: "None",

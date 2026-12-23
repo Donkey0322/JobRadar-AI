@@ -48,7 +48,7 @@ To exclude US jobs that explicitly require citizenship or rule out sponsorship a
 The [Posting class](./src/modules/posting/posting.ts) combines two decisions in `evaluate(config)`. A job must pass both.
 
 1. **Title** — `isTarget(config)` checks the role against the [title rules](./src/modules/posting/screening.ts) and the configured keywords and levels. Discovery also uses the title to decide which jobs merit screening.
-2. **Description** — `isEligible(config)` checks the parsed job description (JD) against the selected countries, categories and per-country restrictions. The JD country can differ from the listing location.
+2. **Description** — `isEligible(config)` checks the parsed job description (JD) against the selected countries, categories and per-country restrictions. A job can list several countries, and one selected country is enough. The JD countries can differ from the listing location.
 
 For example, a **Software Engineer Intern** in the USA with a summer JD and `citizenship: true` matches the example config. Changing `allow_citizenship_required` to `false` removes it from the board and rules it out for future alerts. Changing only `dashboard.notify` leaves the board intact.
 
@@ -68,8 +68,8 @@ Select at least one category. Omit an unused role group instead of giving it an 
 
 ### Countries and eligibility
 
-- `target.countries` is required. See [accepted country names](./src/constants/country.ts), including `Remote`, `Other` and `Unsure`. Select `Unsure` explicitly to accept an undetermined country. A manually configured empty array accepts every country except `Unsure`. During a scan, a job whose listing location is undetermined still goes to JD analysis, and this setting applies to the country found there.
-- Every key in `target.filter` must appear in `target.countries`. An omitted country rule adds no restrictions. The setup form applies the same options to all selected countries. Edit the file directly for different country rules.
+- `target.countries` is required. See [accepted country names](./src/constants/country.ts), including `Remote`, `Other` and `Unsure`. Select `Unsure` explicitly to accept an undetermined country. A manually configured empty array accepts every country except `Unsure`. During a scan, a job whose listing location is undetermined still goes to JD analysis, and this setting applies to the countries found there. A job based in several countries matches when any of them is selected.
+- Every key in `target.filter` must appear in `target.countries`. An omitted country rule adds no restrictions. A job in several selected countries passes when any one of their rules accepts it. The setup form applies the same options to all selected countries. Edit the file directly for different country rules.
 
 | Country rule | When set to `false` | When `true` or omitted |
 | --- | --- | --- |

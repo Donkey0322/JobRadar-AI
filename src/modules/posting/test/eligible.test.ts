@@ -41,7 +41,7 @@ describe("Posting.isEligible", () => {
     const candidate = posting({
       ...baseJd,
       citizenship: true,
-      country: "USA",
+      countries: ["USA"],
       location: "Huntsville, AL",
     });
 
@@ -54,7 +54,7 @@ describe("Posting.isEligible", () => {
   });
 
   it("only accepts Unsure as an explicitly selected country", () => {
-    const candidate = posting({ ...baseJd, citizenship: null, country: "Unsure" });
+    const candidate = posting({ ...baseJd, citizenship: null, countries: ["Unsure"] });
     expect(candidate.isEligible(strict)[0]).toBe(false);
     expect(
       candidate.isEligible({ ...strict, target: { ...strict.target, countries: [] } })[0]
@@ -67,9 +67,27 @@ describe("Posting.isEligible", () => {
     ).toBe(true);
   });
 
+  it("accepts a job when any of its countries is selected", () => {
+    const abroad = { ...baseJd, citizenship: null };
+
+    expect(posting({ ...abroad, countries: ["Canada", "USA"] }).isEligible(strict)[0]).toBe(true);
+    expect(posting({ ...abroad, countries: ["Spain", "UK"] }).isEligible(strict)).toEqual([
+      false,
+      "Spain, UK are not in the allowed countries",
+    ]);
+  });
+
+  it("applies only the rules of selected countries and needs one to pass", () => {
+    const jd: JD = { ...baseJd, citizenship: true, countries: ["USA", "Canada"] };
+    const both: Config = { ...strict, target: { ...strict.target, countries: ["USA", "Canada"] } };
+
+    expect(posting(jd).isEligible(strict)).toEqual([false, "citizenship is required"]);
+    expect(posting(jd).isEligible(both)).toEqual([true, null]);
+  });
+
   it("uses all title rules from the supplied config for every decision", () => {
     const candidate = posting(
-      { ...baseJd, citizenship: false, country: "USA", qualifications: null },
+      { ...baseJd, citizenship: false, countries: ["USA"], qualifications: null },
       "Junior Robotics Engineer"
     );
     const target = {
@@ -106,7 +124,7 @@ describe("Posting.needsQualifications", () => {
     ...baseJd,
     qualifications: null,
     citizenship: null,
-    country: "USA" as const,
+    countries: ["USA" as const],
     sponsorship: null,
   };
 

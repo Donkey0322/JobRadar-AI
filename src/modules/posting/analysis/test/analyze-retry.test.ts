@@ -22,7 +22,7 @@ import { getCountryRules } from "../country";
 const screen = {
   citizenship: false,
   sponsorship: null,
-  country: "USA",
+  countries: ["USA"],
   location: "Seattle",
   category: "entry level",
   season: "None",

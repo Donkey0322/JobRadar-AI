@@ -4,6 +4,7 @@ import path from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 const config = vi.hoisted(() => ({
+  allowedCountries: () => [],
   CONFIG: {
     dashboard: { notify: true },
     sender: { email: "from@example.com", host: "smtp.example", auth: { pass: "super-secret-pass" } },

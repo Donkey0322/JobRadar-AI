@@ -10,7 +10,7 @@ import { parseStoredJD } from "../validation/ai";
 const validResponse = {
   citizenship: false,
   sponsorship: true,
-  country: "USA",
+  countries: ["USA"],
   location: "New York",
   qualifications: ["TypeScript"],
   category: "entry level",
@@ -26,6 +26,13 @@ describe("parseStoredJD", () => {
     expect(parseStoredJD(pastSummer)).toEqual(pastSummer);
     expect(parseStoredJD(pastFall)).toEqual(pastFall);
     expect(parseStoredJD(screening)).toEqual(screening);
+  });
+
+  it("requires a list with at least one country", () => {
+    const { countries: _countries, ...fields } = validResponse;
+
+    expect(parseStoredJD({ ...fields, country: "USA" })).toBeNull();
+    expect(parseStoredJD({ ...fields, countries: [] })).toBeNull();
   });
 
   it.each(["entry level", "mid level", "senior level"])(
@@ -67,7 +74,7 @@ describe("parseAIJDResult", () => {
     const screen = {
       citizenship: validResponse.citizenship,
       sponsorship: validResponse.sponsorship,
-      country: validResponse.country,
+      countries: validResponse.countries,
       location: validResponse.location,
       category: validResponse.category,
       season: validResponse.season,
@@ -86,6 +93,15 @@ describe("parseAIJDResult", () => {
     expect(parseAIJDResult(JSON.stringify(validResponse))).toEqual({
       status: "ok",
       jd: validResponse,
+    });
+  });
+
+  it("keeps every country once and drops Unsure beside a known country", () => {
+    const answer = { ...validResponse, countries: ["USA", "Unsure", "Canada", "USA"] };
+
+    expect(parseAIJDResult(JSON.stringify(answer))).toEqual({
+      status: "ok",
+      jd: { ...validResponse, countries: ["USA", "Canada"] },
     });
   });
 
@@ -114,12 +130,12 @@ describe("parseAIJDResult", () => {
   });
 
   it("distinguishes schema-invalid JSON from malformed JSON", () => {
-    const invalid = parseAIJDResult(JSON.stringify({ ...validResponse, country: "Mars" }));
+    const invalid = parseAIJDResult(JSON.stringify({ ...validResponse, countries: ["USA", "Mars"] }));
     const malformed = parseAIJDResult("{not-json");
 
     expect(invalid.status).toBe("invalid");
     if (invalid.status === "invalid") {
-      expect(invalid.parsed).toEqual({ ...validResponse, country: "Mars" });
+      expect(invalid.parsed).toEqual({ ...validResponse, countries: ["USA", "Mars"] });
     }
     expect(malformed.status).toBe("parse-error");
   });
@@ -142,7 +158,7 @@ describe("parseAIJDResult", () => {
     expect(parsed.status).toBe("invalid");
     if (parsed.status === "invalid") {
       expect((parsed.error as ZodError).issues.map((issue) => issue.path.join("."))).toEqual(
-        expect.arrayContaining(["country", "category", "season"])
+        expect.arrayContaining(["countries", "category", "season"])
       );
     }
   });

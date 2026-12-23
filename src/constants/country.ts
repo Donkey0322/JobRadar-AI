@@ -30,4 +30,10 @@ export const COUNTRIES = [
 
 export type Country = (typeof COUNTRIES)[number];
 
+/** Unique values in their given order. "Unsure" stays only when no place is known. */
+export function normalizeCountries(countries: readonly Country[]): Country[] {
+  const known = [...new Set(countries)].filter((country) => country !== "Unsure");
+  return known.length > 0 ? known : ["Unsure"];
+}
+
 export default COUNTRIES;

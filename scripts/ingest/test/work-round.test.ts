@@ -78,7 +78,7 @@ const jd = {
   citizenship: false,
   sponsorship: true,
   qualifications: ["TypeScript"],
-  country: "USA",
+  countries: ["USA"],
   location: "Austin, TX",
   category: "entry level",
   season: "None",

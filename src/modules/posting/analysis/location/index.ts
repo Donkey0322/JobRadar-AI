@@ -1,4 +1,4 @@
-import { COUNTRIES } from "@/constants/country";
+import { COUNTRIES, normalizeCountries } from "@/constants/country";
 import { RED_CROSS } from "@/constants/log";
 
 import type { Country } from "@/constants/country";
@@ -23,7 +23,10 @@ function buildLocationSchema(length: number) {
   return {
     type: "array",
     items: {
-      type: "string",
+      type: "array",
+      items: {
+        type: "string",
+      },
     },
     minItems: length,
     maxItems: length,
@@ -38,14 +41,18 @@ function buildPayload(jobs: Job[]): LocationPayloadItem[] {
   }));
 }
 
+function allUnsure(length: number): Country[][] {
+  return Array.from({ length }, () => ["Unsure"]);
+}
+
 function isCountry(value: unknown): value is Country {
   return COUNTRIES.includes(value as Country);
 }
 
-function parseLocationResult(result: string | null, expectedLength: number): Country[] {
+function parseLocationResult(result: string | null, expectedLength: number): Country[][] {
   if (!result) {
     logger.error({ result }, `${RED_CROSS} Classify locations failed: empty AI result`);
-    return Array(expectedLength).fill("Unsure");
+    return allUnsure(expectedLength);
   }
 
   let parsed: unknown;
@@ -54,12 +61,12 @@ function parseLocationResult(result: string | null, expectedLength: number): Cou
     parsed = JSON.parse(result);
   } catch (error) {
     logger.error({ err: error, result }, `${RED_CROSS} Failed to parse location result`);
-    return Array(expectedLength).fill("Unsure");
+    return allUnsure(expectedLength);
   }
 
   if (!Array.isArray(parsed)) {
     logger.error({ result }, `${RED_CROSS} Location result is not an array`);
-    return Array(expectedLength).fill("Unsure");
+    return allUnsure(expectedLength);
   }
 
   if (parsed.length !== expectedLength) {
@@ -67,22 +74,23 @@ function parseLocationResult(result: string | null, expectedLength: number): Cou
       { result, expectedLength, parsedLength: parsed.length },
       `${RED_CROSS} Length mismatch`
     );
-    return Array(expectedLength).fill("Unsure");
+    return allUnsure(expectedLength);
   }
 
-  const invalidItems = parsed.filter((item) => !isCountry(item));
+  const answers = parsed.map((item): unknown[] => (Array.isArray(item) ? item : [item]));
+  const invalidItems = answers.flat().filter((item) => !isCountry(item));
 
   if (invalidItems.length > 0) {
     logger.error({ invalidItems, result }, `${RED_CROSS} Invalid location values`);
   }
 
-  // One answer outside the list must not discard the rest of the batch.
-  return parsed.map((item) => (isCountry(item) ? item : "Unsure"));
+  // One value outside the list must not discard the others, in this job or in the batch.
+  return answers.map((item) => normalizeCountries(item.filter(isCountry)));
 }
 
-async function classifyBatch(jobs: Job[]): Promise<{ result: Country[]; cost: number }> {
+async function classifyBatch(jobs: Job[]): Promise<{ result: Country[][]; cost: number }> {
   if (!isAIEnabled()) {
-    return { result: Array(jobs.length).fill("Unsure"), cost: 0 };
+    return { result: allUnsure(jobs.length), cost: 0 };
   }
   try {
     const payload = buildPayload(jobs);
@@ -104,11 +112,11 @@ async function classifyBatch(jobs: Job[]): Promise<{ result: Country[]; cost: nu
     };
   } catch (error) {
     logger.error({ err: error }, `${RED_CROSS} Error classifying locations`);
-    return { result: Array(jobs.length).fill("Unsure"), cost: 0 };
+    return { result: allUnsure(jobs.length), cost: 0 };
   }
 }
 
-export async function classifyLocations(jobs: Job[]): Promise<Country[]> {
+export async function classifyLocations(jobs: Job[]): Promise<Country[][]> {
   if (jobs.length === 0) {
     logger.info("🔍 No jobs to classify");
     return [];
@@ -116,7 +124,7 @@ export async function classifyLocations(jobs: Job[]): Promise<Country[]> {
 
   logger.info({ total: jobs.length }, "🔍 Classifying locations...");
 
-  const results: Country[] = [];
+  const results: Country[][] = [];
   let totalCost = 0;
 
   for (let i = 0; i < jobs.length; i += BATCH_SIZE) {
@@ -133,7 +141,7 @@ export async function classifyLocations(jobs: Job[]): Promise<Country[]> {
       { resultsLength: results.length, jobsLength: jobs.length },
       `${RED_CROSS} Final length mismatch`
     );
-    return Array(jobs.length).fill("Unsure");
+    return allUnsure(jobs.length);
   }
 
   logger.info({ count: results.length, cost: totalCost }, "💰 Classified locations");

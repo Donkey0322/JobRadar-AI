@@ -116,7 +116,7 @@ const usaJd: JD = {
   citizenship: false,
   sponsorship: true,
   qualifications: ["Bachelor's degree"],
-  country: "USA",
+  countries: ["USA"],
   location: "Austin, TX",
   category: JobCategory.SENIOR_LEVEL,
   season: "None",
@@ -172,7 +172,7 @@ describe("batch-queue", () => {
   });
 
   it("appends unseen jobs to the batch queue", async () => {
-    const job = { ...makeJob(), country: "USA" as const };
+    const job = { ...makeJob(), countries: ["USA" as const] };
 
     await enqueueBatchJobs([job, job]);
 
@@ -182,7 +182,7 @@ describe("batch-queue", () => {
       role: job.role,
       link: job.link,
       location: job.location,
-      country: "USA",
+      countries: ["USA"],
     });
     expect(stored.workId).toEqual(expect.any(String));
   });
@@ -593,7 +593,7 @@ describe("batch-queue", () => {
       citizenship: false,
       sponsorship: true,
       qualifications: null,
-      country: "USA",
+      countries: ["USA"],
       location: "Austin, TX",
       category: JobCategory.ENTRY_LEVEL,
       season: "None",
@@ -652,7 +652,7 @@ describe("batch-queue", () => {
       citizenship: false,
       sponsorship: true,
       qualifications: null,
-      country: "USA",
+      countries: ["USA"],
       location: "Austin, TX",
       category: JobCategory.ENTRY_LEVEL,
       season: "None",
@@ -701,7 +701,7 @@ describe("batch-queue", () => {
       citizenship: false,
       sponsorship: true,
       qualifications: null,
-      country: "USA",
+      countries: ["USA"],
       location: "Austin, TX",
       category: JobCategory.ENTRY_LEVEL,
       season: "None",
@@ -754,7 +754,7 @@ describe("batch-queue", () => {
       citizenship: false,
       sponsorship: true,
       qualifications: null,
-      country: "USA",
+      countries: ["USA"],
       location: "Austin, TX",
       category: JobCategory.ENTRY_LEVEL,
       season: "None",
@@ -804,7 +804,7 @@ describe("batch-queue", () => {
       citizenship: false,
       sponsorship: true,
       qualifications: null,
-      country: "USA",
+      countries: ["USA"],
       location: "Austin, TX",
       category: JobCategory.ENTRY_LEVEL,
       season: "None",

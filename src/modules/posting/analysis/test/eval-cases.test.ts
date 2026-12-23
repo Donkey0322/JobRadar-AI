@@ -7,7 +7,7 @@ import { JD_EVAL_CASES } from "./eval-cases";
 const expectedSchema = JDFieldsSchema.pick({
   citizenship: true,
   sponsorship: true,
-  country: true,
+  countries: true,
   category: true,
   season: true,
 }).superRefine(checkInternSeason);

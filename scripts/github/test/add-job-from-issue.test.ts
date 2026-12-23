@@ -85,7 +85,7 @@ vi.mock("@/utils/logger", () => ({
 const screenResult = {
   citizenship: null,
   sponsorship: null,
-  country: "USA",
+  countries: ["USA"],
   location: "Austin, TX, USA",
   category: JobCategory.ENTRY_LEVEL,
   season: "None",

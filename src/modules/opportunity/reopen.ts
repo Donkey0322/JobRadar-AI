@@ -3,7 +3,7 @@ import type { Job, Opportunity } from "@/types/jobs";
 import { getJobKey } from "@/modules/ats/job-key";
 
 export function usableCatalogJd(jd: Job["jd"]): jd is NonNullable<Job["jd"]> {
-  return Boolean(jd && jd.country && jd.category);
+  return Boolean(jd?.countries?.length && jd.category);
 }
 
 /** Confirmation time and whether the stored JD can be reused. */

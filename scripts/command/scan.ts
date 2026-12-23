@@ -5,7 +5,7 @@ import { processJobs } from "../ingest";
 import { Discovery } from "../ingest/discovery";
 import { renderProgress, startProgress } from "../utils/progress";
 
-import { allowsCountry, CONFIG } from "@/config";
+import { allowedCountries, CONFIG } from "@/config";
 import { fetchEmployerJobs } from "@/modules/employer/discover";
 import { asBoard } from "@/modules/employer/registry";
 import * as store from "@/store";
@@ -91,14 +91,17 @@ export default async function syncDiscover() {
 
       filter(job) {
         // A listing location can be too vague to place. The JD decides those after analysis.
-        if (job.country && job.country !== "Unsure" && !allowsCountry(job.country, CONFIG)) {
+        const countries = job.countries ?? [];
+        const known = countries.length > 0 && !countries.includes("Unsure");
+
+        if (known && allowedCountries(countries, CONFIG).length === 0) {
           logger.info(
             {
               company: job.company,
               role: job.role,
               url: job.link,
               location: job.location,
-              country: job.country,
+              countries,
             },
             "⏭️ Skipped by location filter"
           );

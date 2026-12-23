@@ -26,6 +26,7 @@ Return:
 - null if unclear or not mentioned
 
 Do not treat general work authorization, legal right to work, or employment eligibility as citizenship requirement.
+Return null, not false, when the description only discusses work authorization, visa sponsorship, CPT, or OPT.
 
 2. sponsorship
 
@@ -37,7 +38,7 @@ Return:
 Do not infer sponsorship from equal opportunity statements.
 Do not treat CPT or OPT acceptance as visa sponsorship unless visa sponsorship is explicitly mentioned.
 
-3. country
+3. countries
 
 Follow the country rules above.
 
@@ -45,7 +46,13 @@ Use the job description first. Use the listing location when the description doe
 
 4. location
 
-Return the most specific primary work location as a string.
+Return the most specific work location as a string.
+
+When "countries" holds one value, return one place: the primary location.
+When it holds several, return one place for each value, in the same order as "countries", separated by "; ".
+
+Example:
+- countries ["USA", "Canada"]: "Atlanta, GA, USA; Toronto, ON, Canada"
 
 When both a city and a state or province are known, use:
 - "City, StateOrProvinceAbbreviation, Country"
@@ -77,8 +84,8 @@ Rules:
 - Ignore listing values that are not a place, including "N/A", "Unsure", "ASSIGN LOCATION", and counts such as "2 Locations".
 - Use a state or province abbreviation when that state is known. "Pennsylvania" may be written as "PA".
 - When a country segment is included, name the country as the country rules do, such as "USA" for Puerto Rico. For a country that is not allowed, use its common English name. Never write "Unsure", "Other", or "Remote" as a country segment.
-- If multiple locations are listed, choose the primary location if clear.
-- If no primary location is clear, choose the first supported location listed.
+- If multiple locations are listed in one country, choose the primary location if clear.
+- If no primary location is clear, choose the first supported location listed in that country.
 - If the role is remote but restricted to a city, state, province, or country, include that restriction.
 - If the role is fully remote and not tied to a specific place, return "Remote".
 - If the location is missing, unclear, or ambiguous, return null.

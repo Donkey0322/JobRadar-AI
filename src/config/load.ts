@@ -35,3 +35,8 @@ export function allowsCountry(country: Country, config: Config): boolean {
   const { countries } = config.target;
   return countries.length === 0 ? country !== "Unsure" : countries.includes(country);
 }
+
+/** The listed countries this config accepts, in their listed order. */
+export function allowedCountries(listed: readonly Country[], config: Config): Country[] {
+  return listed.filter((country) => allowsCountry(country, config));
+}

@@ -8,7 +8,7 @@ import { createJDFetchSignal } from "./jd/signal";
 import { fetchPostingJD } from "./jd";
 import { isTarget, shouldBatchAnalyze, withinDays } from "./screening";
 
-import { allowsCountry, CONFIG, type Config } from "@/config";
+import { allowedCountries, CONFIG, type Config } from "@/config";
 import { getJobKey, isKnownJob } from "@/modules/ats/job-key";
 import { reopenFields, usableCatalogJd } from "@/modules/opportunity/reopen";
 import { isAIEnabled } from "@/utils/ai/enabled";
@@ -22,7 +22,7 @@ export class Posting implements Job {
   link: string;
   location: string;
 
-  declare country?: Job["country"];
+  declare countries?: Job["countries"];
   declare jd?: JD | null;
   declare postedAt?: string;
   declare expired?: boolean;
@@ -38,7 +38,7 @@ export class Posting implements Job {
     this.location = job.location;
     this.#dates = Array.isArray(dates) ? [...dates] : [dates];
 
-    if (job.country !== undefined) this.country = job.country;
+    if (job.countries !== undefined) this.countries = job.countries;
     if (job.jd !== undefined) this.jd = job.jd;
     if (job.postedAt !== undefined) this.postedAt = job.postedAt;
     if (job.expired !== undefined) this.expired = job.expired;
@@ -120,8 +120,13 @@ export class Posting implements Job {
     const jd = this.requireJD();
     const filters = config.target.filter;
 
-    if (!allowsCountry(jd.country, config)) {
-      return [false, `${jd.country} is not in the allowed countries`];
+    // Rows from May 2026 have a JD without countries.
+    const listed = jd.countries ?? [];
+    const allowed = allowedCountries(listed, config);
+
+    if (allowed.length === 0) {
+      const verb = listed.length > 1 ? "are" : "is";
+      return [false, `${listed.join(", ") || "Unsure"} ${verb} not in the allowed countries`];
     }
 
     const allowedCategories = new Set([
@@ -137,18 +142,22 @@ export class Posting implements Job {
       return [true, null];
     }
 
-    const rule = filters[jd.country];
-    if (rule) {
-      if (rule.allow_citizenship_required === false && jd.citizenship === true) {
-        return [false, "citizenship is required"];
+    // The job can be taken in any allowed country, so one whose rule passes is enough.
+    const failures = allowed.map((country) => {
+      const rule = filters[country];
+
+      if (rule?.allow_citizenship_required === false && jd.citizenship === true) {
+        return "citizenship is required";
       }
 
-      if (rule.allow_no_sponsorship === false && jd.sponsorship === false) {
-        return [false, "sponsorship is not available"];
+      if (rule?.allow_no_sponsorship === false && jd.sponsorship === false) {
+        return "sponsorship is not available";
       }
-    }
 
-    return [true, null];
+      return null;
+    });
+
+    return failures.includes(null) ? [true, null] : [false, failures[0] ?? null];
   }
 
   hasUsableJD(): boolean {
@@ -210,7 +219,7 @@ export class Posting implements Job {
       location: this.location,
     };
 
-    if (this.country !== undefined) job.country = this.country;
+    if (this.countries !== undefined) job.countries = this.countries;
     if (this.jd !== undefined) job.jd = this.jd;
     if (this.postedAt !== undefined) job.postedAt = this.postedAt;
     if (this.expired !== undefined) job.expired = this.expired;

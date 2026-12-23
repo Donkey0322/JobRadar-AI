@@ -186,7 +186,7 @@ function jd(location: string, qualifications: string[] | null = ["Bachelor's deg
     citizenship: false,
     sponsorship: true,
     qualifications,
-    country: "USA",
+    countries: ["USA"],
     location,
     category: JobCategory.SUMMER_INTERN,
     season: "None",
@@ -1017,7 +1017,7 @@ describe("batch recovery checkpoint", { timeout: 20_000 }, () => {
   it("replays a JD stored only on an opportunity when the job is outside the allowed countries", async () => {
     const repo = initRepo();
     const india = { ...listing("Nimbus", "81050"), location: "Bengaluru, India" };
-    const indiaJd: JD = { ...jd("Bengaluru, India"), country: "India" };
+    const indiaJd: JD = { ...jd("Bengaluru, India"), countries: ["India"] };
     const historical = [1, 2, 3].map((index) => ({
       id: 82000 + index,
       company: "History",

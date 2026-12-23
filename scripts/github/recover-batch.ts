@@ -47,7 +47,7 @@ interface TrackedJob {
   company?: string;
   role?: string;
   location?: string;
-  country?: string;
+  countries?: string[];
   jd?: unknown;
   postedAt?: string;
   workId?: string;
@@ -146,7 +146,7 @@ function queuedJob(job: TrackedJob): TrackedJob {
     role: job.role,
     link: job.link,
     location: job.location,
-    ...(job.country ? { country: job.country } : {}),
+    ...(job.countries ? { countries: job.countries } : {}),
     ...(job.postedAt ? { postedAt: job.postedAt } : {}),
     ...(job.workId ? { workId: job.workId } : {}),
   };
@@ -157,7 +157,7 @@ function jdSignature(jd: JD): string {
     citizenship: jd.citizenship,
     sponsorship: jd.sponsorship,
     qualifications: jd.qualifications ?? null,
-    country: jd.country,
+    countries: jd.countries,
     location: jd.location,
     category: jd.category,
     season: jd.season,

@@ -6,7 +6,7 @@ import type { JD } from "@/types";
 export interface JdEvalCase {
   name: string;
   jd: string;
-  expected: Pick<JD, "citizenship" | "sponsorship" | "country" | "category" | "season"> & {
+  expected: Pick<JD, "citizenship" | "sponsorship" | "countries" | "category" | "season"> & {
     locationIncludes?: string;
   };
 }
@@ -28,7 +28,7 @@ Requirements:
     expected: {
       citizenship: null,
       sponsorship: false,
-      country: "USA",
+      countries: ["USA"],
       category: JobCategory.MID_LEVEL,
       season: SEASONS.none,
       locationIncludes: "New York",
@@ -47,7 +47,7 @@ Requirements:
     expected: {
       citizenship: false,
       sponsorship: null,
-      country: "USA",
+      countries: ["USA"],
       category: JobCategory.MID_LEVEL,
       season: SEASONS.none,
       locationIncludes: "Seattle",
@@ -66,7 +66,7 @@ Requirements:
     expected: {
       citizenship: null,
       sponsorship: null,
-      country: "USA",
+      countries: ["USA"],
       category: JobCategory.MID_LEVEL,
       season: SEASONS.none,
       locationIncludes: "Austin",
@@ -85,7 +85,7 @@ Requirements:
     expected: {
       citizenship: null,
       sponsorship: false,
-      country: "USA",
+      countries: ["USA"],
       category: JobCategory.MID_LEVEL,
       season: SEASONS.none,
       locationIncludes: "Boston",
@@ -104,7 +104,7 @@ Requirements:
     expected: {
       citizenship: true,
       sponsorship: false,
-      country: "USA",
+      countries: ["USA"],
       category: JobCategory.MID_LEVEL,
       season: SEASONS.none,
       locationIncludes: "Arlington",
@@ -123,7 +123,7 @@ Requirements:
     expected: {
       citizenship: null,
       sponsorship: true,
-      country: "USA",
+      countries: ["USA"],
       category: JobCategory.MID_LEVEL,
       season: SEASONS.none,
       locationIncludes: "San Francisco",
@@ -144,7 +144,7 @@ Requirements:
     expected: {
       citizenship: null,
       sponsorship: null,
-      country: "USA",
+      countries: ["USA"],
       category: JobCategory.SUMMER_INTERN,
       season: SEASONS.summer,
       locationIncludes: "San Jose",
@@ -161,7 +161,7 @@ Requirements:
     expected: {
       citizenship: null,
       sponsorship: null,
-      country: "USA",
+      countries: ["USA"],
       category: JobCategory.SENIOR_LEVEL,
       season: SEASONS.none,
       locationIncludes: "Chicago",
@@ -178,7 +178,7 @@ Requirements:
     expected: {
       citizenship: null,
       sponsorship: null,
-      country: "USA",
+      countries: ["USA"],
       category: JobCategory.MID_LEVEL,
       season: SEASONS.none,
       locationIncludes: "Denver",
@@ -195,7 +195,7 @@ Requirements:
     expected: {
       citizenship: null,
       sponsorship: null,
-      country: "USA",
+      countries: ["USA"],
       category: JobCategory.SENIOR_LEVEL,
       season: SEASONS.none,
       locationIncludes: "Atlanta",
@@ -216,7 +216,7 @@ Requirements:
     expected: {
       citizenship: null,
       sponsorship: null,
-      country: "USA",
+      countries: ["USA"],
       category: JobCategory.ENTRY_LEVEL,
       season: SEASONS.none,
       locationIncludes: "New York",
@@ -235,7 +235,7 @@ Requirements:
     expected: {
       citizenship: null,
       sponsorship: null,
-      country: "USA",
+      countries: ["USA"],
       category: JobCategory.OFF_SEASON_INTERN,
       season: SEASONS.fall,
       locationIncludes: "Pittsburgh",
@@ -254,7 +254,7 @@ Requirements:
     expected: {
       citizenship: null,
       sponsorship: null,
-      country: "USA",
+      countries: ["USA"],
       category: JobCategory.MID_LEVEL,
       season: SEASONS.none,
     },
@@ -272,9 +272,46 @@ Requirements:
     expected: {
       citizenship: null,
       sponsorship: null,
-      country: "Remote",
+      countries: ["Remote"],
       category: JobCategory.MID_LEVEL,
       season: SEASONS.none,
+    },
+  },
+  {
+    name: "lists every country of a multi-country job",
+    jd: `Software Engineer
+Our hybrid roles are based in Atlanta, GA; Denver, CO; New York, NY; San Francisco, CA; or Toronto, ON.
+Headquartered in San Francisco, we serve customers in Germany and Japan.
+
+Requirements:
+- 3+ years of software engineering experience
+- TypeScript`,
+    expected: {
+      citizenship: null,
+      sponsorship: null,
+      countries: ["USA", "Canada"],
+      category: JobCategory.MID_LEVEL,
+      season: SEASONS.none,
+      locationIncludes: "; Toronto",
+    },
+  },
+  {
+    name: "ignores offices the job is not based in",
+    jd: `Software Engineer
+Location: Austin, TX
+
+This role works from our Austin office. We also have offices in London, Bengaluru, and Toronto.
+
+Requirements:
+- 3+ years of software engineering experience
+- Python`,
+    expected: {
+      citizenship: null,
+      sponsorship: null,
+      countries: ["USA"],
+      category: JobCategory.MID_LEVEL,
+      season: SEASONS.none,
+      locationIncludes: "Austin",
     },
   },
 ];

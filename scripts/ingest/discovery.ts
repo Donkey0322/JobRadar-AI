@@ -17,10 +17,10 @@ export class Discovery {
 
   async prepare({ jobs, source }: { jobs: Job[]; source: "scan" | "sync" }) {
     if (source === "scan") {
-      const countries = await classifyLocations(jobs);
+      const classified = await classifyLocations(jobs);
       for (const [index, job] of jobs.entries()) {
-        const country = countries[index];
-        if (country) job.country = country;
+        const countries = classified[index];
+        if (countries) job.countries = countries;
       }
     }
     return { ...this.context, jobs };

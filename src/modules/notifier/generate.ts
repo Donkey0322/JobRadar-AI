@@ -4,6 +4,7 @@ import { type Season,SEASONS } from "@/constants/season";
 
 import type { Job } from "@/types";
 
+import { allowedCountries, CONFIG, type Config } from "@/config";
 import { getToday } from "@/utils/date";
 import { escapeHtml } from "@/utils/html";
 
@@ -164,12 +165,13 @@ function formTitle(category?: JobCategory, season?: Season) {
   }
 }
 
-export function generateEmailContent(job: Job) {
+export function generateEmailContent(job: Job, config: Config = CONFIG) {
   const { company, role, link, jd } = job;
 
   const citizenship = jd?.citizenship ?? null;
   const sponsorship = jd?.sponsorship ?? null;
-  const country: Country = jd?.country ?? "Other";
+  const countries = jd?.countries ?? [];
+  const country = allowedCountries(countries, config)[0] ?? countries[0] ?? "Other";
   const category = jd?.category;
   const season: Season = jd?.season ?? "None";
   const qualifications: string[] = jd?.qualifications ?? [];

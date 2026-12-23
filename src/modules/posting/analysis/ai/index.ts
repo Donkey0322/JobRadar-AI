@@ -35,9 +35,13 @@ const JD_PROPERTIES: Record<keyof JD, unknown> = {
     },
   },
 
-  country: {
-    type: "string",
-    enum: COUNTRIES,
+  countries: {
+    type: "array",
+    minItems: 1,
+    items: {
+      type: "string",
+      enum: COUNTRIES,
+    },
   },
 
   location: {
@@ -58,7 +62,7 @@ const JD_PROPERTIES: Record<keyof JD, unknown> = {
 const SCREEN_FIELDS = [
   "citizenship",
   "sponsorship",
-  "country",
+  "countries",
   "location",
   "category",
   "season",

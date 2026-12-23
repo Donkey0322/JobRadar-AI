@@ -1,4 +1,4 @@
-import type { COUNTRIES } from "@/constants/country";
+import type { Country } from "@/constants/country";
 import type { JobCategory } from "@/constants/job-category";
 import type { Season } from "@/constants/season";
 
@@ -7,7 +7,9 @@ export interface JD {
   citizenship: boolean | null;
   sponsorship: boolean | null;
   qualifications: string[] | null;
-  country: (typeof COUNTRIES)[number];
+  /** Every country the job can be based in, primary first. */
+  countries: Country[];
+  /** One place per entry in `countries`, in the same order, joined by "; ". */
   location: string | null;
   category: JobCategory;
   // None for entry level, mid level, and senior level, and when no season is found.
@@ -20,8 +22,8 @@ export interface Job {
   link: string;
   location: string;
 
-  // Listing country. `jd.country` is the country parsed from the description.
-  country?: (typeof COUNTRIES)[number];
+  // Listing countries. `jd.countries` are the countries parsed from the description.
+  countries?: Country[];
   jd?: JD | null;
   /** First time this posting was accepted. Reopen replaces it with the confirmation time. */
   postedAt?: string;

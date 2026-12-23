@@ -31,21 +31,38 @@ describe("classifyLocations", () => {
   });
 
   it("uses the shared country rules", async () => {
-    callAIModelMock.mockResolvedValue({ result: JSON.stringify(["USA"]), cost: 0 });
+    callAIModelMock.mockResolvedValue({ result: JSON.stringify([["USA"]]), cost: 0 });
 
-    await expect(classifyLocations([job])).resolves.toEqual(["USA"]);
+    await expect(classifyLocations([job])).resolves.toEqual([["USA"]]);
 
     const options = callAIModelMock.mock.calls[0]?.[2] as { systemInstruction: string };
     expect(options.systemInstruction).toContain(await getCountryRules());
   });
 
-  it("marks only an invalid answer Unsure and keeps the rest of the batch", async () => {
+  it("drops only invalid values and keeps the rest of the batch", async () => {
     callAIModelMock.mockResolvedValue({
-      result: JSON.stringify(["India", "Romania", "USA"]),
+      result: JSON.stringify([["India"], ["Romania"], ["Romania", "USA"]]),
       cost: 0,
     });
 
-    await expect(classifyLocations([job, job, job])).resolves.toEqual(["India", "Unsure", "USA"]);
+    await expect(classifyLocations([job, job, job])).resolves.toEqual([
+      ["India"],
+      ["Unsure"],
+      ["USA"],
+    ]);
+  });
+
+  it("keeps every country once and drops Unsure beside a known country", async () => {
+    callAIModelMock.mockResolvedValue({
+      result: JSON.stringify([["USA", "Canada", "USA"], ["Unsure", "UK"], []]),
+      cost: 0,
+    });
+
+    await expect(classifyLocations([job, job, job])).resolves.toEqual([
+      ["USA", "Canada"],
+      ["UK"],
+      ["Unsure"],
+    ]);
   });
 
   it("returns Unsure without calling AI when AI is disabled in config", async () => {
@@ -55,7 +72,7 @@ describe("classifyLocations", () => {
       CONFIG.ai = ai;
     });
 
-    await expect(classifyLocations([job])).resolves.toEqual(["Unsure"]);
+    await expect(classifyLocations([job])).resolves.toEqual([["Unsure"]]);
     expect(callAIModelMock).not.toHaveBeenCalled();
   });
 });

@@ -35,7 +35,7 @@ const screened: JD = {
   citizenship: false,
   sponsorship: true,
   qualifications: null,
-  country: "USA",
+  countries: ["USA"],
   location: "Remote",
   category: JobCategory.ENTRY_LEVEL,
   season: "None",
