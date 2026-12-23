@@ -221,8 +221,8 @@ body:
     attributes:
       label: AI model
       description: Choose a model with Batch API access for your account.
-      placeholder: gemini-2.5-flash
-      value: gemini-2.5-flash
+      placeholder: gemini-3.5-flash-lite
+      value: gemini-3.5-flash-lite
 
   - type: markdown
     attributes:

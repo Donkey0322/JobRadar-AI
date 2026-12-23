@@ -5,6 +5,7 @@ import {
   GOOGLE_BATCH_DISCOUNT,
   googleBatchDurationMs,
   googleResponseText,
+  thinkingConfigFor,
 } from "../google";
 
 describe("calculateGoogleCost", () => {
@@ -72,5 +73,15 @@ describe("googleResponseText", () => {
         candidates: [{ content: { parts: [{ text: "ignored" }] } }],
       } as never)
     ).toBe('{"ok":true}');
+  });
+});
+
+describe("thinkingConfigFor", () => {
+  it("asks each Flash generation for the least thinking it accepts", () => {
+    expect(thinkingConfigFor("gemini-3.5-flash-lite")).toEqual({ thinkingLevel: "MINIMAL" });
+    expect(thinkingConfigFor("gemini-3-flash-preview")).toEqual({ thinkingLevel: "MINIMAL" });
+    expect(thinkingConfigFor("gemini-3.8-flash")).toEqual({ thinkingLevel: "LOW" });
+    expect(thinkingConfigFor("gemini-2.5-flash-lite")).toEqual({ thinkingBudget: 0 });
+    expect(thinkingConfigFor("gemini-3.1-pro-preview")).toBeUndefined();
   });
 });

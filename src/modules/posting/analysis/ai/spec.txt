@@ -22,11 +22,12 @@ Field Definitions
 
 Return:
 - true if citizenship, nationality, permanent residency, security clearance, or country-specific citizenship status is explicitly required
-- false if the job explicitly states citizenship is not required
-- null if unclear or not mentioned
+- false only if the description itself says that citizenship, permanent residency, or clearance is not required
+- null in every other case, including when the description never mentions them
 
 Do not treat general work authorization, legal right to work, or employment eligibility as citizenship requirement.
-Return null, not false, when the description only discusses work authorization, visa sponsorship, CPT, or OPT.
+The absence of a citizenship requirement is null, not false.
+A description that only discusses work authorization, visa sponsorship, CPT, or OPT is also null.
 
 2. sponsorship
 

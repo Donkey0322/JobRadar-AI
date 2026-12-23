@@ -1,4 +1,4 @@
-import { GoogleGenAI, JobState } from "@google/genai";
+import { GoogleGenAI, JobState, ThinkingLevel } from "@google/genai";
 
 import { RED_CROSS } from "@/constants/log";
 
@@ -10,7 +10,7 @@ import type {
   GenerateOptions,
   Schema,
 } from "./utils";
-import type { GenerateContentResponse } from "@google/genai";
+import type { GenerateContentResponse, ThinkingConfig } from "@google/genai";
 
 import { withRetry } from "./utils";
 
@@ -70,12 +70,14 @@ export function calculateGoogleCost(
   return uncachedInputTokens * PRICE_IN + cachedTokens * PRICE_CACHED + outputTokens * PRICE_OUT;
 }
 
-function thinkingConfigFor(model: string) {
-  if (!/flash/i.test(model)) {
-    return undefined;
-  }
+/** The least thinking each Flash generation accepts. Other models keep their default. */
+export function thinkingConfigFor(model: string): ThinkingConfig | undefined {
+  if (/gemini-2\.5-flash/i.test(model)) return { thinkingBudget: 0 };
+  // Gemini 3.7 and 3.8 Flash reject the minimal level.
+  if (/gemini-3\.[78]-flash/i.test(model)) return { thinkingLevel: ThinkingLevel.LOW };
+  if (/gemini-3(\.\d+)?-flash/i.test(model)) return { thinkingLevel: ThinkingLevel.MINIMAL };
 
-  return { thinkingBudget: 0 };
+  return undefined;
 }
 
 export class GoogleProvider implements AIProvider {

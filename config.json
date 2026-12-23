@@ -74,7 +74,7 @@
     "enabled": true,
     "qualifications": false,
     "provider": "google",
-    "model": "gemini-2.5-flash"
+    "model": "gemini-3.5-flash-lite"
   },
   "sender": {
     "host": "smtp.gmail.com",

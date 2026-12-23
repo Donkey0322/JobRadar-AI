@@ -27,7 +27,7 @@ This example tracks US software and data internships and entry-level roles. It k
   "ai": {
     "enabled": true,
     "provider": "google",
-    "model": "gemini-2.5-flash",
+    "model": "gemini-3.5-flash-lite",
     "qualifications": false
   },
   "dashboard": { "notify": false },
