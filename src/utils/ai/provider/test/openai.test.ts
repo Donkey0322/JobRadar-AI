@@ -1,6 +1,11 @@
 import { describe, expect, it } from "vitest";
 
-import { calculateOpenAICost, OPENAI_BATCH_DISCOUNT, parseOpenAIBatchOutput } from "../openai";
+import {
+  calculateOpenAICost,
+  functionParameters,
+  OPENAI_BATCH_DISCOUNT,
+  parseOpenAIBatchOutput,
+} from "../openai";
 
 describe("calculateOpenAICost", () => {
   it("returns 0 when usage is missing", () => {
@@ -11,6 +16,29 @@ describe("calculateOpenAICost", () => {
     const cost = calculateOpenAICost({ input_tokens: 2000, output_tokens: 400 });
 
     expect(cost).toBeCloseTo(2000 * (1.25 / 1_000_000) + 400 * (10 / 1_000_000), 10);
+  });
+
+  it("bills GPT-6 Luna at its own rates, with cached input discounted", () => {
+    const usage = {
+      input_tokens: 2000,
+      output_tokens: 400,
+      input_tokens_details: { cached_tokens: 1500 },
+    };
+
+    expect(calculateOpenAICost(usage, "gpt-6-luna")).toBeCloseTo(
+      500 * (0.1 / 1_000_000) + 1500 * (0.01 / 1_000_000) + 400 * (0.5 / 1_000_000),
+      10
+    );
+  });
+
+  it("sends a list schema inside an object", () => {
+    const list = { type: "array", items: { type: "string" } };
+
+    expect(functionParameters(list)).toMatchObject({
+      wrapped: true,
+      parameters: { type: "object", properties: { result: list }, additionalProperties: false },
+    });
+    expect(functionParameters({ type: "object" }).wrapped).toBe(false);
   });
 
   it("discounts batch analysis at 50% of real-time cost", () => {

@@ -45,11 +45,27 @@ export interface AIProvider {
     options?: GenerateOptions
   ): Promise<AIResponse>;
   validateModel(model: string): Promise<void>;
-  submitBatch?(
-    requests: BatchGenerateRequest[],
-    model: string
-  ): Promise<{ name: string } | null>;
+  submitBatch?(requests: BatchGenerateRequest[], model: string): Promise<{ name: string } | null>;
   getBatch?(name: string): Promise<BatchJobStatus>;
+}
+
+export interface TokenRates {
+  input: number;
+  /** Input read from the provider's cache. Omitted means the input rate. */
+  cached?: number;
+  output: number;
+}
+
+/** Published USD per token for a model or its dated snapshot, else the fallback. */
+export function ratesFor(
+  model: string | undefined,
+  table: Readonly<Record<string, TokenRates>>,
+  fallback: TokenRates
+): TokenRates {
+  const known = Object.keys(table).find(
+    (name) => model === name || model?.startsWith(`${name}-20`)
+  );
+  return known ? table[known]! : fallback;
 }
 
 type RetryableFn<T> = () => Promise<T>;

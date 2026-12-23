@@ -10,24 +10,63 @@ import type {
   BatchJobStatus,
   GenerateOptions,
   Schema,
+  TokenRates,
 } from "./utils";
 
-import { withRetry } from "./utils";
+import { ratesFor, withRetry } from "./utils";
 
 import { logger } from "@/utils/logger";
 
-const PRICE_IN = 1.25 / 1_000_000;
-const PRICE_OUT = 10 / 1_000_000;
+const DEFAULT_RATES: TokenRates = { input: 1.25 / 1_000_000, output: 10 / 1_000_000 };
+const MODEL_RATES: Record<string, TokenRates> = {
+  "gpt-6-luna": { input: 0.1 / 1_000_000, cached: 0.01 / 1_000_000, output: 0.5 / 1_000_000 },
+};
 export const OPENAI_BATCH_DISCOUNT = 0.5;
 
-export function calculateOpenAICost(usage?: {
-  input_tokens?: number;
-  output_tokens?: number;
-} | null): number {
+export function calculateOpenAICost(
+  usage?: {
+    input_tokens?: number;
+    output_tokens?: number;
+    input_tokens_details?: { cached_tokens?: number } | null;
+  } | null,
+  model?: string
+): number {
   const inputTokens = usage?.input_tokens ?? 0;
   const outputTokens = usage?.output_tokens ?? 0;
 
-  return inputTokens * PRICE_IN + outputTokens * PRICE_OUT;
+  const cachedTokens = usage?.input_tokens_details?.cached_tokens ?? 0;
+  const rates = ratesFor(model, MODEL_RATES, DEFAULT_RATES);
+
+  return (
+    Math.max(inputTokens - cachedTokens, 0) * rates.input +
+    cachedTokens * (rates.cached ?? rates.input) +
+    outputTokens * rates.output
+  );
+}
+
+/** GPT-6 Luna reasons by default. Copying fields out of a description does not need it. */
+export function reasoningFor(model: string): { reasoning?: { effort: "none" } } {
+  return model.startsWith("gpt-6-luna") ? { reasoning: { effort: "none" } } : {};
+}
+
+/** Function parameters must be an object, so any other schema is sent inside one. */
+export function functionParameters(schema: Schema): { parameters: Schema; wrapped: boolean } {
+  if (schema.type === "object") return { parameters: schema, wrapped: false };
+
+  return {
+    parameters: {
+      type: "object",
+      properties: { result: schema },
+      required: ["result"],
+      additionalProperties: false,
+    },
+    wrapped: true,
+  };
+}
+
+function unwrap(result: string | null): string | null {
+  if (!result) return null;
+  return JSON.stringify((JSON.parse(result) as { result: unknown }).result);
 }
 
 function extractFunctionCall(response: OpenAI.Responses.Response | undefined): string | null {
@@ -79,7 +118,7 @@ export function parseOpenAIBatchOutput(text: string): BatchGenerateResult[] {
       return {
         key,
         result,
-        cost: calculateOpenAICost(body?.usage) * OPENAI_BATCH_DISCOUNT,
+        cost: calculateOpenAICost(body?.usage, body?.model) * OPENAI_BATCH_DISCOUNT,
         error: result ? undefined : "OpenAI batch response did not contain function_call",
       };
     });
@@ -103,9 +142,11 @@ export class OpenAIProvider implements AIProvider {
     options?: GenerateOptions
   ): Promise<AIResponse> {
     try {
+      const { parameters, wrapped } = functionParameters(schema);
       const response = (await withRetry(() =>
         this.client.responses.create({
           model,
+          ...reasoningFor(model),
           stream: false,
           instructions: options?.systemInstruction,
           input: prompt,
@@ -115,7 +156,7 @@ export class OpenAIProvider implements AIProvider {
               strict: true,
               name: "extract",
               description: "Extract structured information from the input text.",
-              parameters: schema,
+              parameters,
             },
           ],
           tool_choice: {
@@ -125,7 +166,8 @@ export class OpenAIProvider implements AIProvider {
         })
       )) as OpenAI.Responses.Response;
 
-      const result = extractFunctionCall(response);
+      const answer = extractFunctionCall(response);
+      const result = wrapped ? unwrap(answer) : answer;
 
       if (!result) {
         logger.error(`${RED_CROSS} OpenAI response did not contain function_call`);
@@ -133,7 +175,7 @@ export class OpenAIProvider implements AIProvider {
 
       return {
         result,
-        cost: calculateOpenAICost(response.usage),
+        cost: calculateOpenAICost(response.usage, model),
       };
     } catch (error) {
       logger.error({ err: error }, `${RED_CROSS} Error generating OpenAI response`);
@@ -157,6 +199,7 @@ export class OpenAIProvider implements AIProvider {
             url: "/v1/responses",
             body: {
               model,
+              ...reasoningFor(model),
               stream: false,
               instructions: request.systemInstruction,
               input: request.prompt,
@@ -204,11 +247,7 @@ export class OpenAIProvider implements AIProvider {
     try {
       const batch = await withRetry(() => this.client.batches.retrieve(name));
 
-      if (
-        batch.status === "failed" ||
-        batch.status === "expired" ||
-        batch.status === "cancelled"
-      ) {
+      if (batch.status === "failed" || batch.status === "expired" || batch.status === "cancelled") {
         return {
           state: "failed",
           error: batch.errors?.data?.[0]?.message ?? batch.status,

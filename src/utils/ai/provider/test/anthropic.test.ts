@@ -1,6 +1,11 @@
 import { describe, expect, it } from "vitest";
 
-import { ANTHROPIC_BATCH_DISCOUNT, AnthropicProvider, calculateAnthropicCost } from "../anthropic";
+import {
+  ANTHROPIC_BATCH_DISCOUNT,
+  AnthropicProvider,
+  calculateAnthropicCost,
+  samplingFor,
+} from "../anthropic";
 
 describe("calculateAnthropicCost", () => {
   it("returns 0 when usage is missing", () => {
@@ -11,6 +16,21 @@ describe("calculateAnthropicCost", () => {
     const cost = calculateAnthropicCost({ input_tokens: 2000, output_tokens: 400 });
 
     expect(cost).toBeCloseTo(2000 * (3 / 1_000_000) + 400 * (15 / 1_000_000), 10);
+  });
+
+  it("bills Haiku 5.5 at its own rates", () => {
+    const cost = calculateAnthropicCost(
+      { input_tokens: 2000, output_tokens: 400 },
+      "claude-haiku-5-5"
+    );
+
+    expect(cost).toBeCloseTo(2000 * (0.1 / 1_000_000) + 400 * (0.5 / 1_000_000), 10);
+  });
+
+  it("sends a temperature only to models that take one", () => {
+    expect(samplingFor("claude-haiku-5-5")).toEqual({});
+    expect(samplingFor("claude-opus-4-7")).toEqual({});
+    expect(samplingFor("claude-haiku-4-5")).toEqual({ temperature: 0 });
   });
 
   it("discounts batch analysis at 50% of real-time cost", () => {

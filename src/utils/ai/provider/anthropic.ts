@@ -10,25 +10,39 @@ import type {
   BatchJobStatus,
   GenerateOptions,
   Schema,
+  TokenRates,
 } from "./utils";
 
-import { withRetry } from "./utils";
+import { ratesFor, withRetry } from "./utils";
 
 import { logger } from "@/utils/logger";
 import { stringifyResult } from "@/utils/text";
 
-const PRICE_IN = 3 / 1_000_000;
-const PRICE_OUT = 15 / 1_000_000;
+const DEFAULT_RATES: TokenRates = { input: 3 / 1_000_000, output: 15 / 1_000_000 };
+/** Haiku 5.5 costs more above 100,000 prompt tokens, which no job description reaches. */
+const MODEL_RATES: Record<string, TokenRates> = {
+  "claude-haiku-5-5": { input: 0.1 / 1_000_000, output: 0.5 / 1_000_000 },
+};
 export const ANTHROPIC_BATCH_DISCOUNT = 0.5;
 
-export function calculateAnthropicCost(usage?: {
-  input_tokens?: number;
-  output_tokens?: number;
-} | null): number {
+export function calculateAnthropicCost(
+  usage?: {
+    input_tokens?: number;
+    output_tokens?: number;
+  } | null,
+  model?: string
+): number {
   const inputTokens = usage?.input_tokens ?? 0;
   const outputTokens = usage?.output_tokens ?? 0;
 
-  return inputTokens * PRICE_IN + outputTokens * PRICE_OUT;
+  const rates = ratesFor(model, MODEL_RATES, DEFAULT_RATES);
+
+  return inputTokens * rates.input + outputTokens * rates.output;
+}
+
+/** Claude 5 does not take sampling parameters. Older models keep a fixed answer with 0. */
+export function samplingFor(model: string): { temperature?: number } {
+  return /^claude-(3|haiku-4|sonnet-4|opus-4-[0-6])/.test(model) ? { temperature: 0 } : {};
 }
 
 export class AnthropicProvider implements AIProvider {
@@ -92,6 +106,7 @@ export class AnthropicProvider implements AIProvider {
         | {
             type: "succeeded";
             message: {
+              model?: string;
               content: Array<{ type: string; input?: unknown }>;
               usage?: { input_tokens?: number; output_tokens?: number };
             };
@@ -107,7 +122,9 @@ export class AnthropicProvider implements AIProvider {
       return {
         key: item.custom_id,
         result,
-        cost: calculateAnthropicCost(item.result.message.usage) * ANTHROPIC_BATCH_DISCOUNT,
+        cost:
+          calculateAnthropicCost(item.result.message.usage, item.result.message.model) *
+          ANTHROPIC_BATCH_DISCOUNT,
         error: result ? undefined : "Anthropic batch response did not contain tool_use",
       };
     }
@@ -141,7 +158,7 @@ export class AnthropicProvider implements AIProvider {
       const response = await withRetry(() =>
         this.client.messages.create({
           model,
-          temperature: 0,
+          ...samplingFor(model),
           max_tokens: 4096,
           system: options?.systemInstruction,
           tools: [
@@ -172,7 +189,7 @@ export class AnthropicProvider implements AIProvider {
 
       return {
         result,
-        cost: calculateAnthropicCost(response.usage),
+        cost: calculateAnthropicCost(response.usage, model),
       };
     } catch (error) {
       logger.error({ err: error }, `${RED_CROSS} Error generating Anthropic response`);
@@ -197,7 +214,7 @@ export class AnthropicProvider implements AIProvider {
               custom_id: request.key,
               params: {
                 model,
-                temperature: 0,
+                ...samplingFor(model),
                 max_tokens: 4096,
                 system: request.systemInstruction,
                 tools: [
