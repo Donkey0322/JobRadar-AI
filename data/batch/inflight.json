@@ -1,1 +1,295 @@
-[]
+[
+  {
+    "name": "batches/5t9bkltsh8b430c8zmsp2qhonfj3nmjdxaim",
+    "submittedAt": "2026-12-23T02:18:48.697Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Kepler",
+        "role": "Embedded Software Engineering Intern",
+        "link": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7",
+        "location": "Toronto, Canada",
+        "postedAt": "2026-12-23T00:33:27.321Z",
+        "workId": "70e4528e-9c5e-412a-9624-d352df741eaa"
+      },
+      {
+        "company": "Encepta",
+        "role": "Software Developer Co-op",
+        "link": "https://encepta.bamboohr.com/careers/189",
+        "location": "Burnaby, Canada",
+        "postedAt": "2026-12-23T00:33:27.321Z",
+        "workId": "ecc30de3-b10c-4a4d-9e50-d2686afbc73b"
+      },
+      {
+        "company": "Apple",
+        "role": "Software Development Engineer in Test",
+        "link": "https://jobs.apple.com/en-us/details/200702578-0836/software-development-engineer-in-test?team=SFTWR",
+        "location": "Cupertino",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.013Z",
+        "workId": "b1e0ccba-f1c8-429e-b8f5-fdfd6a31b23b"
+      },
+      {
+        "company": "Apple",
+        "role": "WPC Apple Card Data Scientist",
+        "link": "https://jobs.apple.com/en-us/details/200671949-1435/wpc-apple-card-data-scientist?team=SFTWR",
+        "location": "Cary",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.013Z",
+        "workId": "6cd5c890-a000-4d20-912a-d4ce94fe8ca7"
+      },
+      {
+        "company": "Cambiahealth",
+        "role": "Business Systems Analyst - Support Services",
+        "link": "https://cambiahealth.wd504.myworkdayjobs.com/External/job/Boise-ID/Business-Systems-Analyst---Support-Services_R-7218",
+        "location": "Boise, ID",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "e5c6c500-5dfb-4dc0-8c0f-b668c54b4bc1"
+      },
+      {
+        "company": "Cisco",
+        "role": "Software Engineer",
+        "link": "https://careers.cisco.com/global/en/job/2033185?ph_id=2033185",
+        "location": "Research Triangle Park, North Carolina, United States of America",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "b03b7bef-63e0-4938-a61c-085a257bb207"
+      },
+      {
+        "company": "Cisco",
+        "role": "Software Engineering Technical Leader",
+        "link": "https://careers.cisco.com/global/en/job/2029999?ph_id=2029999",
+        "location": "Milpitas, California, United States of America",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "4af5ae1b-5851-4ca7-943a-0cd9f3a671e9"
+      },
+      {
+        "company": "HPE",
+        "role": "Systems Engineer",
+        "link": "https://careers.hpe.com/us/en/job/1218432?ph_id=1218432",
+        "location": "Herndon, Virginia, 20171",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "96d7e3b8-da6e-4354-91b9-4894a4f80a45"
+      },
+      {
+        "company": "PNC",
+        "role": "Infrastructure Engineer",
+        "link": "https://careers.pnc.com/global/en/job/R236417?ph_id=R236417",
+        "location": "Cleveland, Ohio, United States of America",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "4efd7274-faef-4527-9ea5-8cf3eb4df456"
+      },
+      {
+        "company": "PNC",
+        "role": "Software Engineer Associate (Python, APIs, OCP/Kubernetes, Nvidia GPUs)",
+        "link": "https://careers.pnc.com/global/en/job/R244868?ph_id=R244868",
+        "location": "Pittsburgh, Pennsylvania, United States of America",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "a6c706c6-54d2-4eda-ba9c-8d674c0479c3"
+      },
+      {
+        "company": "DigitalOcean",
+        "role": "Fellow Engineer, AI Inference",
+        "link": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8510316",
+        "location": "Seattle",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "84af529a-415b-49ad-b7c1-90b176951252"
+      },
+      {
+        "company": "Judi Health",
+        "role": "Proposal Development Analyst - Judi Care & Judi Cloud",
+        "link": "https://job-boards.greenhouse.io/judihealth/jobs/5512736008",
+        "location": "Charlotte, North Carolina, United States; Denver, Colorado, United States; New York, New York, United States",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "12279f3b-3987-41cf-9b64-d7f0637b19af"
+      },
+      {
+        "company": "Meta",
+        "role": "Software Engineer",
+        "link": "https://www.metacareers.com/profile/job_details/4503480619943127",
+        "location": "Menlo Park, CA, Remote, US",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "1632a22d-9992-45e1-b5a2-c24fe3f83879"
+      },
+      {
+        "company": "Meta",
+        "role": "Software Engineer (Systems)",
+        "link": "https://www.metacareers.com/profile/job_details/2086110022265579",
+        "location": "Sunnyvale, CA",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "e18ac8e9-5ab1-43ba-9bda-7fa8026758cf"
+      },
+      {
+        "company": "Meta",
+        "role": "Software Engineer (Systems)",
+        "link": "https://www.metacareers.com/profile/job_details/1630079122041389",
+        "location": "Menlo Park, CA",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "4faf4bcb-87c3-430e-9a63-20b848b51c3e"
+      },
+      {
+        "company": "Meta",
+        "role": "Software Engineer (Systems)",
+        "link": "https://www.metacareers.com/profile/job_details/1926054501729741",
+        "location": "Menlo Park, CA",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "0841b11e-9422-4bb5-ae7b-8a60deb64553"
+      },
+      {
+        "company": "Meta",
+        "role": "Software Engineer, iOS",
+        "link": "https://www.metacareers.com/profile/job_details/1431630225750624",
+        "location": "Menlo Park, CA",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "236829de-7d55-4e6c-bc59-fbf503e015b2"
+      },
+      {
+        "company": "Meta",
+        "role": "Security Engineer",
+        "link": "https://www.metacareers.com/profile/job_details/1701897034667033",
+        "location": "Menlo Park, CA, Remote, US",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "079c489e-6ebe-4742-b52f-01c2f8592d2c"
+      },
+      {
+        "company": "Meta",
+        "role": "Software Engineer, Systems",
+        "link": "https://www.metacareers.com/profile/job_details/1175501598509771",
+        "location": "Bellevue, WA",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "a116cf7a-2c2b-4bee-bb4b-5cb51f1e1d81"
+      },
+      {
+        "company": "Meta",
+        "role": "Software Engineer",
+        "link": "https://www.metacareers.com/profile/job_details/960109816485944",
+        "location": "Menlo Park, CA, Remote, US",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "e9f9ec6a-70e5-44e9-b278-539ab4690960"
+      },
+      {
+        "company": "Meta",
+        "role": "Software Engineer (Systems)",
+        "link": "https://www.metacareers.com/profile/job_details/1570526374374766",
+        "location": "Burlingame, CA",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "e0868910-a378-4929-bfac-dc9c00a435df"
+      },
+      {
+        "company": "Meta",
+        "role": "Software Engineer",
+        "link": "https://www.metacareers.com/profile/job_details/2284544722467595",
+        "location": "Menlo Park, CA, Remote, US",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "ba9b1bef-ac95-41ba-9c39-0037439b6f3a"
+      },
+      {
+        "company": "Meta",
+        "role": "Software Engineer",
+        "link": "https://www.metacareers.com/profile/job_details/1170241752590890",
+        "location": "Bellevue, WA",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "dad0dbb6-4644-4449-9080-17eea7c29e31"
+      },
+      {
+        "company": "Nc",
+        "role": "Business Systems Analyst I (Wake County) -- Temporary",
+        "link": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Business-Systems-Analyst-I--Wake-County-----Temporary_JR-131157",
+        "location": "Wake County, NC",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "bfb944c2-2c1d-416e-9c56-1ddb801184e4"
+      },
+      {
+        "company": "Netflix",
+        "role": "Distributed Systems Engineer 6",
+        "link": "https://explore.jobs.netflix.net/careers/job/790320309926",
+        "location": "Los Gatos,California,United States of America",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "b2f72e08-be9c-4f92-9fe6-a01840019d8a"
+      },
+      {
+        "company": "Qualcomm",
+        "role": "#Embedded Software Engineer",
+        "link": "https://careers.qualcomm.com/careers/job/446722927736?domain=qualcomm.com&8fold_id=446722927736",
+        "location": "San Diego, California, United States of America",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "939abd31-bb57-4cf0-8809-4f990d87b995"
+      },
+      {
+        "company": "Robinhood",
+        "role": "Analytics Engineer, Platforms Data Science",
+        "link": "https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582",
+        "location": "Menlo Park, CA",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "b8568c05-c7ca-4818-8aeb-5e40ffd642a3"
+      },
+      {
+        "company": "SAIC",
+        "role": "Systems Engineer SETA",
+        "link": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620265",
+        "location": "Las Cruces, NM, United States",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "b08e1e1f-3f26-42ef-83e3-c0710cbf47a0"
+      },
+      {
+        "company": "Saronic",
+        "role": "Robotics Software Engineer - Guidance & Controls",
+        "link": "https://jobs.ashbyhq.com/saronic/9b77f584-bca7-4349-bd25-c050e1244df9",
+        "location": "Austin, TX",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "36969e51-addd-4b56-a600-77526f3daceb"
+      },
+      {
+        "company": "Tapestry",
+        "role": "2027 AI PhD Resident, Research Scientist",
+        "link": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8994309002",
+        "location": "Mountain View, CA (HQ)",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "4796678b-50b7-4f89-bfae-35bddc28a304"
+      },
+      {
+        "company": "Trace3",
+        "role": "Enterprise Platform Developer | PSA platforms - Remote (US based)",
+        "link": "https://job-boards.greenhouse.io/trace3/jobs/8510362?gh_jid=8510362",
+        "location": "Chicago, IL",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "3580b2ee-27d1-4e92-8485-1e0684fde3ec"
+      },
+      {
+        "company": "Twilio",
+        "role": "Software Engineer (L3)",
+        "link": "https://job-boards.greenhouse.io/twilio/jobs/8476928",
+        "location": "Remote - US",
+        "country": "USA",
+        "postedAt": "2026-12-23T02:17:16.014Z",
+        "workId": "2a8c4ea8-7c0d-4b9b-82b1-da44cf35ab3d"
+      }
+    ]
+  }
+]
