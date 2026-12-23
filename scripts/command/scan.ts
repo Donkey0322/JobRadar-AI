@@ -90,7 +90,8 @@ export default async function syncDiscover() {
       ...(await discovery.prepare({ jobs: discovered.jobs, source: "scan" })),
 
       filter(job) {
-        if (job.country && !allowsCountry(job.country, CONFIG)) {
+        // A listing location can be too vague to place. The JD decides those after analysis.
+        if (job.country && job.country !== "Unsure" && !allowsCountry(job.country, CONFIG)) {
           logger.info(
             {
               company: job.company,

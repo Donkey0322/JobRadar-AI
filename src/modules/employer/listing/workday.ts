@@ -17,6 +17,9 @@ const PAGE_SIZE = 20;
 const MAX_PAGES = 20;
 const MAX_LIST_PAGES = 80;
 
+/** The listing only counts the places of a multi-location job, e.g. "2 Locations". */
+const LOCATION_COUNT = /^\d+ locations?$/i;
+
 const identifierMap = {
   talentmanagementsolution: "jonas",
   globalhr: "rtx",
@@ -38,6 +41,13 @@ export type WorkdayJob = z.infer<typeof WorkdayJobSchema>;
 
 const WorkdayResponseSchema = z.object({
   jobPostings: z.array(z.unknown()),
+});
+
+const WorkdayJobDetailSchema = z.object({
+  jobPostingInfo: z.object({
+    location: z.string().nullish(),
+    additionalLocations: z.array(z.string()).nullish(),
+  }),
 });
 
 export class WorkdayBoard extends Board<WorkdayJob> {
@@ -174,10 +184,63 @@ export class WorkdayBoard extends Board<WorkdayJob> {
       return [];
     }
 
-    return this.screen(
+    const jobs = this.screen(
       results.map((job) => this.posting(job, company)),
       knownKeys
     ).map((posting) => posting.toJob());
+
+    return this.withNamedLocations(jobs, company, signal);
+  }
+
+  /**
+   * Replace a location count with the places named in the job detail. Runs after
+   * screening, one request at a time, so only new target jobs cost a request.
+   * The first failure ends the lookups and the remaining jobs keep their count.
+   */
+  private async withNamedLocations(
+    jobs: Job[],
+    company: Company,
+    signal: AbortSignal
+  ): Promise<Job[]> {
+    const named = [...jobs];
+
+    for (const [index, job] of jobs.entries()) {
+      if (!LOCATION_COUNT.test(job.location.trim())) continue;
+
+      try {
+        const location = await this.fetchNamedLocation(job, company, signal);
+        if (location) named[index] = { ...job, location };
+      } catch (error) {
+        logger.warn(
+          { company: company.name, url: job.link, err: error },
+          "⚠️ Workday location lookup failed"
+        );
+        break;
+      }
+    }
+
+    return named;
+  }
+
+  private async fetchNamedLocation(
+    job: Job,
+    company: Company,
+    signal: AbortSignal
+  ): Promise<string> {
+    const externalPath = job.link.slice(company.domain.length);
+    const res = await fetch(`${company.page.replace(/\/jobs$/, "")}${externalPath}`, {
+      headers: { Accept: "application/json", "Accept-Language": "en-US" },
+      signal,
+    });
+
+    if (!res.ok) throw new Error(`Workday job detail returned ${res.status}`);
+
+    const { jobPostingInfo } = WorkdayJobDetailSchema.parse(await res.json());
+    const places = [jobPostingInfo.location, ...(jobPostingInfo.additionalLocations ?? [])]
+      .map((place) => place?.trim())
+      .filter((place): place is string => Boolean(place));
+
+    return [...new Set(places)].join(", ");
   }
 
   private async paginateJobPostings(

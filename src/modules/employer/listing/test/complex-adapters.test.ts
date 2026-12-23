@@ -155,6 +155,75 @@ describe("complex ATS adapters", () => {
     });
   });
 
+  describe("Workday location counts", () => {
+    const detailUrl = (id: number) =>
+      `https://acme.wd1.myworkdayjobs.com/wday/cxs/acme/external/job/Engineer_R${id}`;
+
+    function listing(...postings: object[]) {
+      return jsonResponse({ jobPostings: postings }, workdayDiscoveryCompany.page);
+    }
+
+    function counted(id: number) {
+      return { ...workdayPosting(id, "Posted Today"), locationsText: "2 Locations" };
+    }
+
+    it("names the places of a new multi-location job", async () => {
+      mockFetch.mockResolvedValueOnce(listing(counted(1), workdayPosting(2, "Posted Today")));
+      mockFetch.mockResolvedValueOnce(
+        jsonResponse(
+          {
+            jobPostingInfo: {
+              location: "California - San Francisco",
+              additionalLocations: ["Washington - Bellevue", "California - San Francisco"],
+            },
+          },
+          detailUrl(1)
+        )
+      );
+
+      const jobs = await workdayBoard.fetch(
+        workdayDiscoveryCompany,
+        new Set(),
+        AbortSignal.timeout(1000)
+      );
+
+      expect(jobs.map((job) => job.location)).toEqual([
+        "California - San Francisco, Washington - Bellevue",
+        "Remote",
+      ]);
+      expect(mockFetch).toHaveBeenCalledTimes(2);
+      expect(mockFetch.mock.calls[1]?.[0]).toBe(detailUrl(1));
+    });
+
+    it("does not look up known or non-target jobs", async () => {
+      vi.mocked(isTarget).mockImplementation((title) => title !== "Software Engineer 2");
+      mockFetch.mockResolvedValueOnce(listing(counted(1), counted(2)));
+
+      const jobs = await workdayBoard.fetch(
+        workdayDiscoveryCompany,
+        toJobKeySet([workdayLink(1)]),
+        AbortSignal.timeout(1000)
+      );
+
+      expect(jobs).toEqual([]);
+      expect(mockFetch).toHaveBeenCalledTimes(1);
+    });
+
+    it("keeps every job and stops looking up after a failure", async () => {
+      mockFetch.mockResolvedValueOnce(listing(counted(1), counted(2)));
+      mockFetch.mockResolvedValueOnce(new Response("", { status: 429 }));
+
+      const jobs = await workdayBoard.fetch(
+        workdayDiscoveryCompany,
+        new Set(),
+        AbortSignal.timeout(1000)
+      );
+
+      expect(jobs.map((job) => job.location)).toEqual(["2 Locations", "2 Locations"]);
+      expect(mockFetch).toHaveBeenCalledTimes(2);
+    });
+  });
+
   it("keeps Workday jobs already fetched when a later discover page fails", async () => {
     const company: Company = {
       name: "acme",

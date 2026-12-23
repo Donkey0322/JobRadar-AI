@@ -131,6 +131,21 @@ describe("scan and sync summaries", () => {
     expect(markdown).not.toContain("Down");
   });
 
+  it("skips only jobs whose listing country is known and not allowed", async () => {
+    summaryDir();
+    companies.mockResolvedValue([{ company: "Acme" }]);
+    fetchEmployerJobs.mockResolvedValue({ jobs: [], slow: [], failed: [] });
+    classifyLocations.mockResolvedValue([]);
+    processJobs.mockResolvedValue(processed());
+
+    await syncDiscover();
+
+    const { filter } = processJobs.mock.lastCall![0];
+    expect(filter({ country: "USA" })).toBe(false);
+    expect(filter({ country: "Unsure" })).toBe(false);
+    expect(filter({ country: "India" })).toBe(true);
+  });
+
   it("marks the scan partial when a listing failed and analysis succeeded", async () => {
     const dir = summaryDir();
     companies.mockResolvedValue([{ company: "Acme" }]);

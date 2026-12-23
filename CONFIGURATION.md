@@ -68,7 +68,7 @@ Select at least one category. Omit an unused role group instead of giving it an 
 
 ### Countries and eligibility
 
-- `target.countries` is required. See [accepted country names](./src/constants/country.ts), including `Remote`, `Other` and `Unsure`. Select `Unsure` explicitly to accept an undetermined country. A manually configured empty array accepts every country except `Unsure`.
+- `target.countries` is required. See [accepted country names](./src/constants/country.ts), including `Remote`, `Other` and `Unsure`. Select `Unsure` explicitly to accept an undetermined country. A manually configured empty array accepts every country except `Unsure`. During a scan, a job whose listing location is undetermined still goes to JD analysis, and this setting applies to the country found there.
 - Every key in `target.filter` must appear in `target.countries`. An omitted country rule adds no restrictions. The setup form applies the same options to all selected countries. Edit the file directly for different country rules.
 
 | Country rule | When set to `false` | When `true` or omitted |

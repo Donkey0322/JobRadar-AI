@@ -38,6 +38,10 @@ function buildPayload(jobs: Job[]): LocationPayloadItem[] {
   }));
 }
 
+function isCountry(value: unknown): value is Country {
+  return COUNTRIES.includes(value as Country);
+}
+
 function parseLocationResult(result: string | null, expectedLength: number): Country[] {
   if (!result) {
     logger.error({ result }, `${RED_CROSS} Classify locations failed: empty AI result`);
@@ -66,16 +70,14 @@ function parseLocationResult(result: string | null, expectedLength: number): Cou
     return Array(expectedLength).fill("Unsure");
   }
 
-  const invalidItems = parsed.filter(
-    (item) => typeof item !== "string" || !COUNTRIES.includes(item as Country)
-  );
+  const invalidItems = parsed.filter((item) => !isCountry(item));
 
   if (invalidItems.length > 0) {
     logger.error({ invalidItems, result }, `${RED_CROSS} Invalid location values`);
-    return Array(expectedLength).fill("Unsure");
   }
 
-  return parsed as Country[];
+  // One answer outside the list must not discard the rest of the batch.
+  return parsed.map((item) => (isCountry(item) ? item : "Unsure"));
 }
 
 async function classifyBatch(jobs: Job[]): Promise<{ result: Country[]; cost: number }> {

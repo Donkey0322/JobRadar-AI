@@ -39,6 +39,15 @@ describe("classifyLocations", () => {
     expect(options.systemInstruction).toContain(await getCountryRules());
   });
 
+  it("marks only an invalid answer Unsure and keeps the rest of the batch", async () => {
+    callAIModelMock.mockResolvedValue({
+      result: JSON.stringify(["India", "Romania", "USA"]),
+      cost: 0,
+    });
+
+    await expect(classifyLocations([job, job, job])).resolves.toEqual(["India", "Unsure", "USA"]);
+  });
+
   it("returns Unsure without calling AI when AI is disabled in config", async () => {
     const ai = CONFIG.ai;
     CONFIG.ai = { enabled: false };
