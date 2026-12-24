@@ -2119,4 +2119,4 @@
 
 ---
 
-<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-24T04:49:33.822Z</code></sub>
+<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-24T05:23:51.001Z</code></sub>
