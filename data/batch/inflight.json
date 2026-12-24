@@ -1,1 +1,88 @@
-[]
+[
+  {
+    "name": "batches/eywsb0ft971hktzrcjaxi5hw0iwoz4xbgaxg",
+    "submittedAt": "2026-12-24T07:10:46.634Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer, Leo Telemetry Platform",
+        "link": "https://amazon.jobs/en/jobs/10637153",
+        "location": "US, WA, Redmond",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-24T07:09:24.988Z",
+        "workId": "e770a1d2-9c5e-4149-b5fd-40b18c7d66b8"
+      },
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer, Leo Telemetry Platform",
+        "link": "https://amazon.jobs/en/jobs/10637152",
+        "location": "US, WA, Redmond",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-24T07:09:24.988Z",
+        "workId": "6b3f4796-ed3c-4962-8d81-2bdb3ac50f5d"
+      },
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer, Leo Telemetry Platform",
+        "link": "https://amazon.jobs/en/jobs/10637136",
+        "location": "US, WA, Redmond",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-24T07:09:24.988Z",
+        "workId": "ae0c4fb8-8ae6-4e75-b89a-08513a73caf6"
+      },
+      {
+        "company": "Cisco",
+        "role": "Software Engineer - C/C++",
+        "link": "https://careers.cisco.com/global/en/job/2030795?ph_id=2030795",
+        "location": "Bangalore, India",
+        "countries": [
+          "India"
+        ],
+        "postedAt": "2026-12-24T07:09:24.986Z",
+        "expired": false,
+        "reopenedAt": "2026-12-24T07:09:24.986Z",
+        "workId": "6bf3a382-bb64-4a6c-8d58-eb50dff0e786"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Forensic Regulatory Data Analyst",
+        "link": "https://jobs.lever.co/jobgether/d6f471f9-5c4d-4080-82af-8a60fbfaa503",
+        "location": "New York, NY",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-24T07:09:24.988Z",
+        "workId": "be4b418c-101d-4afd-af1e-daa590947c5f"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Systems Architecture & Integration Engineer",
+        "link": "https://jobs.lever.co/jobgether/59808114-8231-4b3f-9c19-4f68e325e21f",
+        "location": "San Francisco Bay Area",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-24T07:09:24.988Z",
+        "workId": "31ce6532-0609-4b10-a758-ccfad96f312d"
+      },
+      {
+        "company": "Qualtrics",
+        "role": "Technical Escalation Engineering: System Developer",
+        "link": "https://www.qualtrics.com/careers/us/en/job/8510143?gh_jid=8510143",
+        "location": "Provo, Utah, United States",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-24T07:09:24.988Z",
+        "workId": "95a75034-fd4c-4bd3-83ca-5e99b69fe1c0"
+      }
+    ]
+  }
+]
