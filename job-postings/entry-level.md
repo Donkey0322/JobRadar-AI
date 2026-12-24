@@ -14,6 +14,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Jobgether</td>
+      <td width="420" align="left" valign="top">Forensic Regulatory Data Analyst</td>
+      <td width="180" align="left" valign="top">New York, NY</td>
+      <td width="120" align="left" valign="top"><a href="https://jobs.lever.co/jobgether/d6f471f9-5c4d-4080-82af-8a60fbfaa503"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top">Dec 23</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Soleo Health</td>
       <td width="420" align="left" valign="top">Junior Software Engineer</td>
       <td width="180" align="left" valign="top">Chesterfield, MO</td>
@@ -2106,17 +2113,10 @@
       <td width="120" align="left" valign="top"><a href="https://jobs.smartrecruiters.com/Experian/744000166670489"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Dec 11</td>
     </tr>
-    <tr>
-      <td width="180" align="left" valign="top">Roku</td>
-      <td width="420" align="left" valign="top">AI Software Engineer, Early Careers<br /><img height="18" alt="citizen only" src="https://img.shields.io/badge/citizen%20only-ff6b6b?style=plastic" /> <img height="18" alt="no visa" src="https://img.shields.io/badge/no%20visa-60a5fa?style=plastic" /></td>
-      <td width="180" align="left" valign="top">San Jose, CA</td>
-      <td width="120" align="left" valign="top"><a href="https://www.weareroku.com/jobs/8475677?gh_jid=8475677"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="120" align="left" valign="top">Dec 11</td>
-    </tr>
   </tbody>
 </table>
-<p><sub>Showing 300 of 3,559 opportunities in this section.</sub></p>
+<p><sub>Showing 300 of 3,560 opportunities in this section.</sub></p>
 
 ---
 
-<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-24T07:10:37.991Z</code></sub>
+<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-24T07:13:17.515Z</code></sub>
