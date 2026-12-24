@@ -447,6 +447,9 @@ export async function persistAnalyzedJobs(analyzed: Array<{ job: Job; jd: JD; co
 
   function noteOpportunity(posting: Posting) {
     const before = opportunities.appended.length;
+    // Every posting here has a JD, so an earlier failure to get one no longer applies.
+    // `gone` stays: it says the posting itself was removed.
+    if (posting.stop?.reason !== "gone") posting.stop = undefined;
     recordSeenOpportunity(opportunities, posting.toJob(), "preserve");
 
     if (opportunities.appended.length > before) {

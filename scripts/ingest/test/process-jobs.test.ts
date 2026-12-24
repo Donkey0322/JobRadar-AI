@@ -262,6 +262,43 @@ describe("processJobs", () => {
     ]);
   });
 
+  it.each([
+    { reason: "undetermined", expired: false, kept: false },
+    { reason: "exhausted", expired: false, kept: false },
+    { reason: "gone", expired: true, kept: true },
+  ] as const)("stores the JD of a retried job and handles its $reason stop", async (row) => {
+    const job = makeJob("retried");
+    const stop = { reason: row.reason, code: 404, at: "2026-01-01T00:00:00.000Z" };
+    const stored = {
+      ...job,
+      jd: null,
+      postedAt: "2026-01-01T00:00:00.000Z",
+      expired: row.expired,
+      stop,
+    };
+    dataMocks.jobs.loadInFileOrder.mockResolvedValue([stored]);
+    dataMocks.opportunities.load.mockResolvedValue([stored]);
+
+    await persistAnalyzedJobs([{ job, jd: usaJd, cost: 0.002 }]);
+
+    const [saved] = dataMocks.opportunities.replace.mock.calls[0]![0];
+    expect(saved).toMatchObject({ link: job.link, jd: usaJd, expired: row.expired });
+    expect(saved.stop).toEqual(row.kept ? stop : undefined);
+  });
+
+  it("drops a stop carried by a queued job that has no stored row", async () => {
+    const job: Job = {
+      ...makeJob("carried"),
+      stop: { reason: "exhausted", code: 429, at: "2026-01-01T00:00:00.000Z" },
+    };
+
+    await persistAnalyzedJobs([{ job, jd: usaJd, cost: 0.002 }]);
+
+    const [saved] = dataMocks.opportunities.append.mock.calls[0]![0];
+    expect(saved).toMatchObject({ link: job.link, jd: usaJd });
+    expect(saved).not.toHaveProperty("stop");
+  });
+
   it("saves non-notify titles without emailing", async () => {
     const job = makeJob("senior");
     job.role = "Senior Software Engineer";
