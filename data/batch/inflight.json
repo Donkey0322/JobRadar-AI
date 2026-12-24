@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "name": "batches/23xkh9ipfzgam322mjg7ev7gn1vz9w04r9w8",
+    "submittedAt": "2026-12-24T19:49:05.331Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Recruiting.ultipro.com",
+        "role": "Software/Application Engineer Intern",
+        "link": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6",
+        "location": "Cottage Grove, WI",
+        "postedAt": "2026-12-24T19:47:44.645Z",
+        "workId": "7553a775-ea6a-4010-a0e4-8cf26368f4d5"
+      },
+      {
+        "company": "Recruiting.ultipro.com",
+        "role": "Data Analyst Intern",
+        "link": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351",
+        "location": "Cottage Grove, WI",
+        "postedAt": "2026-12-24T19:47:44.645Z",
+        "workId": "adb02165-d57d-446a-80ab-388ad5f2f80e"
+      }
+    ]
+  }
+]
