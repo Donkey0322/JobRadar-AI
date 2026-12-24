@@ -89,9 +89,9 @@
 
 Each category page shows up to 300 of the latest opportunities.
 
-- [2027 Summer Intern](./job-postings/summer-intern.md) — 2,733 opportunities
-- [Off Season Intern](./job-postings/off-season-intern.md) — 2,039 opportunities
-- [Entry Level](./job-postings/entry-level.md) — 4,482 opportunities
+- [2027 Summer Intern](./job-postings/summer-intern.md) — 2,219 opportunities
+- [Off Season Intern](./job-postings/off-season-intern.md) — 1,560 opportunities
+- [Entry Level](./job-postings/entry-level.md) — 3,559 opportunities
 
 ## The List 🚴‍♂️
 
@@ -322,7 +322,7 @@ Each category page shows up to 300 of the latest opportunities.
     </tr>
   </tbody>
 </table>
-<p><sub>Showing 30 of 2,733 opportunities in this section.</sub></p>
+<p><sub>Showing 30 of 2,219 opportunities in this section.</sub></p>
 
 ### Off Season Intern
 
@@ -537,7 +537,7 @@ Each category page shows up to 300 of the latest opportunities.
       <td width="180" align="left" valign="top">Sunday Robotics</td>
       <td width="420" align="left" valign="top">Robotics Systems Engineer Intern</td>
       <td width="180" align="left" valign="top">Redwood City, CA</td>
-      <td width="120" align="left" valign="top"><a href="https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top"><a aria-disabled="true"><img height="28" alt="apply (expired)" src="https://img.shields.io/badge/Apply-9ca3af?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Dec 4</td>
     </tr>
     <tr>
@@ -549,7 +549,7 @@ Each category page shows up to 300 of the latest opportunities.
     </tr>
   </tbody>
 </table>
-<p><sub>Showing 30 of 2,039 opportunities in this section.</sub></p>
+<p><sub>Showing 30 of 1,560 opportunities in this section.</sub></p>
 
 ### Entry Level
 
@@ -776,7 +776,7 @@ Each category page shows up to 300 of the latest opportunities.
     </tr>
   </tbody>
 </table>
-<p><sub>Showing 30 of 4,482 opportunities in this section.</sub></p>
+<p><sub>Showing 30 of 3,559 opportunities in this section.</sub></p>
 
 <!-- TABLE_END -->
 
@@ -795,7 +795,7 @@ Each category page shows up to 300 of the latest opportunities.
     <span style="color:#374151;">
       📦 Generated from <code>jobs.json</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-24T03:08:12.269Z</code>
+      🕒 Last updated <code>2026-12-24T04:45:58.741Z</code>
     </span>
   </p>
 </div>
