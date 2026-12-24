@@ -4722,6 +4722,7 @@
       "https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program",
       "https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program",
       "https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program",
+      "https://amazon.jobs/en/jobs/10629677",
       "https://amazon.jobs/en/jobs/10630095",
       "https://amazon.jobs/en/jobs/10630181",
       "https://amazon.jobs/en/jobs/10630397",
@@ -4875,6 +4876,7 @@
       "https://amazon.jobs/en/jobs/10637186",
       "https://amazon.jobs/en/jobs/10637187",
       "https://amazon.jobs/en/jobs/10637284",
+      "https://amazon.jobs/en/jobs/10637343",
       "https://amazon.jobs/en/jobs/2893777",
       "https://amazon.jobs/en/jobs/3038930",
       "https://amazon.jobs/en/jobs/3087196",
@@ -5231,7 +5233,8 @@
       "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018126",
       "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018138",
       "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018335",
-      "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018343"
+      "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018343",
+      "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018537"
     ]
   },
   {
@@ -8826,7 +8829,8 @@
       "https://job-boards.greenhouse.io/axon/jobs/8001665003",
       "https://job-boards.greenhouse.io/axon/jobs/8057401003",
       "https://job-boards.greenhouse.io/axon/jobs/8204571003",
-      "https://job-boards.greenhouse.io/axon/jobs/8242781003"
+      "https://job-boards.greenhouse.io/axon/jobs/8242781003",
+      "https://job-boards.greenhouse.io/axon/jobs/8242783003"
     ]
   },
   {
@@ -12532,6 +12536,7 @@
     "domain": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics",
     "page": "https://bostondynamics.wd1.myworkdayjobs.com/wday/cxs/bostondynamics/Boston_Dynamics/jobs",
     "urls": [
+      "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-Controls-Reliability--Senior-Data-Engineer_R3241",
       "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547",
       "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549",
       "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548",
@@ -15647,6 +15652,7 @@
       "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1001899-1",
       "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1002368-1",
       "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1002398-1",
+      "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1002483-2",
       "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1002484-1",
       "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1003836-1",
       "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1005191-1",
@@ -18740,6 +18746,7 @@
       "https://jobs.citi.com/job/chennai/big-data-engineer/287/104638355968",
       "https://jobs.citi.com/job/chennai/bigdata-backend-engineer/287/102333973712",
       "https://jobs.citi.com/job/chennai/data-engineer-pyspark/287/102940371824",
+      "https://jobs.citi.com/job/chennai/data-engineer/287/105009407184",
       "https://jobs.citi.com/job/chennai/full-stack-developer-avp/287/102860939424",
       "https://jobs.citi.com/job/chennai/full-stack-engineer-with-react/287/104331629840",
       "https://jobs.citi.com/job/chennai/java-full-stack-developer/287/104126274240",
@@ -18747,6 +18754,7 @@
       "https://jobs.citi.com/job/chennai/java-full-stack-developer/287/104998506672",
       "https://jobs.citi.com/job/chennai/java-react-full-stack-engineer/287/104029763024",
       "https://jobs.citi.com/job/chennai/junior-ios-developer/287/104879525632",
+      "https://jobs.citi.com/job/chennai/site-reliability-engineer-database-platforms/287/99108131568",
       "https://jobs.citi.com/job/city-of-taguig/reference-data-services-analyst-officer/287/103504254176",
       "https://jobs.citi.com/job/city-of-taguig/reference-data-services-analyst-risk-legal-projects-apac-shift/287/104712474672",
       "https://jobs.citi.com/job/city-of-taguig/reference-data-services-intermediate-analyst-officer/287/103504254080",
@@ -46834,10 +46842,15 @@
       "https://paypal.eightfold.ai/careers/job/274923957832?domain=paypal.com&8fold_id=274923957832",
       "https://paypal.eightfold.ai/careers/job/274923957834?domain=paypal.com&8fold_id=274923957834",
       "https://paypal.eightfold.ai/careers/job/274923957841?domain=paypal.com&8fold_id=274923957841",
+      "https://paypal.eightfold.ai/careers/job/274923957845?domain=paypal.com&8fold_id=274923957845",
+      "https://paypal.eightfold.ai/careers/job/274923957847?domain=paypal.com&8fold_id=274923957847",
+      "https://paypal.eightfold.ai/careers/job/274923957848?domain=paypal.com&8fold_id=274923957848",
       "https://paypal.eightfold.ai/careers/job/274923957852?domain=paypal.com&8fold_id=274923957852",
+      "https://paypal.eightfold.ai/careers/job/274923957856?domain=paypal.com&8fold_id=274923957856",
       "https://paypal.eightfold.ai/careers/job/274923957864?domain=paypal.com&8fold_id=274923957864",
       "https://paypal.eightfold.ai/careers/job/274923957865?domain=paypal.com&8fold_id=274923957865",
       "https://paypal.eightfold.ai/careers/job/274923957871?domain=paypal.com&8fold_id=274923957871",
+      "https://paypal.eightfold.ai/careers/job/274923957877?domain=paypal.com&8fold_id=274923957877",
       "https://paypal.eightfold.ai/careers/job/274923957879?domain=paypal.com&8fold_id=274923957879",
       "https://paypal.eightfold.ai/careers/job/274923957886?domain=paypal.com&8fold_id=274923957886",
       "https://paypal.eightfold.ai/careers/job/274923957890?domain=paypal.com&8fold_id=274923957890",
@@ -58594,6 +58607,7 @@
       "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/Burlington-Vermont/Data-Engineer_JREQ203740-1",
       "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/Canada-Toronto-Ontario/AI-Engineer--Product-Analytics_JREQ202780",
       "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/Canada-Toronto-Ontario/Software-Engineer_JREQ202179",
+      "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/India-Bengaluru-Karnataka/Automation-and-AI-Developer_JREQ199610",
       "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/India-Bengaluru-Karnataka/Data-Analyst---GA4--SQL--Snowflake--Tablue-PowerBI_JREQ204358",
       "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/India-Bengaluru-Karnataka/Software-Engineer_JREQ204702",
       "https://thomsonreuters.wd5.myworkdayjobs.com/external_career_site/job/India-Bengaluru-Karnataka/Software-Engineer_JREQ204994-1",
@@ -64692,7 +64706,8 @@
       "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155216",
       "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155329",
       "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155491_2",
-      "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155527"
+      "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155527",
+      "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155563"
     ]
   },
   {
