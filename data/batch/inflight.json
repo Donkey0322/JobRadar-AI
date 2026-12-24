@@ -1,1 +1,90 @@
-[]
+[
+  {
+    "name": "batches/7do5mc1imib6zyq73buuywk314vguk0cah2a",
+    "submittedAt": "2026-12-24T13:48:57.468Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Citi",
+        "role": "Apigee API Platform Engineer",
+        "link": "https://jobs.citi.com/job/chennai/apigee-api-platform-engineer/287/104162618176",
+        "location": "Chennai, Tamil Nadu, India",
+        "countries": [
+          "India"
+        ],
+        "postedAt": "2026-12-24T13:47:34.541Z",
+        "expired": false,
+        "reopenedAt": "2026-12-24T13:47:34.541Z",
+        "workId": "3d97e127-d556-44f0-8682-c8b1bb47dd1a"
+      },
+      {
+        "company": "Citi",
+        "role": "Java Fullstack Developer",
+        "link": "https://jobs.citi.com/job/pune/java-fullstack-developer/287/102321780288",
+        "location": "Pune, Maharashtra, India",
+        "countries": [
+          "India"
+        ],
+        "postedAt": "2026-12-24T13:47:34.541Z",
+        "expired": false,
+        "reopenedAt": "2026-12-24T13:47:34.541Z",
+        "workId": "3a48e5b2-f6a9-4f29-b6f6-fb0da7bef3f5"
+      },
+      {
+        "company": "Google",
+        "role": "Platform Customer Engineer, Financial Services, Google Cloud",
+        "link": "https://www.google.com/about/careers/applications/jobs/results/115864359183229638-platform-customer-engineer-financial-services-google-cloud?sort_by=date&page=2",
+        "location": "Chicago, IL, USA; Detroit, MI, USA; +5 more; +4 more | Remote eligible",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-24T13:47:34.543Z",
+        "workId": "44d2ca33-3b48-4b67-a46d-905e48240630"
+      },
+      {
+        "company": "Hyundai Motor Company",
+        "role": "Embedded Software Development & Integration Engineer",
+        "link": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-Embedded-Software-Development-&-Integration-Engineer-MI-48198/1377685600/",
+        "location": "Superior Charter Township, MI, US, 48198",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-24T13:47:34.543Z",
+        "workId": "d9f766ea-2a89-4e79-b335-469eb7c1beb3"
+      },
+      {
+        "company": "Jobgether",
+        "role": "Advisor .NET Full Stack Developer (C#, ASP.NET, SQL)",
+        "link": "https://jobs.lever.co/jobgether/d51e6c14-1f2f-47d9-b27e-7f9cca580ee0",
+        "location": "US",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-24T13:47:34.543Z",
+        "workId": "56d15754-4d76-4013-a409-8c415c681fe2"
+      },
+      {
+        "company": "Jobgether",
+        "role": "AI Engineer",
+        "link": "https://jobs.lever.co/jobgether/38237c38-9ac2-4407-b3e3-efdb669ee0f3",
+        "location": "South Carolina",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-24T13:47:34.543Z",
+        "workId": "5f2d362e-8f84-4802-99fc-c3a334a63f2a"
+      },
+      {
+        "company": "L3Harris",
+        "role": "Specialist, Systems Engineering - Rocket Engines",
+        "link": "https://jobs.l3harris.com/job/Stennis-Space-Center-Specialist%2C-Systems-Engineering-Rocket-Engines-MS-39529/1444264400/",
+        "location": "Stennis Space Center, MS, US, 39529",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-24T13:47:34.543Z",
+        "workId": "0a8d204d-39de-4a54-b285-1f0320ff2260"
+      }
+    ]
+  }
+]
