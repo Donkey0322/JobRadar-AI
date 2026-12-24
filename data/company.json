@@ -31487,6 +31487,16 @@
     ]
   },
   {
+    "name": "hpe",
+    "ats": "workday",
+    "identifier": "hpe-wfmathpe",
+    "domain": "https://hpe.wd5.myworkdayjobs.com/WFMathpe",
+    "page": "https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/WFMathpe/jobs",
+    "urls": [
+      "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-3"
+    ]
+  },
+  {
     "name": "hpiq",
     "ats": "greenhouse",
     "identifier": "hpiq",
@@ -54795,6 +54805,7 @@
     "domain": "https://soti.wd3.myworkdayjobs.com/soti-next-gen",
     "page": "https://soti.wd3.myworkdayjobs.com/wday/cxs/soti/soti-next-gen/jobs",
     "urls": [
+      "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1",
       "https://soti.wd3.myworkdayjobs.com/soti-next-gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Data-Scientist--Intern--Jan-2027-12-Months-_R10571",
       "https://soti.wd3.myworkdayjobs.com/soti-next-gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10620",
       "https://soti.wd3.myworkdayjobs.com/soti-next-gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10650",
