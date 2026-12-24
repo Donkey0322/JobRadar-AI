@@ -6,7 +6,7 @@ vi.mock("@/utils/logger", () => ({
 
 import { fetchPostingJD } from "../raw";
 
-import { HttpStatusCode, NETWORK_ERROR_CODE } from "@/modules/posting/jd";
+import { HttpStatusCode, isExplicitJDRemoval, NETWORK_ERROR_CODE } from "@/modules/posting/jd";
 
 const PAGE = "https://boards.greenhouse.io/acme/jobs/503";
 const JOB_HTML = `<!doctype html><html><body><script type="application/ld+json">{"@type":"JobPosting","title":"Engineer","description":"Build the platform and own the service."}</script></body></html>`;
@@ -48,6 +48,48 @@ describe("fetchPostingJD status fallback", () => {
       "boards-api.greenhouse.io",
       "boards.greenhouse.io",
     ]);
+  });
+
+  function closedJob(apiStatus: number, landed: string) {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (input: RequestInfo | URL) => {
+        if (String(input).includes("boards-api.greenhouse.io")) {
+          return response(apiStatus, "", apiStatus === 404 ? "Not Found" : "Server Error");
+        }
+        const page = response(200, "<html><body>Current openings</body></html>", "OK");
+        Object.defineProperty(page, "url", { value: landed });
+        return page;
+      })
+    );
+  }
+
+  it("reports a Greenhouse job as removed when the API and the redirect agree", async () => {
+    closedJob(404, "https://job-boards.greenhouse.io/acme?error=true");
+
+    const { error } = await fetchPostingJD(PAGE, AbortSignal.timeout(1000));
+
+    expect(error.code).toBe(HttpStatusCode.NOT_FOUND);
+    expect(isExplicitJDRemoval(error)).toBe(true);
+  });
+
+  it("does not trust the redirect alone when the API is down", async () => {
+    closedJob(503, "https://job-boards.greenhouse.io/acme?error=true");
+
+    const { error } = await fetchPostingJD(PAGE, AbortSignal.timeout(1000));
+
+    expect(isExplicitJDRemoval(error)).toBe(false);
+  });
+
+  it("does not trust an API 404 for a company's own career site", async () => {
+    closedJob(404, "https://www.databricks.com/company/careers");
+
+    const { error } = await fetchPostingJD(
+      "https://www.databricks.com/company/careers/open-positions/job?gh_jid=503",
+      AbortSignal.timeout(1000)
+    );
+
+    expect(isExplicitJDRemoval(error)).toBe(false);
   });
 
   it("returns a 429 without requesting the HTML page", async () => {

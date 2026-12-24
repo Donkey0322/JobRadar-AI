@@ -43,6 +43,10 @@ import { logger } from "@/utils/logger";
  *    "no data" results keep the URL. Only a final HTTP 404 or 410 from the
  *    posting itself removes it.
  *
+ * A URL left unchecked is kept and counted as skipped. That happens when Workday
+ * keeps answering 429, and when the run reaches its time budget. Both let the run
+ * save what it did confirm instead of being cancelled with nothing written.
+ *
  * Every stored URL is checked, including ones whose opportunity title no longer
  * matches the target config. That mismatch does not remove the URL. Expiry is
  * updated only for opportunities that still match. Expired rows last seen more
@@ -66,6 +70,10 @@ const INITIAL_DELAY_MS = 2000;
 const MAX_DELAY_MS = 60_000;
 const FETCH_TIMEOUT_MS = 5 * 60 * 1000;
 const LISTING_TIMEOUT_MS = 2 * 60 * 1000;
+/** Workday limits by caller, not only by host. This many URLs in a row that end in 429 stop its JD checks. */
+const WORKDAY_BLOCKED_LIMIT = 6;
+/** Stop new checks here. The maintenance job is cancelled at 120 minutes and still has to save and push. */
+const CLEAN_BUDGET_MS = 90 * 60 * 1000;
 /** Non-TTY runs log on this interval. The line has no mixed-cost ETA. */
 const CLEAN_PROGRESS_INTERVAL_MS = 30_000;
 const SYNTHETIC_NOT_FOUND = JD_FETCH_ERROR.noData().desc;
@@ -147,13 +155,15 @@ interface TimeSink {
  * Run one fetch under the pool that matches its board. The slot is free when this promise settles.
  * Queue time is the wait for a pool slot. Host cooldown and the Workday JD gap are backoff, not busy time.
  * Non-Workday JD calls this once per attempt and waits for its retry outside the pool.
+ * Once `stopped` is true the task still runs, to record the skip, without a cooldown or gap.
  */
 function runLimited<T>(
   url: string,
   kind: FetchKind,
   task: () => Promise<T>,
   runtime: Runtime,
-  sink: TimeSink
+  sink: TimeSink,
+  stopped: () => boolean
 ): Promise<T> {
   const queuedAt = runtime.now();
   const markQueue = () => {
@@ -182,11 +192,12 @@ function runLimited<T>(
   return getWorkdayHostLimit(host)(() =>
     pool(async () => {
       markQueue();
+      if (stopped()) return task();
       const coolStart = runtime.now();
       await waitForHostCooldown(host, runtime);
       sink.add("backoffMs", Math.max(0, runtime.now() - coolStart));
       const result = await task();
-      if (kind === "jd") {
+      if (kind === "jd" && !stopped()) {
         const gapStart = runtime.now();
         await runtime.sleep(WORKDAY_JD_GAP_MS);
         sink.add("backoffMs", Math.max(0, runtime.now() - gapStart));
@@ -276,6 +287,8 @@ export interface CleanProgress {
   jdBackoff: number;
   retries: number;
   unknown: number;
+  /** Kept without a check, after the Workday block or the time budget. Not part of `unknown`. */
+  skipped: number;
   elapsedMs: number;
 }
 
@@ -296,6 +309,10 @@ export interface CleanReport {
   jdAttempts: number;
   retries: number;
   unknown: number;
+  /** Kept without a final answer because the run stopped checking them. */
+  skipped: number;
+  workdayBlocked: boolean;
+  budgetReached: boolean;
   slugRequests: number;
   byAts: CleanAtsStats[];
   unknownReasons: CleanUnknownReasons;
@@ -365,6 +382,9 @@ export interface CleanHooks {
   onProgress?: (progress: CleanProgress) => void;
   listingTimeoutMs?: number;
   fetchTimeoutMs?: number;
+  budgetMs?: number;
+  /** Company order. A real run shuffles, so a run that stops early does not always skip the same ones. */
+  order?: <T>(items: T[]) => T[];
 }
 
 function formatElapsed(ms: number): string {
@@ -385,6 +405,7 @@ export function formatCleanStatus(progress: CleanProgress): string {
     `backoff ${progress.jdBackoff}`,
     `retries ${progress.retries}`,
     `unknown ${progress.unknown}`,
+    `skipped ${progress.skipped}`,
     formatElapsed(progress.elapsedMs),
   ].join(" ");
 }
@@ -398,6 +419,8 @@ interface ResolvedHooks {
   onProgress?: (progress: CleanProgress) => void;
   listingTimeoutMs: number;
   fetchTimeoutMs: number;
+  budgetMs: number;
+  order: <T>(items: T[]) => T[];
 }
 
 async function runCleanBody(
@@ -423,6 +446,10 @@ async function runCleanBody(
   let jdBackoff = 0;
   let retries = 0;
   let unknown = 0;
+  let skipped = 0;
+  let workdayBlockedInARow = 0;
+  let workdayBlocked = false;
+  let budgetReached = false;
   let listingHits = 0;
   let listingPages = 0;
   let jdAttempts = 0;
@@ -536,6 +563,22 @@ async function runCleanBody(
     reasons[reason]++;
   };
 
+  const outOfTime = (): boolean => {
+    if (!budgetReached && hooks.now() - started >= hooks.budgetMs) budgetReached = true;
+    return budgetReached;
+  };
+  const workdayStopped = (): boolean => outOfTime() || workdayBlocked;
+
+  /** Only a URL that used every retry counts, so one short limit does not stop the board. */
+  const noteWorkdayResult = (error: JDFetchStatus) => {
+    if (error.code !== HttpStatusCode.TOO_MANY_REQUESTS) {
+      workdayBlockedInARow = 0;
+      return;
+    }
+    workdayBlockedInARow++;
+    if (workdayBlockedInARow >= WORKDAY_BLOCKED_LIMIT) workdayBlocked = true;
+  };
+
   const progress = (): CleanProgress => ({
     completed,
     total: unique.length,
@@ -546,6 +589,7 @@ async function runCleanBody(
     jdBackoff,
     retries,
     unknown,
+    skipped,
     elapsedMs: hooks.now() - started,
   });
 
@@ -610,12 +654,18 @@ async function runCleanBody(
     console.error({ url, err: error }, `${RED_CROSS} Error fetching JD`);
   };
 
-  /** Workday keeps the host slot through the retry wait and the JD gap. */
-  const fetchWithRetry = async (url: string, key: string, sink: TimeSink): Promise<JDFetchResult> => {
+  /** Workday keeps the host slot through the retry wait and the JD gap. Null means the run stopped first. */
+  const fetchWithRetry = async (
+    url: string,
+    key: string,
+    sink: TimeSink
+  ): Promise<JDFetchResult | null> => {
     let delay = INITIAL_DELAY_MS;
     let result = await fetchAttempt(url, sink);
     for (let attemptNumber = 0; attemptNumber < MAX_RETRIES && isRetryableJDFetch(result.error); attemptNumber++) {
+      if (workdayStopped()) return null;
       delay = await waitToRetry(url, key, result.error, delay, sink);
+      if (workdayStopped()) return null;
       result = await fetchAttempt(url, sink);
     }
     return result;
@@ -623,11 +673,21 @@ async function runCleanBody(
 
   const confirmJd = async (url: string, key: string, sink: TimeSink): Promise<void> => {
     jdPending = Math.max(0, jdPending - 1);
+    if (workdayStopped()) {
+      skipped++;
+      finish(url);
+      return;
+    }
     jdActive++;
     emit("url");
     try {
-      const { error } = await fetchWithRetry(url, key, sink);
-      applyOutcome(url, key, error);
+      const result = await fetchWithRetry(url, key, sink);
+      if (result) {
+        noteWorkdayResult(result.error);
+        applyOutcome(url, key, result.error);
+      } else {
+        skipped++;
+      }
     } catch (error) {
       failJd(url, key, error);
     } finally {
@@ -649,6 +709,7 @@ async function runCleanBody(
           "jd",
           async () => {
             jdPending = Math.max(0, jdPending - 1);
+            if (outOfTime()) return null;
             jdActive++;
             emit("url");
             try {
@@ -658,8 +719,14 @@ async function runCleanBody(
             }
           },
           runtime,
-          sink
+          sink,
+          outOfTime
         );
+
+        if (!result) {
+          skipped++;
+          return;
+        }
 
         if (attemptNumber >= MAX_RETRIES || !isRetryableJDFetch(result.error)) {
           applyOutcome(url, key, result.error);
@@ -692,7 +759,7 @@ async function runCleanBody(
       const sink = sinkFor("jd", url, key);
       jdTasks.push(
         isWorkdayUrl(url)
-          ? runLimited(url, "jd", () => confirmJd(url, key, sink), runtime, sink)
+          ? runLimited(url, "jd", () => confirmJd(url, key, sink), runtime, sink, workdayStopped)
           : confirmOtherJd(url, key, sink)
       );
     }
@@ -702,7 +769,7 @@ async function runCleanBody(
 
   try {
     await Promise.all(
-      Array.from(urlsByCompany.entries()).map(async ([key, companyUrls]) => {
+      hooks.order(Array.from(urlsByCompany.entries())).map(async ([key, companyUrls]) => {
         const first = companyUrls[0];
         let result: { listed: string[]; unverified: string[] } = {
           listed: [],
@@ -720,7 +787,7 @@ async function runCleanBody(
               first,
               "listing",
               async () => {
-                if (!company?.page) return { listed: [], unverified: [...companyUrls] };
+                if (!company?.page || outOfTime()) return { listed: [], unverified: [...companyUrls] };
                 const busyStart = runtime.now();
                 try {
                   return await hooks.checkListing(
@@ -738,7 +805,8 @@ async function runCleanBody(
                 }
               },
               runtime,
-              sink
+              sink,
+              outOfTime
             );
           }
         } catch (error) {
@@ -796,6 +864,9 @@ async function runCleanBody(
       jdAttempts,
       retries,
       unknown,
+      skipped,
+      workdayBlocked,
+      budgetReached,
       slugRequests: greenhouseSlugRequestCount(),
       byAts: [...atsRows.entries()]
         .sort((a, b) => a[0].localeCompare(b[0]))
@@ -816,6 +887,9 @@ async function runCleanBody(
           jdAttempts: report.jdAttempts,
           retries: report.retries,
           unknown: report.unknown,
+          skipped: report.skipped,
+          workdayBlocked: report.workdayBlocked,
+          budgetReached: report.budgetReached,
           dropped: report.dropped.length,
           kept: report.urls.length,
           slugRequests: report.slugRequests,
@@ -861,8 +935,19 @@ export async function runClean(input: {
       onProgress: input.hooks?.onProgress,
       listingTimeoutMs: input.hooks?.listingTimeoutMs ?? LISTING_TIMEOUT_MS,
       fetchTimeoutMs: input.hooks?.fetchTimeoutMs ?? FETCH_TIMEOUT_MS,
+      budgetMs: input.hooks?.budgetMs ?? CLEAN_BUDGET_MS,
+      order: input.hooks?.order ?? ((items) => items),
     })
   );
+}
+
+function shuffled<T>(items: T[]): T[] {
+  const next = [...items];
+  for (let i = next.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [next[i], next[j]] = [next[j]!, next[i]!];
+  }
+  return next;
 }
 
 async function main() {
@@ -872,7 +957,7 @@ async function main() {
     const storedUrls = Array.from(await store.urls.load());
     const targeted = targetedOpportunities(await store.opportunities.load());
     const companies = await store.companies.load();
-    const report = await runClean({ urls: storedUrls, companies });
+    const report = await runClean({ urls: storedUrls, companies, hooks: { order: shuffled } });
 
     await store.urls.save(new Set(report.urls));
 
@@ -892,6 +977,7 @@ async function main() {
       kept: report.urls.length,
       dropped: report.dropped.length,
       unknown: report.unknown,
+      skipped: report.skipped,
       retries: report.retries,
       elapsedMs: report.elapsedMs,
       saved: "complete",

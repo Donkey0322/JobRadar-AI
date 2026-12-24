@@ -137,6 +137,7 @@ describe("classifyJdFetch", () => {
       jdBackoff: 3,
       retries: 1,
       unknown: 1,
+      skipped: 5,
       elapsedMs: 4_000,
     });
 
@@ -147,6 +148,7 @@ describe("classifyJdFetch", () => {
     expect(line).toContain("backoff 3");
     expect(line).toContain("retries 1");
     expect(line).toContain("unknown 1");
+    expect(line).toContain("skipped 5");
     expect(line).not.toMatch(/eta/i);
   });
 });
@@ -271,7 +273,7 @@ describe("runClean", () => {
     });
 
     const count = (part: string) => calls.filter((url) => url.includes(part)).length;
-    expect(report.dropped).toEqual([gone]);
+    expect(report.dropped).toEqual([gone, redirected]);
     expect(report.urls).toEqual([
       live,
       fallback,
@@ -282,7 +284,6 @@ describe("runClean", () => {
       unavailable,
       timedOut,
       synthetic,
-      redirected,
       workday,
     ]);
     expect(count("/jobs/201")).toBe(1);
@@ -1515,6 +1516,116 @@ describe("runClean", () => {
   });
 });
 
+describe("runClean early stop", () => {
+  const workdayUrl = (index: number) =>
+    `https://tenant${index}.wd1.myworkdayjobs.com/en-US/external/job/Engineer_R${1000 + index}`;
+  const leverUrl = (index: number) =>
+    `https://jobs.lever.co/acme/${String(index).padStart(8, "0")}-1111-4111-8111-111111111111`;
+  const range = (count: number) => Array.from({ length: count }, (_, index) => index + 1);
+  const limited = status(429, "Too Many Requests");
+
+  beforeEach(() => {
+    vi.spyOn(console, "log").mockImplementation(() => {});
+    vi.spyOn(console, "error").mockImplementation(() => {});
+  });
+
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
+
+  it("stops Workday after repeated 429s, keeps its URLs, and still drops a dead job elsewhere", async () => {
+    const workday = range(40).map(workdayUrl);
+    const gone = leverUrl(1);
+    const fetched = new Set<string>();
+
+    const report = await runClean({
+      urls: [...workday, gone],
+      companies: [],
+      hooks: {
+        fetchJd: async (url) => {
+          fetched.add(url);
+          return url === gone ? status(404, "Not Found") : limited;
+        },
+        sleep: async () => undefined,
+        random: () => 0,
+        now: () => 0,
+      },
+    });
+
+    expect(report.workdayBlocked).toBe(true);
+    expect(report.budgetReached).toBe(false);
+    expect(report.dropped).toEqual([gone]);
+    expect(report.urls).toEqual(workday);
+    // Six URLs in a row open the block. The other two slots can hold one URL each.
+    expect(fetched.size - 1).toBeLessThanOrEqual(8);
+    expect(report.unknown + report.skipped).toBe(40);
+    expect(report.unknown).toBeGreaterThanOrEqual(6);
+  });
+
+  it("keeps checking Workday while some jobs answer", async () => {
+    const urls = range(30).map(workdayUrl);
+
+    const report = await runClean({
+      urls,
+      companies: [],
+      hooks: {
+        fetchJd: async (url) => (urls.indexOf(url) % 3 === 0 ? ok() : limited),
+        sleep: async () => undefined,
+        random: () => 0,
+        now: () => 0,
+      },
+    });
+
+    expect(report.workdayBlocked).toBe(false);
+    expect(report.skipped).toBe(0);
+    expect(report.unknown).toBe(20);
+  });
+
+  it("stops at the time budget and returns what it confirmed", async () => {
+    const lever = range(30).map(leverUrl);
+    const workday = range(5).map(workdayUrl);
+    let clock = 0;
+
+    const report = await runClean({
+      urls: [...lever, ...workday],
+      companies: [],
+      hooks: {
+        fetchJd: async () => {
+          clock += 1_000;
+          return status(404, "Not Found");
+        },
+        sleep: async () => undefined,
+        random: () => 0,
+        now: () => clock,
+        budgetMs: 10_000,
+      },
+    });
+
+    expect(report.budgetReached).toBe(true);
+    expect(report.dropped.length).toBeGreaterThanOrEqual(10);
+    expect(report.skipped).toBeGreaterThan(0);
+    expect(report.dropped.length + report.skipped).toBe(35);
+    expect(report.urls).toHaveLength(report.skipped);
+  });
+
+  it("does not start a listing after the budget", async () => {
+    const board = lever("acme", "11111111-1111-4111-8111-111111111111");
+    const checkListing = vi.fn(async () => ({ listed: [], unverified: [] }));
+    const fetchJd = vi.fn(async () => ok());
+
+    const report = await runClean({
+      urls: [board.url],
+      companies: [board.company],
+      hooks: { checkListing, fetchJd, budgetMs: 0 },
+    });
+
+    expect(checkListing).not.toHaveBeenCalled();
+    expect(fetchJd).not.toHaveBeenCalled();
+    expect(report.urls).toEqual([board.url]);
+    expect(report.skipped).toBe(1);
+  });
+});
+
 describe("unknownReason", () => {
   it("keeps structured causes and does not guess from the message", () => {
     expect(unknownReason({ code: 429, desc: "please retry later" })).toBe("429");
@@ -1558,6 +1669,30 @@ describe("cleanUrls", () => {
   afterEach(() => {
     vi.restoreAllMocks();
     vi.unstubAllGlobals();
+  });
+
+  it("saves the confirmed removals when Workday blocks the rest", async () => {
+    const workday = Array.from(
+      { length: 12 },
+      (_, index) => `https://tenant${index}.wd1.myworkdayjobs.com/en-US/external/job/Engineer_R${index}`
+    );
+    const gone = "https://jobs.lever.co/acme/11111111-1111-4111-8111-111111111111";
+    vi.useFakeTimers({ toFake: ["setTimeout", "clearTimeout", "setInterval", "clearInterval", "Date"] });
+    mocks.urlsLoad.mockResolvedValue(new Set([...workday, gone]));
+    vi.stubGlobal("fetch", async (input: RequestInfo | URL) => {
+      const url = String(input);
+      return url.includes("lever.co") ? http(404, "", url) : http(429, "", url);
+    });
+
+    try {
+      const pending = cleanUrls();
+      await vi.advanceTimersByTimeAsync(20 * 60 * 1000);
+      await pending;
+    } finally {
+      vi.useRealTimers();
+    }
+
+    expect(mocks.urlsSave).toHaveBeenCalledWith(new Set(workday));
   });
 
   it("writes through the mocked store only after an empty clean", async () => {
