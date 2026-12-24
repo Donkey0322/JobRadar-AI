@@ -18,6 +18,7 @@ import {
   limitJDText,
 } from "../text";
 
+import { fetchAmazonJD } from "./amazon";
 import { fetchAppleJD } from "./apple";
 import { landedOnSameJob } from "./landed";
 import { fetchMetaJD } from "./meta";
@@ -135,6 +136,9 @@ export async function fetchCustomJD(
 
   try {
     switch (identifier) {
+      case "amazon": {
+        return await fetchAmazonJD(url, signal);
+      }
       case "apple": {
         return await fetchAppleJD(url, signal);
       }
@@ -144,7 +148,7 @@ export async function fetchCustomJD(
       case "netflix": {
         return await fetchNetflixJD(url, signal);
       }
-      // TODO: google, amazon
+      // TODO: google
       default: {
         const document = isRadancyJobUrl(new URL(url))
           ? await fetchRadancyJobDocument(url, signal)
