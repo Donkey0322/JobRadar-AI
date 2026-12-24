@@ -2115,8 +2115,8 @@
     </tr>
   </tbody>
 </table>
-<p><sub>Showing 300 of 3,560 opportunities in this section.</sub></p>
+<p><sub>Showing 300 of 3,559 opportunities in this section.</sub></p>
 
 ---
 
-<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-24T05:23:51.001Z</code></sub>
+<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-24T07:10:37.991Z</code></sub>
