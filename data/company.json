@@ -17022,6 +17022,34 @@
     ]
   },
   {
+    "name": "careers.ibm.com",
+    "ats": "none",
+    "identifier": "careers.ibm.com",
+    "domain": "https://careers.ibm.com",
+    "page": "",
+    "urls": [
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146407",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509",
+      "https://careers.ibm.com/en_US/careers/JobDetail?jobId=73787"
+    ]
+  },
+  {
     "name": "careers.icf.com",
     "ats": "phenom",
     "identifier": "careers.icf.com",
@@ -39096,6 +39124,16 @@
     ]
   },
   {
+    "name": "Manitowoc",
+    "ats": "oraclecloud",
+    "identifier": "fda.fa.us1.oraclecloud.com",
+    "domain": "https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job",
+    "page": "https://fda.fa.us1.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3369"
+    ]
+  },
+  {
     "name": "mantech.avature.net",
     "ats": "none",
     "identifier": "mantech.avature.net",
@@ -39710,6 +39748,16 @@
     "urls": [
       "https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-Remote/Data-Scientist_JR0152158-2",
       "https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-TX-Irving/Graduate-Cyber-Security-Analyst--Cyber-Academy-_JR0152816"
+    ]
+  },
+  {
+    "name": "mclaren.avature.net",
+    "ats": "none",
+    "identifier": "mclaren.avature.net",
+    "domain": "https://mclaren.avature.net",
+    "page": "",
+    "urls": [
+      "https://mclaren.avature.net/careers/JobDetail/59976"
     ]
   },
   {
@@ -42529,7 +42577,8 @@
     "domain": "https://myjobs.adp.com",
     "page": "",
     "urls": [
-      "https://myjobs.adp.com/bessemer/job/5001244571500"
+      "https://myjobs.adp.com/bessemer/job/5001244571500",
+      "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800"
     ]
   },
   {
@@ -47895,6 +47944,16 @@
     ]
   },
   {
+    "name": "plexus",
+    "ats": "workday",
+    "identifier": "plexus-plexus_careers",
+    "domain": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers",
+    "page": "https://plexus.wd504.myworkdayjobs.com/wday/cxs/plexus/Plexus_Careers/jobs",
+    "urls": [
+      "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782"
+    ]
+  },
+  {
     "name": "plugpower",
     "ats": "workday",
     "identifier": "plugpower-plug_power_inc",
@@ -49776,6 +49835,7 @@
       "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1",
       "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f9b67716-a1c1-489e-8c95-ed52ab2ca846",
       "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=0e5ea52f-9c4b-45f8-9a60-86678d8e3fd8",
+      "https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e",
       "https://recruiting.ultipro.com/FIN1008FICT/JobBoard/c0ae7303-ee90-41c6-b44a-abf63303ceb4/OpportunityDetail?opportunityId=cf27351e-5100-4731-8882-c7bf9ba1451f",
       "https://recruiting.ultipro.com/GCI1000GCI/JobBoard/09636f6c-2fa1-4a76-adb9-57dea469416b/OpportunityDetail?opportunityId=561ce011-a9e5-4635-b991-2c8abd3d88bf",
       "https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e",
@@ -53776,6 +53836,17 @@
     "domain": "https://siemens.avature.net",
     "page": "",
     "urls": [
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/526187",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531442",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531804",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531926",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532095",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871",
+      "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917",
       "https://siemens.avature.net/en_US/externaljobs/JobDetail/533027"
     ]
   },
@@ -64002,6 +64073,7 @@
     "urls": [
       "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1",
       "https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=560273"
     ]
