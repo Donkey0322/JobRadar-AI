@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "name": "batches/v6rk6tg3lfejtovq3re9uesxrnugxmt3a9l3",
+    "submittedAt": "2026-12-25T13:41:04.977Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Corning",
+        "role": "Data & Digital Enablement Engineer",
+        "link": "https://corningjobs.corning.com/job/Charlotte-Data-&-Digital-Enablement-Engineer-NC-28216/1444712300/",
+        "location": "Charlotte, NC, US, 28216",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-25T13:39:55.450Z",
+        "workId": "1559977a-5b79-4ae2-83fd-b8c71422408c"
+      },
+      {
+        "company": "Hyundai Motor Company",
+        "role": "Parts Development Buyer Specialist - Interior System",
+        "link": "https://careers-americas.hyundai.com/hmgma/job/Ellabell-Parts-Development-Buyer-Specialist-Interior-System-GA-31308/1397132600/",
+        "location": "Ellabell, GA, US",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-25T13:39:55.450Z",
+        "workId": "9e5dd60a-b01f-4f82-b0c5-3bd19355b163"
+      },
+      {
+        "company": "L3Harris",
+        "role": "Software Engineering Intern",
+        "link": "https://jobs.l3harris.com/job/Clifton-Software-Engineering-Intern-NJ-07014/1413358200/",
+        "location": "Clifton, NJ, US, 07014",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-25T13:39:55.450Z",
+        "workId": "a343fca5-591b-4d27-a8a9-d13aebe38dc3"
+      },
+      {
+        "company": "L3Harris",
+        "role": "Systems Engineering Intern",
+        "link": "https://jobs.l3harris.com/job/Salt-Lake-City-Systems-Engineering-Intern-UT-84116/1435020500/",
+        "location": "Salt Lake City, UT, US, 84116",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-25T13:39:55.450Z",
+        "workId": "274fc306-af13-404b-8618-7acd9fba1457"
+      },
+      {
+        "company": "NetApp, Inc.",
+        "role": "Sustainability Data Analyst (MX)",
+        "link": "https://jobs.netapp.com/job/Sustainability-Data-Analyst/1454007900/",
+        "location": "",
+        "countries": [
+          "Unsure"
+        ],
+        "postedAt": "2026-12-25T13:39:55.450Z",
+        "workId": "462dfc7b-0169-4034-afa1-acb1fbb4ea3f"
+      },
+      {
+        "company": "Westinghouse Electric Company, LLC",
+        "role": "Control Systems Engineer",
+        "link": "http://careers.westinghousenuclear.com/WECTEC_Staffing/job/Warrendale-Control-Systems-Engineer-PA-15086/1435041800/",
+        "location": "Warrendale, PA, US",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-25T13:39:55.450Z",
+        "workId": "92bce5fd-74ee-4d76-89b9-cd7241797442"
+      },
+      {
+        "company": "Westinghouse Electric Company, LLC",
+        "role": "Control Systems Engineer",
+        "link": "http://careers.westinghousenuclear.com/WECTEC_Staffing/job/Warrendale-Control-Systems-Engineer-PA-15086/1435039300/",
+        "location": "Warrendale, PA, US",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-25T13:39:55.450Z",
+        "workId": "9785e9d8-5ddf-4257-a923-601d65f9d2cb"
+      }
+    ]
+  }
+]
