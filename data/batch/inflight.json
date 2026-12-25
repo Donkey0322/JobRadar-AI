@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "name": "batches/tiakrqvhx55qm5cazcl31ar0yf12evr60j38",
+    "submittedAt": "2026-12-25T21:20:42.323Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Clera",
+        "role": "Founding Software Engineer",
+        "link": "https://jobs.ashbyhq.com/Clera/b664fc79-f503-4ab0-88aa-3a6368f7ecb2",
+        "location": "United States",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-25T21:19:28.396Z",
+        "workId": "fce9fde0-e6f0-43bd-82ae-6688ecbc4ac6"
+      },
+      {
+        "company": "Clera",
+        "role": "Data Scientist",
+        "link": "https://jobs.ashbyhq.com/Clera/9a033205-5355-4454-9efc-4ab474d024d9",
+        "location": "San Francisco",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-25T21:19:28.396Z",
+        "workId": "040509fb-4604-4ca3-903a-2201884b9feb"
+      },
+      {
+        "company": "Clera",
+        "role": "Clinical Data Engineer",
+        "link": "https://jobs.ashbyhq.com/Clera/261db5d2-7a4b-4195-b2f5-6aca9bb24a12",
+        "location": "San Francisco",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-25T21:19:28.396Z",
+        "workId": "5a4f50fd-8c27-4e7f-8bbd-c56923125b9b"
+      }
+    ]
+  }
+]
