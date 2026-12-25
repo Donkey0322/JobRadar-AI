@@ -91,13 +91,13 @@ describe("fetchPostingJD", () => {
     });
     fetchCustomJDMock.mockResolvedValue({
       jd: null,
-      error: JD_FETCH_ERROR.http(HttpStatusCode.FORBIDDEN, "Forbidden"),
+      error: JD_FETCH_ERROR.http(HttpStatusCode.UNAUTHORIZED, "Unauthorized"),
     });
 
     const result = await fetchPostingJD(GREENHOUSE_URL, AbortSignal.timeout(1000));
 
     expect(result.jd).toBeNull();
-    expect(result.error.code).toBe(HttpStatusCode.FORBIDDEN);
+    expect(result.error.code).toBe(HttpStatusCode.UNAUTHORIZED);
     expect(greenhouseJD).toHaveBeenCalledOnce();
     expect(fetchCustomJDMock).toHaveBeenCalledOnce();
   });

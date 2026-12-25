@@ -2,13 +2,16 @@ import * as cheerio from "cheerio";
 
 import type { JDFetchResult } from "../fetch";
 
-import { JD_FETCH_ERROR, JD_FETCH_OK, jdFetchErrorFromResponse } from "../fetch";
+import { HttpStatusCode, JD_FETCH_ERROR, JD_FETCH_OK, jdFetchErrorFromResponse } from "../fetch";
 import { createJDFetchSignal } from "../signal";
 import { extractJobPostingFromJsonLd, limitJDText } from "../text";
 
 import { getLastPathNumber } from "@/modules/ats/job-key/url";
 import { normalizeRawText } from "@/utils/text";
 
+/** Amazon answers too many requests with this check, as a 200 page. */
+const ROBOT_CHECK = "/errors_page/validateCaptcha";
+const ROBOT_CHECK_LIMIT = JD_FETCH_ERROR.http(HttpStatusCode.TOO_MANY_REQUESTS, "Robot check");
 const HEADERS = { "User-Agent": "Mozilla/5.0 (JD-Analyzer)" };
 
 function jobPostingText(html: string): string | null {
@@ -31,6 +34,8 @@ function jobPostingText(html: string): string | null {
  * An open job has a JobPosting there. A closed job is a 200 page with no JobPosting, and so is
  * a page whose layout changed, so a removal also needs a 404 or 410 from the amazon.jobs JSON URL.
  * That URL redirects while the job is open.
+ *
+ * A robot check says nothing about the job, so it is reported as a rate limit.
  */
 export async function fetchAmazonJD(
   url: string,
@@ -46,8 +51,11 @@ export async function fetchAmazonJD(
     return { jd: null, error: jdFetchErrorFromResponse(page) };
   }
 
+  const html = await page.text();
+  if (html.includes(ROBOT_CHECK)) return { jd: null, error: ROBOT_CHECK_LIMIT };
+
   const sameJob = !page.url || getLastPathNumber(new URL(page.url).pathname) === jobId;
-  const jd = sameJob ? jobPostingText(await page.text()) : null;
+  const jd = sameJob ? jobPostingText(html) : null;
   if (jd) return { jd, error: JD_FETCH_OK };
 
   const status = await fetch(`https://www.amazon.jobs/en/jobs/${jobId}.json`, {
@@ -57,6 +65,10 @@ export async function fetchAmazonJD(
   });
   if (status.status === 404 || status.status === 410 || status.status === 429) {
     return { jd: null, error: jdFetchErrorFromResponse(status) };
+  }
+
+  if (status.ok && (await status.text()).includes(ROBOT_CHECK)) {
+    return { jd: null, error: ROBOT_CHECK_LIMIT };
   }
 
   return { jd: null, error: JD_FETCH_ERROR.noData() };

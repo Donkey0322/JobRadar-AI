@@ -4,8 +4,10 @@ import type { ATS } from "@/modules/ats/types";
 
 import { fetchCustomJD } from "./custom";
 import {
+  HttpStatusCode,
   isExplicitJDRemoval,
   isRetryableJDFetch,
+  JD_FETCH_ERROR,
   JD_FETCH_OK,
   jdFetchErrorFromThrown,
   type JDFetchResult,
@@ -57,12 +59,16 @@ export async function fetchPostingJD(url: string, signal: AbortSignal): Promise<
     // A closed Greenhouse job redirects to the company's board, which alone is only a synthetic 404.
     // With the job API's own 404 it is a removal. On a company's own site the board name is a guess,
     // so its API 404 proves nothing there.
-    if (
-      page.error.failure === "closed" &&
-      isExplicitJDRemoval(result.error) &&
-      isGreenhouseHost(url)
-    ) {
-      return result;
+    if (isExplicitJDRemoval(result.error) && isGreenhouseHost(url)) {
+      if (page.error.failure === "closed") return result;
+
+      // Greenhouse pages are public. They answer 403 after a burst of requests, so ask again later.
+      if (page.error.code === HttpStatusCode.FORBIDDEN) {
+        return {
+          jd: null,
+          error: JD_FETCH_ERROR.http(HttpStatusCode.TOO_MANY_REQUESTS, "Greenhouse page limit"),
+        };
+      }
     }
 
     return page;

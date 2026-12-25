@@ -50,14 +50,14 @@ describe("fetchPostingJD status fallback", () => {
     ]);
   });
 
-  function closedJob(apiStatus: number, landed: string) {
+  function closedJob(apiStatus: number, landed: string, pageStatus = 200) {
     vi.stubGlobal(
       "fetch",
       vi.fn(async (input: RequestInfo | URL) => {
         if (String(input).includes("boards-api.greenhouse.io")) {
           return response(apiStatus, "", apiStatus === 404 ? "Not Found" : "Server Error");
         }
-        const page = response(200, "<html><body>Current openings</body></html>", "OK");
+        const page = response(pageStatus, "<html><body>Current openings</body></html>", "");
         Object.defineProperty(page, "url", { value: landed });
         return page;
       })
@@ -71,6 +71,15 @@ describe("fetchPostingJD status fallback", () => {
 
     expect(error.code).toBe(HttpStatusCode.NOT_FOUND);
     expect(isExplicitJDRemoval(error)).toBe(true);
+  });
+
+  it.each([
+    ["Greenhouse", PAGE, HttpStatusCode.TOO_MANY_REQUESTS],
+    ["a company's own site", "https://www.databricks.com/job?gh_jid=503", HttpStatusCode.FORBIDDEN],
+  ])("reads a 403 page after an API 404 on %s", async (_name, url, code) => {
+    closedJob(404, url, 403);
+
+    expect((await fetchPostingJD(url, AbortSignal.timeout(1000))).error.code).toBe(code);
   });
 
   it("does not trust the redirect alone when the API is down", async () => {

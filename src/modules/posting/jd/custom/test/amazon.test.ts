@@ -12,6 +12,7 @@ const OPEN_PAGE = `<html><body><script type="application/ld+json">${JSON.stringi
   description: "Build the service. Basic Qualifications: one language.",
 })}</script></body></html>`;
 const SHELL = "<html><title>Job Details - Candidate Hub</title><body>Log in Home Jobs</body></html>";
+const ROBOT_CHECK = `<html><body><form method="get" action="/errors_page/validateCaptcha"></form></body></html>`;
 
 function stub(html: string, landed: string, jsonStatus: number) {
   const calls: string[] = [];
@@ -63,6 +64,23 @@ describe("fetchAmazonJD", () => {
     stub(OPEN_PAGE, "https://atoz.amazon/en-us/jobs/job/10999999", 302);
 
     expect(await fetchCustomJD(JOB)).toEqual({ jd: null, error: JD_FETCH_ERROR.noData() });
+  });
+
+  it.each([
+    ["job page", ROBOT_CHECK, new Response(null, { status: 302 })],
+    ["JSON URL", SHELL, new Response(ROBOT_CHECK, { status: 200 })],
+  ])("reports a robot check on the %s as a rate limit", async (_name, html, json) => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(async (input: RequestInfo | URL) =>
+        String(input).endsWith(".json") ? json : new Response(html, { status: 200 })
+      )
+    );
+
+    const { jd, error } = await fetchCustomJD(JOB);
+
+    expect(jd).toBeNull();
+    expect(error.code).toBe(HttpStatusCode.TOO_MANY_REQUESTS);
   });
 
   it("passes on a rate limit so the caller can retry", async () => {
