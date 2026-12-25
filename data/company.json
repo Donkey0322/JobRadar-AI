@@ -21497,6 +21497,16 @@
     ]
   },
   {
+    "name": "decision-technologies-inc",
+    "ats": "rippling",
+    "identifier": "decision-technologies-inc",
+    "domain": "https://ats.rippling.com",
+    "page": "https://api.rippling.com/platform/api/ats/v1/board/decision-technologies-inc/jobs",
+    "urls": [
+      "https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca"
+    ]
+  },
+  {
     "name": "decisionpointcorp",
     "ats": "icims",
     "identifier": "decisionpointcorp",
@@ -49740,6 +49750,7 @@
     "domain": "https://recruiting.ultipro.com",
     "page": "",
     "urls": [
+      "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1",
       "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f9b67716-a1c1-489e-8c95-ed52ab2ca846",
       "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=0e5ea52f-9c4b-45f8-9a60-86678d8e3fd8",
       "https://recruiting.ultipro.com/FIN1008FICT/JobBoard/c0ae7303-ee90-41c6-b44a-abf63303ceb4/OpportunityDetail?opportunityId=cf27351e-5100-4731-8882-c7bf9ba1451f",
