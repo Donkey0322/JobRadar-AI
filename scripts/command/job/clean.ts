@@ -44,8 +44,9 @@ import { logger } from "@/utils/logger";
  *    posting itself removes it.
  *
  * A URL left unchecked is kept and counted as skipped. That happens when Workday
- * keeps answering 429, and when the run reaches its time budget. Both let the run
- * save what it did confirm instead of being cancelled with nothing written.
+ * keeps answering 429, when another host stays unreachable or rate limited, and
+ * when the run reaches its time budget. Each lets the run save what it did confirm
+ * instead of being cancelled with nothing written.
  *
  * Every stored URL is checked, including ones whose opportunity title no longer
  * matches the target config. That mismatch does not remove the URL. Expiry is
@@ -58,11 +59,14 @@ setMaxListeners(32);
 
 // Workday rejects bursts. Each host runs one request at a time, and a 429 pauses
 // later requests to that host. Other boards share eight JD slots. A non-Workday
-// retry frees its slot before the backoff, then queues the next attempt again.
+// retry frees its slot before the backoff, then queues the next attempt again. The
+// whole host waits out that backoff, then one URL tries it before the rest go on.
 const LISTING_OTHER_CONCURRENCY = 12;
 const LISTING_WORKDAY_CONCURRENCY = 6;
 const JD_OTHER_CONCURRENCY = 8;
 const JD_WORKDAY_CONCURRENCY = 3;
+/** Slots for the one URL that tries a failed host, so it neither waits behind the whole queue nor holds it up. */
+const JD_PROBE_CONCURRENCY = 4;
 const WORKDAY_HOST_CONCURRENCY = 1;
 const WORKDAY_JD_GAP_MS = 100;
 const MAX_RETRIES = 6;
@@ -72,6 +76,24 @@ const FETCH_TIMEOUT_MS = 5 * 60 * 1000;
 const LISTING_TIMEOUT_MS = 2 * 60 * 1000;
 /** Workday limits by caller, not only by host. This many URLs in a row that end in 429 stop its JD checks. */
 const WORKDAY_BLOCKED_LIMIT = 6;
+/** A failed connection can hold a slot for ten seconds, so a URL gets fewer tries than after a 429. */
+const MAX_NETWORK_RETRIES = 2;
+/**
+ * Rounds of failures in a row, with no answer in between, that end a non-Workday host's JD checks.
+ * Requests that were already running when a round failed belong to that round.
+ */
+const HOST_NETWORK_ROUNDS = 3;
+const HOST_RATE_LIMIT_ROUNDS = 8;
+/** One URL that never loads must not end the checks of a host that works. */
+const HOST_FAILED_URLS = 3;
+/**
+ * Hosts asked one URL at a time, with this gap. Amazon shows a robot check after about 200 quick
+ * jobs. At this pace 236 in a row passed.
+ */
+const PACED_HOST_GAP_MS = new Map([
+  ["amazon.jobs", 700],
+  ["www.amazon.jobs", 700],
+]);
 /** Stop new checks here. The maintenance job is cancelled at 120 minutes and still has to save and push. */
 const CLEAN_BUDGET_MS = 90 * 60 * 1000;
 /** Non-TTY runs log on this interval. The line has no mixed-cost ETA. */
@@ -83,6 +105,7 @@ type FetchKind = "listing" | "jd";
 const listingOtherLimit = pLimit(LISTING_OTHER_CONCURRENCY);
 const listingWorkdayLimit = pLimit(LISTING_WORKDAY_CONCURRENCY);
 const jdOtherLimit = pLimit(JD_OTHER_CONCURRENCY);
+const jdProbeLimit = pLimit(JD_PROBE_CONCURRENCY);
 const jdWorkdayLimit = pLimit(JD_WORKDAY_CONCURRENCY);
 const workdayHostLimits = new Map<string, ReturnType<typeof pLimit>>();
 const hostCooldownUntil = new Map<string, number>();
@@ -163,7 +186,8 @@ function runLimited<T>(
   task: () => Promise<T>,
   runtime: Runtime,
   sink: TimeSink,
-  stopped: () => boolean
+  stopped: () => boolean,
+  jdPool = jdOtherLimit
 ): Promise<T> {
   const queuedAt = runtime.now();
   const markQueue = () => {
@@ -182,7 +206,7 @@ function runLimited<T>(
   const host = parsed.hostname;
 
   if (!workday) {
-    return (kind === "listing" ? listingOtherLimit : jdOtherLimit)(async () => {
+    return (kind === "listing" ? listingOtherLimit : jdPool)(async () => {
       markQueue();
       return task();
     });
@@ -318,6 +342,9 @@ export interface CleanReport {
   unknownReasons: CleanUnknownReasons;
   slowestCompanies: CleanSlowSource[];
   slowestHosts: CleanSlowSource[];
+  blockedHosts: CleanBlockedHost[];
+  /** Hosts with the most unknown results, to tell a blocked host from closed jobs. */
+  unknownHosts: CleanUnknownHost[];
   /** Sums of parallel work are not wall-clock `elapsedMs`. */
   timingNote: string;
   /** Which ATS and host each count uses. */
@@ -373,6 +400,35 @@ const ATTRIBUTION_NOTE =
   "urls, listingHits, jdAttempts, retries, and unknown follow the stored URL. listing queueMs, busyMs, and backoffMs follow company.ats and the hostname of company.page. jd queueMs, busyMs, and backoffMs follow the stored URL.";
 const SLOWEST_LIMIT = 10;
 
+export interface CleanBlockedHost {
+  host: string;
+  reason: "429" | "network";
+  /** URLs kept without any attempt after the host was given up. */
+  skipped: number;
+}
+
+export interface CleanUnknownHost {
+  host: string;
+  unknown: number;
+  reasons: Partial<CleanUnknownReasons>;
+}
+
+/** JD checks of one non-Workday host. */
+interface HostGate {
+  /** Rounds of failures since the last answer. */
+  rounds: number;
+  /** Changes with each round, so requests of the same round count once. */
+  round: number;
+  failedUrls: Set<string>;
+  /** Set while the host waits out a backoff. */
+  pause: Promise<void> | null;
+  /** Set while one URL tries a host that failed. The others wait for it. */
+  probe: Promise<void> | null;
+  blocked: CleanBlockedHost | null;
+  /** Set for a paced host, which does not use the shared JD slots. */
+  turn: ReturnType<typeof pLimit> | null;
+}
+
 export interface CleanHooks {
   checkListing?: typeof checkUrlsAgainstListing;
   fetchJd?: (url: string, signal: AbortSignal) => Promise<JDFetchResult>;
@@ -383,7 +439,7 @@ export interface CleanHooks {
   listingTimeoutMs?: number;
   fetchTimeoutMs?: number;
   budgetMs?: number;
-  /** Company order. A real run shuffles, so a run that stops early does not always skip the same ones. */
+  /** Company order, and URL order in a company. A real run shuffles, so one that stops early does not always skip the same ones. */
   order?: <T>(items: T[]) => T[];
 }
 
@@ -554,8 +610,12 @@ async function runCleanBody(
     noted.hostRow.retries++;
   };
 
+  const unknownByHost = new Map<string, Partial<CleanUnknownReasons>>();
   const countUnknown = (url: string, key: string, reason: UnknownReason) => {
     unknown++;
+    const hostReasons = unknownByHost.get(hostnameOf(url)) ?? {};
+    hostReasons[reason] = (hostReasons[reason] ?? 0) + 1;
+    unknownByHost.set(hostnameOf(url), hostReasons);
     const noted = touch(url, key);
     atsRow(noted.ats).unknown++;
     noted.company.unknown++;
@@ -696,46 +756,149 @@ async function runCleanBody(
     }
   };
 
+  const gates = new Map<string, HostGate>();
+  const gateFor = (host: string): HostGate => {
+    let gate = gates.get(host);
+    if (!gate) {
+      gate = {
+        rounds: 0,
+        round: 0,
+        failedUrls: new Set(),
+        pause: null,
+        probe: null,
+        blocked: null,
+        turn: PACED_HOST_GAP_MS.has(host) ? pLimit(1) : null,
+      };
+      gates.set(host, gate);
+    }
+    return gate;
+  };
+
+  /** Wait until the host may be asked. Null means it was given up. Call `done` after the attempt. */
+  const enterHost = async (gate: HostGate): Promise<{ probe: boolean; done: () => void } | null> => {
+    while (!gate.blocked && !outOfTime()) {
+      const waiting = gate.pause ?? gate.probe;
+      if (waiting) {
+        await waiting;
+        continue;
+      }
+      if (gate.rounds === 0) return { probe: false, done: () => {} };
+
+      let release = () => {};
+      const probe = new Promise<void>((resolve) => {
+        release = resolve;
+      });
+      gate.probe = probe;
+      return {
+        probe: true,
+        done: () => {
+          if (gate.probe === probe) gate.probe = null;
+          release();
+        },
+      };
+    }
+    return null;
+  };
+
+  /** Record one attempt that started in `round`. Enough rounds of failures end the host's checks. */
+  const noteHostResult = (gate: HostGate, url: string, round: number, error: JDFetchStatus) => {
+    if (!isRetryableJDFetch(error)) {
+      gate.rounds = 0;
+      gate.failedUrls.clear();
+      return;
+    }
+
+    gate.failedUrls.add(url);
+    if (round === gate.round) {
+      gate.round++;
+      gate.rounds++;
+    }
+    const rateLimited = error.code === HttpStatusCode.TOO_MANY_REQUESTS;
+    const limit = rateLimited ? HOST_RATE_LIMIT_ROUNDS : HOST_NETWORK_ROUNDS;
+    if (gate.rounds >= limit && gate.failedUrls.size >= HOST_FAILED_URLS) {
+      gate.blocked ??= { host: hostnameOf(url), reason: rateLimited ? "429" : "network", skipped: 0 };
+    }
+  };
+
   /**
    * The pool wraps one fetch. A retryable result leaves the slot, waits, then queues again.
    * The URL stays unfinished until that later attempt returns a final result.
    */
   const confirmOtherJd = async (url: string, key: string, sink: TimeSink): Promise<void> => {
-    let delay = INITIAL_DELAY_MS;
-    try {
-      for (let attemptNumber = 0; ; attemptNumber++) {
-        const result = await runLimited(
-          url,
-          "jd",
-          async () => {
-            jdPending = Math.max(0, jdPending - 1);
-            if (outOfTime()) return null;
-            jdActive++;
-            emit("url");
-            try {
-              return await fetchAttempt(url, sink);
-            } finally {
-              jdActive = Math.max(0, jdActive - 1);
-            }
-          },
-          runtime,
-          sink,
-          outOfTime
-        );
+    const host = hostnameOf(url);
+    const gate = gateFor(host);
+    let last: JDFetchStatus | null = null;
+    let probing = false;
+    let endProbe = () => {};
 
-        if (!result) {
+    const attempt = async (): Promise<JDFetchResult | "stopped" | "wait"> => {
+      if (outOfTime() || gate.blocked) return "stopped";
+      // The host failed while this URL was queued for a slot.
+      if (gate.rounds > 0 && !probing) return "wait";
+      jdPending = Math.max(0, jdPending - 1);
+      jdActive++;
+      emit("url");
+      const { round } = gate;
+      try {
+        const result = await fetchAttempt(url, sink);
+        noteHostResult(gate, url, round, result.error);
+        return result;
+      } finally {
+        jdActive = Math.max(0, jdActive - 1);
+      }
+    };
+
+    const enterAndAttempt = async () => {
+      const entry = await enterHost(gate);
+      if (!entry) return "stopped";
+      probing = entry.probe;
+      endProbe = entry.done;
+      const pool = gate.turn ? pLimit(1) : probing ? jdProbeLimit : jdOtherLimit;
+      return runLimited(url, "jd", attempt, runtime, sink, outOfTime, pool);
+    };
+
+    const pacedAttempt = async () => {
+      const result = await enterAndAttempt();
+      if (typeof result !== "string") await runtime.sleep(PACED_HOST_GAP_MS.get(host) ?? 0);
+      return result;
+    };
+
+    try {
+      for (let attemptNumber = 0; ; ) {
+        const result = await (gate.turn ? gate.turn(pacedAttempt) : enterAndAttempt());
+
+        if (result === "wait") continue;
+
+        if (result === "stopped") {
+          jdPending = Math.max(0, jdPending - 1);
+          if (gate.blocked && last) {
+            applyOutcome(url, key, last);
+            return;
+          }
+          if (gate.blocked) gate.blocked.skipped++;
           skipped++;
           return;
         }
 
-        if (attemptNumber >= MAX_RETRIES || !isRetryableJDFetch(result.error)) {
-          applyOutcome(url, key, result.error);
+        const { error } = result;
+        const retryLimit = error.code === NETWORK_ERROR_CODE ? MAX_NETWORK_RETRIES : MAX_RETRIES;
+        if (attemptNumber >= retryLimit || !isRetryableJDFetch(error) || gate.blocked) {
+          applyOutcome(url, key, error);
           return;
         }
 
+        attemptNumber++;
+        last = error;
         jdBackoff++;
         try {
-          delay = await waitToRetry(url, key, result.error, delay, sink);
+          const delay = INITIAL_DELAY_MS * 2 ** Math.max(0, gate.rounds - 1);
+          const pause: Promise<void> = waitToRetry(url, key, error, delay, sink).then(() => {
+            if (gate.pause === pause) gate.pause = null;
+          });
+          // Set the pause before the probe ends, so no other URL starts in between.
+          gate.pause = pause;
+          endProbe();
+          await pause;
         } finally {
           jdBackoff = Math.max(0, jdBackoff - 1);
         }
@@ -745,6 +908,7 @@ async function runCleanBody(
     } catch (error) {
       failJd(url, key, error);
     } finally {
+      endProbe();
       finish(url);
     }
   };
@@ -755,7 +919,7 @@ async function runCleanBody(
 
     jdPending += pending.length;
     emit("url");
-    for (const url of pending) {
+    for (const url of hooks.order(pending)) {
       const sink = sinkFor("jd", url, key);
       jdTasks.push(
         isWorkdayUrl(url)
@@ -874,6 +1038,17 @@ async function runCleanBody(
       unknownReasons: reasons,
       slowestCompanies: rank(companyRows.values(), true),
       slowestHosts: rank(hostRows.values(), false),
+      blockedHosts: [...gates.values()]
+        .flatMap((gate) => (gate.blocked ? [gate.blocked] : []))
+        .sort((a, b) => b.skipped - a.skipped || a.host.localeCompare(b.host)),
+      unknownHosts: [...unknownByHost]
+        .map(([host, counts]) => ({
+          host,
+          unknown: Object.values(counts).reduce((sum, count) => sum + count, 0),
+          reasons: counts,
+        }))
+        .sort((a, b) => b.unknown - a.unknown || a.host.localeCompare(b.host))
+        .slice(0, SLOWEST_LIMIT),
       timingNote: PARALLEL_TIME_NOTE,
       attribution: ATTRIBUTION_NOTE,
     };
@@ -897,6 +1072,8 @@ async function runCleanBody(
           unknownReasons: report.unknownReasons,
           slowestCompanies: report.slowestCompanies,
           slowestHosts: report.slowestHosts,
+          blockedHosts: report.blockedHosts,
+          unknownHosts: report.unknownHosts,
           timingNote: report.timingNote,
           attribution: report.attribution,
         },

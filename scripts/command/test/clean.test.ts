@@ -291,7 +291,7 @@ describe("runClean", () => {
     expect(count("/jobs/401")).toBe(2);
     expect(count("/jobs/403")).toBe(2);
     expect(count("/jobs/429")).toBe(7);
-    expect(count("/jobs/209")).toBe(7);
+    expect(count("/jobs/209")).toBe(3);
     expect(count("/jobs/500")).toBe(2);
     expect(count("/jobs/503")).toBe(2);
     expect(count("/wday/cxs/")).toBe(1);
@@ -998,10 +998,10 @@ describe("runClean", () => {
       "closed-or-unparsed": 1,
       other: 0,
     });
-    expect(report.jdAttempts).toBe(26);
+    // The three URLs that never answer are all that is left, so the host is given up early.
+    expect(report.jdAttempts).toBe(13);
     const leverStats = report.byAts.find((row) => row.ats === "lever");
-    expect(leverStats).toMatchObject({ urls: 8, jdAttempts: 26, retries: 18, unknown: 7 });
-    expect(leverStats?.jd.backoffMs).toBeGreaterThanOrEqual(3 * 122_000);
+    expect(leverStats).toMatchObject({ urls: 8, jdAttempts: 13, retries: 6, unknown: 7 });
     expect(leverStats?.jd.backoffMs).toBeGreaterThan(leverStats?.jd.busyMs ?? 0);
     const accumulated =
       (leverStats?.listing.queueMs ?? 0) +
@@ -1012,7 +1012,7 @@ describe("runClean", () => {
       (leverStats?.jd.backoffMs ?? 0);
     expect(accumulated).toBeGreaterThanOrEqual(report.elapsedMs);
     expect(report.slowestHosts[0]?.host).toBe("jobs.lever.co");
-    expect(report.slowestHosts[0]?.retries).toBe(18);
+    expect(report.slowestHosts[0]?.retries).toBe(6);
     expect(report.slowestHosts[0]?.unknown).toBe(7);
     expect(report.slowestCompanies.length).toBeLessThanOrEqual(10);
   });
@@ -1151,12 +1151,12 @@ describe("runClean", () => {
     expect(report.dropped).toEqual([]);
     expect(report.urls).toEqual([broken, offline]);
     expect(report.unknown).toBe(2);
-    expect(report.jdAttempts).toBe(14);
-    expect(report.retries).toBe(12);
+    expect(report.jdAttempts).toBe(6);
+    expect(report.retries).toBe(4);
     expect(report.unknownReasons["closed-or-unparsed"]).toBe(1);
     expect(report.unknownReasons.network).toBe(1);
-    expect(calls.filter((url) => url.endsWith("/jobs/9001"))).toHaveLength(7);
-    expect(calls.filter((url) => url.endsWith("/jobs/9002"))).toHaveLength(7);
+    expect(calls.filter((url) => url.endsWith("/jobs/9001"))).toHaveLength(3);
+    expect(calls.filter((url) => url.endsWith("/jobs/9002"))).toHaveLength(3);
     expect(calls.some((url) => url.includes("boards.greenhouse.io"))).toBe(false);
   });
 
@@ -1336,7 +1336,8 @@ describe("runClean", () => {
   it("lets the next non-Workday JD start while eight retries are waiting", async () => {
     const urls = Array.from({ length: 9 }, (_, index) => {
       const id = `${String(index + 1).padStart(8, "0")}-1111-4111-8111-111111111111`;
-      return `https://jobs.lever.co/acme/${id}`;
+      // The ninth is on another host. A rate-limited host itself is not asked again until it has waited.
+      return `https://${index === 8 ? "jobs.eu.lever.co" : "jobs.lever.co"}/acme/${id}`;
     });
     const ninth = urls[8];
     let clock = 0;
@@ -1623,6 +1624,181 @@ describe("runClean early stop", () => {
     expect(fetchJd).not.toHaveBeenCalled();
     expect(report.urls).toEqual([board.url]);
     expect(report.skipped).toBe(1);
+  });
+});
+
+describe("runClean failing hosts", () => {
+  const jobUrl = (host: string, index: number) =>
+    `https://${host}/acme/${String(index).padStart(8, "0")}-1111-4111-8111-111111111111`;
+  const range = (count: number) => Array.from({ length: count }, (_, index) => index + 1);
+  const DOWN = "jobs.lever.co";
+  const UP = "jobs.eu.lever.co";
+  const offline = { jd: null, error: { code: 0, desc: "fetch failed" } };
+  const limited = status(429, "Too Many Requests");
+  const instant = { sleep: async () => undefined, random: () => 0, now: () => 0 };
+
+  beforeEach(() => {
+    vi.spyOn(console, "log").mockImplementation(() => {});
+    vi.spyOn(console, "error").mockImplementation(() => {});
+  });
+
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
+
+  it("gives up an unreachable host after a few rounds and still checks the others", async () => {
+    const down = range(100).map((index) => jobUrl(DOWN, index));
+    const up = range(5).map((index) => jobUrl(UP, index));
+    let downCalls = 0;
+
+    const report = await runClean({
+      urls: [...down, ...up],
+      companies: [],
+      hooks: {
+        ...instant,
+        fetchJd: async (url) => {
+          if (!url.includes(DOWN + "/")) return status(404, "Not Found");
+          downCalls++;
+          return offline;
+        },
+      },
+    });
+
+    expect(report.dropped).toEqual(up);
+    expect(report.urls).toEqual(down);
+    // One full pool, then one URL at a time.
+    expect(downCalls).toBeLessThanOrEqual(8 + 2);
+    expect(report.unknown + report.skipped).toBe(100);
+    expect(report.blockedHosts).toEqual([
+      { host: DOWN, reason: "network", skipped: report.skipped },
+    ]);
+    expect(report.unknownHosts).toEqual([
+      { host: DOWN, unknown: report.unknown, reasons: { network: report.unknown } },
+    ]);
+  });
+
+  it("holds a rate-limited host, tries one URL, then checks the rest", async () => {
+    const urls = range(40).map((index) => jobUrl(DOWN, index));
+    let inFlight = 0;
+    const startedAlone: boolean[] = [];
+
+    const report = await runClean({
+      urls,
+      companies: [],
+      hooks: {
+        ...instant,
+        sleep: (ms) => new Promise((resolve) => setTimeout(resolve, Math.min(ms, 5))),
+        fetchJd: async () => {
+          const wave = startedAlone.length < 8;
+          inFlight++;
+          startedAlone.push(inFlight === 1);
+          await new Promise((resolve) => setImmediate(resolve));
+          inFlight--;
+          if (wave) return limited;
+          return status(404, "Not Found");
+        },
+      },
+    });
+
+    expect(startedAlone[8]).toBe(true);
+    expect(report.dropped).toHaveLength(40);
+    expect(report.jdAttempts).toBe(48);
+    expect(report.skipped).toBe(0);
+    expect(report.blockedHosts).toEqual([]);
+  });
+
+  it("asks Amazon one URL at a time with a gap, without holding up other hosts", async () => {
+    const amazon = range(5).map((index) => `https://amazon.jobs/en/jobs/${10_000_000 + index}`);
+    const other = range(8).map((index) => jobUrl(UP, index));
+    const gaps: number[] = [];
+    let amazonInFlight = 0;
+    let maxAmazon = 0;
+    let maxOther = 0;
+    let otherInFlight = 0;
+
+    const report = await runClean({
+      urls: [...amazon, ...other],
+      companies: [],
+      hooks: {
+        ...instant,
+        sleep: async (ms) => {
+          gaps.push(ms);
+        },
+        fetchJd: async (url) => {
+          const isAmazon = url.includes("amazon.jobs");
+          if (isAmazon) maxAmazon = Math.max(maxAmazon, ++amazonInFlight);
+          else maxOther = Math.max(maxOther, ++otherInFlight);
+          await new Promise((resolve) => setImmediate(resolve));
+          if (isAmazon) amazonInFlight--;
+          else otherInFlight--;
+          return ok();
+        },
+      },
+    });
+
+    expect(maxAmazon).toBe(1);
+    expect(maxOther).toBeGreaterThan(1);
+    expect(gaps).toEqual(Array.from({ length: 5 }, () => 700));
+    expect(report.unknown + report.skipped).toBe(0);
+  });
+
+  it("does not make a paced host wait behind the shared queue", async () => {
+    const amazon = range(3).map((index) => `https://amazon.jobs/en/jobs/${10_000_000 + index}`);
+    const other = range(200).map((index) => jobUrl(UP, index));
+    const order: string[] = [];
+
+    await runClean({
+      urls: [...other, ...amazon],
+      companies: [],
+      hooks: {
+        ...instant,
+        fetchJd: async (url) => {
+          order.push(url);
+          await new Promise((resolve) => setImmediate(resolve));
+          return ok();
+        },
+      },
+    });
+
+    expect(order.lastIndexOf(amazon[2])).toBeLessThan(60);
+  });
+
+  it("does not give up a host because one URL never loads", async () => {
+    const urls = range(30).map((index) => jobUrl(DOWN, index));
+
+    const report = await runClean({
+      urls,
+      companies: [],
+      hooks: { ...instant, fetchJd: async (url) => (url === urls[0] ? offline : ok()) },
+    });
+
+    expect(report.blockedHosts).toEqual([]);
+    expect(report.skipped).toBe(0);
+    expect(report.unknown).toBe(1);
+    expect(report.jdAttempts).toBe(29 + 3);
+  });
+
+  it("keeps going when the URL that tries a failed host throws", async () => {
+    const urls = range(12).map((index) => jobUrl(DOWN, index));
+    let calls = 0;
+
+    const report = await runClean({
+      urls,
+      companies: [],
+      hooks: {
+        ...instant,
+        fetchJd: async () => {
+          calls++;
+          if (calls <= 8) return limited;
+          if (calls === 9) throw new Error("broken");
+          return ok();
+        },
+      },
+    });
+
+    expect(report.unknown).toBe(1);
+    expect(report.skipped).toBe(0);
+    expect(report.urls).toEqual(urls);
   });
 });
 
