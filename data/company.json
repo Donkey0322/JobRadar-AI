@@ -8510,6 +8510,21 @@
   },
   {
     "name": "autodesk",
+    "ats": "eightfold",
+    "identifier": "autodesk",
+    "domain": "autodesk.com",
+    "page": "https://autodesk.eightfold.ai/api/pcsx/search?domain=autodesk.com",
+    "urls": [
+      "https://autodesk.eightfold.ai/careers/job/1443153772173",
+      "https://autodesk.eightfold.ai/careers/job/1443153846546",
+      "https://autodesk.eightfold.ai/careers/job/1443154045294",
+      "https://autodesk.eightfold.ai/careers/job/1443154045299",
+      "https://autodesk.eightfold.ai/careers/job/1443154510155",
+      "https://autodesk.eightfold.ai/careers/job/1443154567435"
+    ]
+  },
+  {
+    "name": "autodesk",
     "ats": "workday",
     "identifier": "autodesk-ext",
     "domain": "https://autodesk.wd1.myworkdayjobs.com/Ext",
@@ -21768,6 +21783,16 @@
     ]
   },
   {
+    "name": "Deloitte",
+    "ats": "successfactors",
+    "identifier": "careers.deloitte.ca",
+    "domain": "https://careers.deloitte.ca",
+    "page": "https://careers.deloitte.ca/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors"
+    ]
+  },
+  {
     "name": "delta.avature.net",
     "ats": "none",
     "identifier": "delta.avature.net",
@@ -23092,6 +23117,17 @@
       "https://eaton.eightfold.ai/careers/job/687240839616?domain=eaton.com&8fold_id=687240839616",
       "https://eaton.eightfold.ai/careers/job/687240919954?domain=eaton.com&8fold_id=687240919954",
       "https://eaton.eightfold.ai/careers/job/687241056527?domain=eaton.com&8fold_id=687241056527"
+    ]
+  },
+  {
+    "name": "ebfr.fa.us2.oraclecloud.com",
+    "ats": "oraclecloud",
+    "identifier": "ebfr.fa.us2.oraclecloud.com",
+    "domain": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job",
+    "page": "https://ebfr.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3Djobs%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11710",
+      "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988"
     ]
   },
   {
@@ -25659,6 +25695,16 @@
       "https://firstcitizens.jibeapply.com/jobs/35910?icims=1",
       "https://firstcitizens.jibeapply.com/jobs/36358?icims=1",
       "https://firstcitizens.jibeapply.com/jobs/38999?icims=1"
+    ]
+  },
+  {
+    "name": "First Solar (US)",
+    "ats": "oraclecloud",
+    "identifier": "fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com",
+    "domain": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job",
+    "page": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352"
     ]
   },
   {
@@ -36233,6 +36279,16 @@
     ]
   },
   {
+    "name": "lamresearch",
+    "ats": "eightfold",
+    "identifier": "lamresearch",
+    "domain": "lamresearch.com",
+    "page": "https://lamresearch.eightfold.ai/api/pcsx/search?domain=lamresearch.com",
+    "urls": [
+      "https://lamresearch.eightfold.ai/careers/job/1099557272232"
+    ]
+  },
+  {
     "name": "lanl.jobs",
     "ats": "none",
     "identifier": "lanl.jobs",
@@ -37162,6 +37218,7 @@
       "https://lockheedmartin.eightfold.ai/careers/job/996476211338?domain=lockheedmartin.com&8fold_id=996476211338",
       "https://lockheedmartin.eightfold.ai/careers/job/996476225114?domain=lockheedmartin.com&8fold_id=996476225114",
       "https://lockheedmartin.eightfold.ai/careers/job/996476225595?domain=lockheedmartin.com&8fold_id=996476225595",
+      "https://lockheedmartin.eightfold.ai/careers/job/996476225665",
       "https://lockheedmartin.eightfold.ai/careers/job/996476227019?domain=lockheedmartin.com&8fold_id=996476227019",
       "https://lockheedmartin.eightfold.ai/careers/job/996476227768?domain=lockheedmartin.com&8fold_id=996476227768",
       "https://lockheedmartin.eightfold.ai/careers/job/996476228060?domain=lockheedmartin.com&8fold_id=996476228060",
@@ -37541,6 +37598,7 @@
       "https://lockheedmartin.eightfold.ai/careers/job/996477644525?domain=lockheedmartin.com&8fold_id=996477644525",
       "https://lockheedmartin.eightfold.ai/careers/job/996477645104?domain=lockheedmartin.com&8fold_id=996477645104",
       "https://lockheedmartin.eightfold.ai/careers/job/996477645419?domain=lockheedmartin.com&8fold_id=996477645419",
+      "https://lockheedmartin.eightfold.ai/careers/job/996477645556",
       "https://lockheedmartin.eightfold.ai/careers/job/996477656832?domain=lockheedmartin.com&8fold_id=996477656832",
       "https://lockheedmartin.eightfold.ai/careers/job/996477659941?domain=lockheedmartin.com&8fold_id=996477659941",
       "https://lockheedmartin.eightfold.ai/careers/job/996477662255?domain=lockheedmartin.com&8fold_id=996477662255",
@@ -38433,6 +38491,7 @@
       "https://lockheedmartin.eightfold.ai/careers/job/996478541752?domain=lockheedmartin.com&8fold_id=996478541752",
       "https://lockheedmartin.eightfold.ai/careers/job/996478543107?domain=lockheedmartin.com&8fold_id=996478543107",
       "https://lockheedmartin.eightfold.ai/careers/job/996478545186?domain=lockheedmartin.com&8fold_id=996478545186",
+      "https://lockheedmartin.eightfold.ai/careers/job/996478549532",
       "https://lockheedmartin.eightfold.ai/careers/job/996478558259?domain=lockheedmartin.com&8fold_id=996478558259",
       "https://lockheedmartin.eightfold.ai/careers/job/996478558335?domain=lockheedmartin.com&8fold_id=996478558335",
       "https://lockheedmartin.eightfold.ai/careers/job/996478558685?domain=lockheedmartin.com&8fold_id=996478558685",
@@ -49856,6 +49915,7 @@
       "https://recruiting.ultipro.com/ame1095achm/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f4a85f67-8ec0-4763-89e3-64742aaf23e0",
       "https://recruiting.ultipro.com/asc1003/JobBoard/57b0d3c6-a250-9a6a-7787-1093a619de01/OpportunityDetail?opportunityId=df8da3fd-cd4d-48ac-a5fa-b519199f9389",
       "https://recruiting.ultipro.com/for1024frtf/JobBoard/10967d5b-ac04-43a2-81f2-e75751559c2c/OpportunityDetail?opportunityId=601c6970-e03c-4729-a394-2b475070fa7b",
+      "https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627",
       "https://recruiting.ultipro.com/nce1000ncem/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354",
       "https://recruiting.ultipro.com/vms1001vms/JobBoard/9388a390-4cce-4189-9528-ced5c42967a6/OpportunityDetail?opportunityId=eeef7438-8630-4a18-a189-c8309848149b"
     ]
@@ -57716,6 +57776,16 @@
     ]
   },
   {
+    "name": "Tenet Healthcare Corporation",
+    "ats": "oraclecloud",
+    "identifier": "eodr.fa.us2.oraclecloud.com",
+    "domain": "https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job",
+    "page": "https://eodr.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX_1001%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291"
+    ]
+  },
+  {
     "name": "tenet3",
     "ats": "greenhouse",
     "identifier": "tenet3",
@@ -64078,7 +64148,13 @@
     "urls": [
       "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1",
       "https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206175511905_1&requisitionId=9206175511905_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206357871975_1&requisitionId=9206357871975_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=560273"
     ]
