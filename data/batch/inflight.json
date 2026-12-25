@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "name": "batches/ig97imm36jcuc68woeif82oxjm5nalyzrtxq",
+    "submittedAt": "2026-12-25T19:36:23.375Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Recruiting.ultipro.com",
+        "role": "Full-Stack Developer Co-op",
+        "link": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e",
+        "location": "Kitchener, Canada",
+        "postedAt": "2026-12-25T19:34:39.000Z",
+        "workId": "2afd2a36-7be8-44cb-b34d-55754e7eff70"
+      },
+      {
+        "company": "Investment Company Institute",
+        "role": "Software Development & CRM Engineer Intern",
+        "link": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
+        "location": "Washington, DC",
+        "postedAt": "2026-12-25T19:34:39.000Z",
+        "workId": "7eadde25-8796-4fc2-bddb-8c7731e560e4"
+      },
+      {
+        "company": "Plexus",
+        "role": "Software Engineer Intern - Summer 2027",
+        "link": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782",
+        "location": "Neenah, WI",
+        "postedAt": "2026-12-25T19:34:39.000Z",
+        "workId": "dec667f2-01b1-4033-9738-7238222b1675"
+      },
+      {
+        "company": "The Manitowoc Company",
+        "role": "Software Engineer 1",
+        "link": "https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3369",
+        "location": "Shady Grove, PA",
+        "postedAt": "2026-12-25T19:34:39.000Z",
+        "workId": "4f344790-a954-4d10-b2ed-55b3a5f1b857"
+      }
+    ]
+  }
+]
