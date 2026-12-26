@@ -5305,6 +5305,16 @@
     ]
   },
   {
+    "name": "americo.clearcompany.com",
+    "ats": "none",
+    "identifier": "americo.clearcompany.com",
+    "domain": "https://americo.clearcompany.com",
+    "page": "",
+    "urls": [
+      "https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply"
+    ]
+  },
+  {
     "name": "Ametek, Inc.",
     "ats": "successfactors",
     "identifier": "jobs.ametek.com",
@@ -18344,6 +18354,16 @@
     ]
   },
   {
+    "name": "chartway.csod.com",
+    "ats": "none",
+    "identifier": "chartway.csod.com",
+    "domain": "https://chartway.csod.com",
+    "page": "",
+    "urls": [
+      "https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway"
+    ]
+  },
+  {
     "name": "chathamfinancial",
     "ats": "workday",
     "identifier": "chathamfinancial-chathamfinancial",
@@ -18422,6 +18442,16 @@
     "domain": "https://careers-chickfila.icims.com",
     "page": "https://careers-chickfila.icims.com/jobs/search",
     "urls": []
+  },
+  {
+    "name": "Chiesi Group",
+    "ats": "successfactors",
+    "identifier": "careers.chiesi.com",
+    "domain": "https://careers.chiesi.com",
+    "page": "https://careers.chiesi.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers.chiesi.com/job/Cary,-NC-Intern,-AI-Analyst-Summer-2027-NC/1380114157/?ats=successfactors"
+    ]
   },
   {
     "name": "chrobinson",
@@ -19600,6 +19630,18 @@
     ]
   },
   {
+    "name": "CN",
+    "ats": "successfactors",
+    "identifier": "careers.cn.ca",
+    "domain": "https://careers.cn.ca",
+    "page": "https://careers.cn.ca/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors",
+      "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608952517/?ats=successfactors",
+      "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608484617/?ats=successfactors"
+    ]
+  },
+  {
     "name": "cna",
     "ats": "workday",
     "identifier": "cna-cna_careers",
@@ -20677,6 +20719,16 @@
       "https://job-boards.greenhouse.io/cresta/jobs/5476118008",
       "https://job-boards.greenhouse.io/cresta/jobs/5480801008",
       "https://job-boards.greenhouse.io/cresta/jobs/5486727008"
+    ]
+  },
+  {
+    "name": "CRH",
+    "ats": "successfactors",
+    "identifier": "jobs.crh.com",
+    "domain": "https://jobs.crh.com",
+    "page": "https://jobs.crh.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors"
     ]
   },
   {
@@ -24352,6 +24404,16 @@
     "urls": [
       "https://jobs.lever.co/esrtreit/6f175dca-c53d-4b46-8886-372164e56aa1",
       "https://jobs.lever.co/esrtreit/9ec61f1b-1eeb-44c8-8be2-f25167b83267"
+    ]
+  },
+  {
+    "name": "etcconnect.clearcompany.com",
+    "ats": "none",
+    "identifier": "etcconnect.clearcompany.com",
+    "domain": "https://etcconnect.clearcompany.com",
+    "page": "",
+    "urls": [
+      "https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply"
     ]
   },
   {
@@ -30606,6 +30668,19 @@
     ]
   },
   {
+    "name": "HII's Mission Technologies division",
+    "ats": "successfactors",
+    "identifier": "jobs.hii-tsd.com",
+    "domain": "https://jobs.hii-tsd.com",
+    "page": "https://jobs.hii-tsd.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.hii-tsd.com/job/Annapolis-Junction,-MD-Early-Career-Software-Engineer-30877-Mary/1444226200/?ats=successfactors",
+      "https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer,-Associate-(Engineer-Software-1)-31585-Mary/1460423800/?ats=successfactors",
+      "https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000/?ats=successfactors",
+      "https://jobs.hii-tsd.com/job/Crane,-IN-Software-Engineer,-Intern-Summer-2027-30942-Indi/1445119200/?ats=successfactors"
+    ]
+  },
+  {
     "name": "Hilton",
     "ats": "oraclecloud",
     "identifier": "efet.fa.us2.oraclecloud.com",
@@ -31637,6 +31712,17 @@
     ]
   },
   {
+    "name": "Hubbell Incorporated",
+    "ats": "successfactors",
+    "identifier": "careers.hubbell.com",
+    "domain": "https://careers.hubbell.com",
+    "page": "https://careers.hubbell.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000/?ats=successfactors",
+      "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Engineering-Software-MO-63146/1424513200/?ats=successfactors"
+    ]
+  },
+  {
     "name": "hubinternational",
     "ats": "workday",
     "identifier": "hubinternational-hubinternational",
@@ -32036,6 +32122,17 @@
     "domain": "https://jobs.lever.co",
     "page": "https://api.lever.co/v0/postings/ideasunited?mode=json",
     "urls": []
+  },
+  {
+    "name": "identitydigital.clearcompany.com",
+    "ats": "none",
+    "identifier": "identitydigital.clearcompany.com",
+    "domain": "https://identitydigital.clearcompany.com",
+    "page": "",
+    "urls": [
+      "https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply",
+      "https://identitydigital.clearcompany.com/careers/jobs/e2007734-a12a-ac58-b89e-f705b0b20f1b/apply"
+    ]
   },
   {
     "name": "idexcorp",
@@ -36257,6 +36354,16 @@
     "urls": []
   },
   {
+    "name": "Lam Research Corporation",
+    "ats": "successfactors",
+    "identifier": "opportunities.lamresearch.com",
+    "domain": "https://opportunities.lamresearch.com",
+    "page": "https://opportunities.lamresearch.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://opportunities.lamresearch.com/job/Waltham-2027-Summer-Computational-Software-Engineering-Intern-PhD-MA-02451/1456206800/?ats=successfactors"
+    ]
+  },
+  {
     "name": "lambda",
     "ats": "ashby",
     "identifier": "lambda",
@@ -36290,6 +36397,16 @@
     "page": "https://lamresearch.eightfold.ai/api/pcsx/search?domain=lamresearch.com",
     "urls": [
       "https://lamresearch.eightfold.ai/careers/job/1099557272232"
+    ]
+  },
+  {
+    "name": "Landis+Gyr",
+    "ats": "successfactors",
+    "identifier": "careers.landisgyr.com",
+    "domain": "https://careers.landisgyr.com",
+    "page": "https://careers.landisgyr.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers.landisgyr.com/job/Alpharetta-Intern-Software-Engineering-IoT-&-Device-Data-Analytics-GA-30004/1467331833/?ats=successfactors"
     ]
   },
   {
@@ -36651,6 +36768,16 @@
     ]
   },
   {
+    "name": "Liebherr",
+    "ats": "successfactors",
+    "identifier": "careers.liebherr.com",
+    "domain": "https://careers.liebherr.com",
+    "page": "https://careers.liebherr.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors"
+    ]
+  },
+  {
     "name": "lifeway",
     "ats": "icims",
     "identifier": "lifeway",
@@ -36734,6 +36861,16 @@
     "page": "https://lilly.wd115.myworkdayjobs.com/wday/cxs/lilly/cmp/jobs",
     "urls": [
       "https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Business-Insights---Analytics-Data-Engineering-Intern_R-110876"
+    ]
+  },
+  {
+    "name": "Lincoln Electric",
+    "ats": "successfactors",
+    "identifier": "jobs.lincolnelectric.com",
+    "domain": "https://jobs.lincolnelectric.com",
+    "page": "https://jobs.lincolnelectric.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-(Remote-Canada)-ON-L9H-7L8/1458131633/?ats=successfactors"
     ]
   },
   {
@@ -39026,6 +39163,16 @@
     "domain": "https://careersen-mackenzieinvestments.icims.com",
     "page": "https://careersen-mackenzieinvestments.icims.com/jobs/search",
     "urls": []
+  },
+  {
+    "name": "macomtech.csod.com",
+    "ats": "none",
+    "identifier": "macomtech.csod.com",
+    "domain": "https://macomtech.csod.com",
+    "page": "",
+    "urls": [
+      "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3963/application?c=macomtech"
+    ]
   },
   {
     "name": "Macy's",
@@ -41650,6 +41797,7 @@
       "https://careers.ll.mit.edu/job/Lexington-Software-and-Electronics-Engineering-Intern-%28Summer-2027%29-Group-76-MA-02420/1431440000/",
       "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Software-Engineer-%28AIML%29-Group-04-47-MA-02420/1441840900/",
       "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Systems-Engineering-%28Group-07-75%29-MA-02420/1456507200/",
+      "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
       "https://careers.ll.mit.edu/job/Lexington-Systems-Analyst-MA-02420/1447769400/",
       "https://careers.ll.mit.edu/job/Lexington-Systems-Analyst-MA-02420/1448251200/",
       "https://careers.ll.mit.edu/job/Lexington-Systems-Analyst-MA-02420/1451805300/",
@@ -43571,6 +43719,16 @@
     "urls": [
       "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597",
       "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599"
+    ]
+  },
+  {
+    "name": "NEW YORK POWER AUTHORITY",
+    "ats": "successfactors",
+    "identifier": "careers.nypa.gov",
+    "domain": "https://careers.nypa.gov",
+    "page": "https://careers.nypa.gov/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors"
     ]
   },
   {
@@ -46046,6 +46204,17 @@
     "urls": []
   },
   {
+    "name": "our team",
+    "ats": "successfactors",
+    "identifier": "careers.spx.com",
+    "domain": "https://careers.spx.com",
+    "page": "https://careers.spx.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors",
+      "https://careers.spx.com/job/Fremont-Intern,-Embedded-Software-Engineer-Cali-94538/1456504000/?ats=successfactors"
+    ]
+  },
+  {
     "name": "Overland AI",
     "ats": "rippling",
     "identifier": "overland-ai",
@@ -48281,6 +48450,17 @@
     ]
   },
   {
+    "name": "precisiondril",
+    "ats": "successfactors",
+    "identifier": "jobs.precisiondrilling.com",
+    "domain": "https://jobs.precisiondrilling.com",
+    "page": "https://jobs.precisiondrilling.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.precisiondrilling.com/job/Calgary-Data-Developer-Intern-AB-T2P-1G1/1458745400/?ats=successfactors",
+      "https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors"
+    ]
+  },
+  {
     "name": "premera",
     "ats": "workday",
     "identifier": "premera-premera",
@@ -48858,6 +49038,20 @@
       "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Bangalore-India/Intermediate-Software-Engineer_REQ-13199",
       "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/XMLNAME-2027-Summer-Internship---Machine-Learning-Engineer_REQ-12800",
       "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/XMLNAME-2027-Summer-Internship---Software-Engineer_REQ-12798"
+    ]
+  },
+  {
+    "name": "QinetiQ",
+    "ats": "successfactors",
+    "identifier": "careers.qinetiq.com",
+    "domain": "https://careers.qinetiq.com",
+    "page": "https://careers.qinetiq.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers.qinetiq.com/job/Bristol-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1467742733/?ats=successfactors",
+      "https://careers.qinetiq.com/job/Farnborough-Software-Engineering-Year-In-Industry-UKI-2027-Engl/1466750133/?ats=successfactors",
+      "https://careers.qinetiq.com/job/Malvern-Data-Scientist-Year-in-Industry-Placement-Malvern-UKI-2027-Engl/1466766633/?ats=successfactors",
+      "https://careers.qinetiq.com/job/Malvern-Software-Engineering-Apprentice-(Level-6)-Malvern-UKI-2027-Engl/1466758433/?ats=successfactors",
+      "https://careers.qinetiq.com/job/Portsmouth-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1466767833/?ats=successfactors"
     ]
   },
   {
@@ -49967,6 +50161,7 @@
     "domain": "https://recruitingbypaycor.com",
     "page": "",
     "urls": [
+      "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29e2dc0e438ef",
       "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0958c3c9401959580867801e4&id=8a7883a89881bb7201988638b55055cf&source=&lang=en&source=Indeed.com"
     ]
   },
@@ -53095,7 +53290,10 @@
     "domain": "https://seacorp.csod.com",
     "page": "",
     "urls": [
-      "https://seacorp.csod.com/ux/ats/careersite/5/home/requisition/1995?c=seacorp"
+      "https://seacorp.csod.com/ux/ats/careersite/5/home/requisition/1995?c=seacorp",
+      "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1775/application?c=seacorp",
+      "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1935/application?c=seacorp",
+      "https://seacorp.csod.com/ux/ats/careersite/5/requisition/1963/application?c=seacorp"
     ]
   },
   {
@@ -53402,6 +53600,16 @@
       "https://join.sephora.com/careers/job/790312348148",
       "https://join.sephora.com/careers/job/790318857422?domain=sephora.com&8fold_id=790318857422",
       "https://join.sephora.com/careers/job/790319018476?domain=sephora.com&8fold_id=790319018476"
+    ]
+  },
+  {
+    "name": "Sephora",
+    "ats": "successfactors",
+    "identifier": "jobs.sephora.com",
+    "domain": "https://jobs.sephora.com",
+    "page": "https://jobs.sephora.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.sephora.com/USA/job/San-Francisco-Intern-AI-Analyst,-Merchandising-CA-USA_522762/1374302355/?ats=successfactors"
     ]
   },
   {
@@ -55032,6 +55240,16 @@
     ]
   },
   {
+    "name": "Southwire Company LLC",
+    "ats": "successfactors",
+    "identifier": "careers.southwire.com",
+    "domain": "https://careers.southwire.com",
+    "page": "https://careers.southwire.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors"
+    ]
+  },
+  {
     "name": "Space Dynamics Laboratory",
     "ats": "jazzhr",
     "identifier": "spacedynamicslaboratory.applytojob.com",
@@ -56477,6 +56695,20 @@
     ]
   },
   {
+    "name": "stmicroelectronics",
+    "ats": "eightfold",
+    "identifier": "stmicroelectronics",
+    "domain": "stmicroelectronics.com",
+    "page": "https://stmicroelectronics.eightfold.ai/api/pcsx/search?domain=stmicroelectronics.com",
+    "urls": [
+      "https://stmicroelectronics.eightfold.ai/careers/job/563637171891598",
+      "https://stmicroelectronics.eightfold.ai/careers/job/563637173607734",
+      "https://stmicroelectronics.eightfold.ai/careers/job/563637173723238",
+      "https://stmicroelectronics.eightfold.ai/careers/job/563637173723239",
+      "https://stmicroelectronics.eightfold.ai/careers/job/563637173723240"
+    ]
+  },
+  {
     "name": "stockx",
     "ats": "greenhouse",
     "identifier": "stockx",
@@ -57686,6 +57918,16 @@
     "urls": []
   },
   {
+    "name": "Teleflex",
+    "ats": "successfactors",
+    "identifier": "careers.teleflex.com",
+    "domain": "https://careers.teleflex.com",
+    "page": "https://careers.teleflex.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500/?ats=successfactors"
+    ]
+  },
+  {
     "name": "telesat",
     "ats": "lever",
     "identifier": "telesat",
@@ -57866,6 +58108,16 @@
     ]
   },
   {
+    "name": "Teradyne",
+    "ats": "successfactors",
+    "identifier": "jobs.teradyne.com",
+    "domain": "https://jobs.teradyne.com",
+    "page": "https://jobs.teradyne.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800/?ats=successfactors"
+    ]
+  },
+  {
     "name": "terminal",
     "ats": "ashby",
     "identifier": "terminal",
@@ -58019,6 +58271,16 @@
     "domain": "https://job-boards.greenhouse.io",
     "page": "https://boards-api.greenhouse.io/v1/boards/testnisc/jobs",
     "urls": []
+  },
+  {
+    "name": "tetramem.clearcompany.com",
+    "ats": "none",
+    "identifier": "tetramem.clearcompany.com",
+    "domain": "https://tetramem.clearcompany.com",
+    "page": "",
+    "urls": [
+      "https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply"
+    ]
   },
   {
     "name": "tetramem.hrmdirect.com",
@@ -62793,6 +63055,16 @@
     ]
   },
   {
+    "name": "Voith Group",
+    "ats": "successfactors",
+    "identifier": "jobs.voith.com",
+    "domain": "https://jobs.voith.com",
+    "page": "https://jobs.voith.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.voith.com/job/Hawkesbury,-Ontario-(CA)-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors"
+    ]
+  },
+  {
     "name": "volarisgroup",
     "ats": "workday",
     "identifier": "volarisgroup-assetworks",
@@ -64153,10 +64425,14 @@
     "urls": [
       "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1",
       "https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b9312ef-f8ad-43d2-926b-12997288c359&jobId=9201569063758_1&requisitionId=9201569063758_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206175511905_1&requisitionId=9206175511905_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206357871975_1&requisitionId=9206357871975_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9200752546061_1&requisitionId=9200752546061_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9205256829872_72&requisitionId=9205256829872_72",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1",
@@ -64671,6 +64947,17 @@
       "https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/Guadalupe/Supplier-Master-Data-Analyst_R48866",
       "https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/Guadalupe/Supplier-Master-Data-Analyst_R49822",
       "https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/Vadodara-73-East-Ave/Software-Engineer_R51402-1"
+    ]
+  },
+  {
+    "name": "Yazaki International Corporation",
+    "ats": "successfactors",
+    "identifier": "careers.yazaki.com",
+    "domain": "https://careers.yazaki.com",
+    "page": "https://careers.yazaki.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379130155/?ats=successfactors",
+      "https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379258555/?ats=successfactors"
     ]
   },
   {
