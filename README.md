@@ -91,7 +91,7 @@ Each category page shows up to 300 of the latest opportunities.
 
 - [2027 Summer Intern](./job-postings/summer-intern.md) — 2,236 opportunities
 - [Off Season Intern](./job-postings/off-season-intern.md) — 1,568 opportunities
-- [Entry Level](./job-postings/entry-level.md) — 3,572 opportunities
+- [Entry Level](./job-postings/entry-level.md) — 3,573 opportunities
 
 ## The List 🚴‍♂️
 
@@ -565,6 +565,13 @@ Each category page shows up to 300 of the latest opportunities.
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Lockheed Martin</td>
+      <td width="420" align="left" valign="top">Software Engineer Early Career - Space<br /><img height="18" alt="citizen only" src="https://img.shields.io/badge/citizen%20only-ff6b6b?style=plastic" /></td>
+      <td width="180" align="left" valign="top">Sunnyvale, CA</td>
+      <td width="120" align="left" valign="top"><a href="https://lockheedmartin.eightfold.ai/careers/job/996477505006"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top">Dec 27</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Lam Research</td>
       <td width="420" align="left" valign="top">Computational Software Engineering Intern 🎓</td>
       <td width="180" align="left" valign="top">Waltham, MA</td>
@@ -767,16 +774,9 @@ Each category page shows up to 300 of the latest opportunities.
       <td width="120" align="left" valign="top"><a href="https://litera.wd12.myworkdayjobs.com/Litera_Careers/job/Associate-Software-Engineer_R-501347"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Dec 23</td>
     </tr>
-    <tr>
-      <td width="180" align="left" valign="top">BioIntelliSense</td>
-      <td width="420" align="left" valign="top">Android Engineer</td>
-      <td width="180" align="left" valign="top">Redwood City, CA</td>
-      <td width="120" align="left" valign="top"><a href="https://jobs.lever.co/biointellisense/52cc3af7-e615-4f5f-9d4a-5eec094b3e28"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="120" align="left" valign="top">Dec 23</td>
-    </tr>
   </tbody>
 </table>
-<p><sub>Showing 30 of 3,572 opportunities in this section.</sub></p>
+<p><sub>Showing 30 of 3,573 opportunities in this section.</sub></p>
 
 <!-- TABLE_END -->
 
@@ -795,7 +795,7 @@ Each category page shows up to 300 of the latest opportunities.
     <span style="color:#374151;">
       📦 Generated from <code>jobs.json</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-27T18:44:11.390Z</code>
+      🕒 Last updated <code>2026-12-27T18:47:25.618Z</code>
     </span>
   </p>
 </div>
