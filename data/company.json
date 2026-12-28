@@ -7784,6 +7784,16 @@
     ]
   },
   {
+    "name": "arienscompany",
+    "ats": "workday",
+    "identifier": "arienscompany-external",
+    "domain": "https://arienscompany.wd5.myworkdayjobs.com/external",
+    "page": "https://arienscompany.wd5.myworkdayjobs.com/wday/cxs/arienscompany/external/jobs",
+    "urls": [
+      "https://arienscompany.wd5.myworkdayjobs.com/external/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360"
+    ]
+  },
+  {
     "name": "arlo",
     "ats": "workday",
     "identifier": "arlo-external_careers",
@@ -11053,6 +11063,13 @@
     "page": "https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/External/jobs",
     "urls": [
       "https://bmo.wd3.myworkdayjobs.com/External/job/Berkeley-Heights-NJ-USA/Software-Developer_R260023733",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-1",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-1",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-1",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-1",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-1",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-1",
       "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602",
       "https://bmo.wd3.myworkdayjobs.com/external/job/Calgary-AB-CAN/GenAI-Software-Developer_R260018524",
       "https://bmo.wd3.myworkdayjobs.com/external/job/Chicago-IL-USA/Data-Analyst_R260027161",
@@ -17527,6 +17544,16 @@
     "urls": []
   },
   {
+    "name": "careers.united.com",
+    "ats": "none",
+    "identifier": "careers.united.com",
+    "domain": "https://careers.united.com",
+    "page": "",
+    "urls": [
+      "https://careers.united.com/us/en/job/WHQ00027118"
+    ]
+  },
+  {
     "name": "careers.usbank.com",
     "ats": "phenom",
     "identifier": "careers.usbank.com",
@@ -19755,6 +19782,7 @@
     "domain": "http://codal.jobs",
     "page": "https://boards-api.greenhouse.io/v1/boards/codalinc/jobs",
     "urls": [
+      "http://codal.jobs/?gh_jid=5520773008",
       "http://codal.jobs?gh_jid=5475325008"
     ]
   },
@@ -20886,6 +20914,16 @@
       "https://crowe.wd12.myworkdayjobs.com/external_careers/job/Noida-Uttar-Pradesh-India/Data-Analytics-Developer-Intern_R-71047",
       "https://crowe.wd12.myworkdayjobs.com/external_careers/job/Noida-Uttar-Pradesh-India/Forward-Deployed-Engineering-Leader--Microsoft-AI-Business-Solutions_R-51921",
       "https://crowe.wd12.myworkdayjobs.com/external_careers/job/Sarasota-FL-USA/Microsoft-Security-Engineer_R-52730"
+    ]
+  },
+  {
+    "name": "Crown Equipment Corporation",
+    "ats": "successfactors",
+    "identifier": "us-careers.crown.com",
+    "domain": "https://us-careers.crown.com",
+    "page": "https://us-careers.crown.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://us-careers.crown.com/job/New-Bremen-Data-Services-Analyst-Co-Op-Spring-2027-Indefinite-Work-Authorization-Required-OH-45869/1443984300/?ats=successfactors"
     ]
   },
   {
@@ -22575,6 +22613,16 @@
       "https://job-boards.greenhouse.io/doordashusa/jobs/8471550",
       "https://job-boards.greenhouse.io/doordashusa/jobs/8476229",
       "https://job-boards.greenhouse.io/doordashusa/jobs/8494049"
+    ]
+  },
+  {
+    "name": "Doosan Corp",
+    "ats": "successfactors",
+    "identifier": "jobs.doosan.com",
+    "domain": "https://jobs.doosan.com",
+    "page": "https://jobs.doosan.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors"
     ]
   },
   {
@@ -25634,6 +25682,17 @@
     "page": "https://api.ashbyhq.com/posting-api/job-board/fieldguide",
     "urls": [
       "https://jobs.ashbyhq.com/fieldguide/eb8b637c-d9cd-4b98-99e4-ea5113701473"
+    ]
+  },
+  {
+    "name": "fieryllc",
+    "ats": "successfactors",
+    "identifier": "fiery.jobs.hr.cloud.sap",
+    "domain": "https://fiery.jobs.hr.cloud.sap",
+    "page": "https://fiery.jobs.hr.cloud.sap/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500/?ats=successfactors",
+      "https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer-CA-94555/1442582300/?ats=successfactors"
     ]
   },
   {
@@ -32989,6 +33048,7 @@
       "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Performance-Engineer_JR0288983",
       "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/CAD-EDA-Tools-Software-Engineer_JR0288234-1",
       "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-PhD-Intern_JR0286730",
+      "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283",
       "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/Software-Application-Development-Engineer_JR0288523",
       "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0290324",
       "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Application-Development-Engineer_JR0289887",
@@ -35375,6 +35435,20 @@
       "https://kcura.wd1.myworkdayjobs.com/external_career_site/job/Krakw/Advanced-Software-Engineer--C--NET-_26-0423",
       "https://kcura.wd1.myworkdayjobs.com/external_career_site/job/Krakw/Advanced-Software-Engineer--NET-_26-0457",
       "https://kcura.wd1.myworkdayjobs.com/external_career_site/job/Krakw/Software-Engineer_26-0422-1"
+    ]
+  },
+  {
+    "name": "kdrp",
+    "ats": "eightfold",
+    "identifier": "kdrp",
+    "domain": "kdrp.com",
+    "page": "https://kdrp.eightfold.ai/api/pcsx/search?domain=kdrp.com",
+    "urls": [
+      "https://kdrp.eightfold.ai/careers/job/1305713746420",
+      "https://kdrp.eightfold.ai/careers/job/1305713747044",
+      "https://kdrp.eightfold.ai/careers/job/1305714520995",
+      "https://kdrp.eightfold.ai/careers/job/1305714951840",
+      "https://kdrp.eightfold.ai/careers/job/1305714951841"
     ]
   },
   {
@@ -39947,6 +40021,16 @@
     ]
   },
   {
+    "name": "maximus.avature.net",
+    "ats": "none",
+    "identifier": "maximus.avature.net",
+    "domain": "https://maximus.avature.net",
+    "page": "",
+    "urls": [
+      "https://maximus.avature.net/careers/Job-Description/45786"
+    ]
+  },
+  {
     "name": "Mayo Career Site US",
     "ats": "oraclecloud",
     "identifier": "fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com",
@@ -42800,6 +42884,16 @@
       "https://mthree.com/careers/job/?gh_jid=4735119006",
       "https://mthree.com/careers/job/?gh_jid=4736805006",
       "https://mthree.com/careers/job/?gh_jid=4737374006"
+    ]
+  },
+  {
+    "name": "mtsi-va",
+    "ats": "eightfold",
+    "identifier": "mtsi-va",
+    "domain": "mtsi-va.com",
+    "page": "https://mtsi-va.eightfold.ai/api/pcsx/search?domain=mtsi-va.com",
+    "urls": [
+      "https://mtsi-va.eightfold.ai/careers/job/1133916568075"
     ]
   },
   {
@@ -50220,6 +50314,7 @@
       "https://recruiting.ultipro.com/GCI1000GCI/JobBoard/09636f6c-2fa1-4a76-adb9-57dea469416b/OpportunityDetail?opportunityId=561ce011-a9e5-4635-b991-2c8abd3d88bf",
       "https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e",
       "https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=bc026cd3-5093-4037-b912-3e21fda2728a",
+      "https://recruiting.ultipro.com/RDV1000RDVC/JobBoard/77c03b95-8610-4af8-9b9b-1cfed32aa9ed/OpportunityDetail?opportunityId=3be9fbe5-4118-4abb-8e72-7dfc8fd8682c&postingId=e0d88757-c1e7-4cd2-8f10-9535b545403d",
       "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6",
       "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351",
       "https://recruiting.ultipro.com/TCO1001TCOM/JobBoard/74e57e92-4355-44d7-8471-3c6eecfda9ef/OpportunityDetail?opportunityId=e8df2c4d-5bfd-4b2c-9dc2-d1f4713497f5",
@@ -52265,6 +52360,16 @@
     "urls": [
       "https://jobs.ashbyhq.com/runsybil-jobs/5ad8157f-8fe8-4f89-a941-0f0f00252630",
       "https://jobs.ashbyhq.com/runsybil-jobs/a8e5c9fc-8d43-4527-ac8a-49150da00584"
+    ]
+  },
+  {
+    "name": "RWE",
+    "ats": "successfactors",
+    "identifier": "jobs.rwe.com",
+    "domain": "https://jobs.rwe.com",
+    "page": "https://jobs.rwe.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors"
     ]
   },
   {
@@ -54564,7 +54669,8 @@
     "domain": "https://sjobs.brassring.com",
     "page": "",
     "urls": [
-      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26336&siteid=5014&PageType=JobDetails&jobid=1855141"
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26336&siteid=5014&PageType=JobDetails&jobid=1855141",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762"
     ]
   },
   {
@@ -61685,6 +61791,16 @@
     ]
   },
   {
+    "name": "united",
+    "ats": "workday",
+    "identifier": "united-united_airlines",
+    "domain": "https://united.wd108.myworkdayjobs.com/United_Airlines",
+    "page": "https://united.wd108.myworkdayjobs.com/wday/cxs/united/United_Airlines/jobs",
+    "urls": [
+      "https://united.wd108.myworkdayjobs.com/United_Airlines/job/WHQ---Corporate-Support-Center-Willis-Tower/Junior-Full-Stack-Developer_WHQ00027118-1"
+    ]
+  },
+  {
     "name": "United Launch Alliance",
     "ats": "successfactors",
     "identifier": "jobs.ulalaunch.com",
@@ -63186,6 +63302,16 @@
     ]
   },
   {
+    "name": "vodafone",
+    "ats": "eightfold",
+    "identifier": "vodafone",
+    "domain": "vodafone.com",
+    "page": "https://vodafone.eightfold.ai/api/pcsx/search?domain=vodafone.com",
+    "urls": [
+      "https://vodafone.eightfold.ai/careers/job/563018698590887"
+    ]
+  },
+  {
     "name": "Voith Group",
     "ats": "successfactors",
     "identifier": "jobs.voith.com",
@@ -64568,6 +64694,7 @@
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9200752546061_1&requisitionId=9200752546061_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9205256829872_72&requisitionId=9205256829872_72",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080",
@@ -65080,6 +65207,7 @@
     "domain": "https://xylem.wd5.myworkdayjobs.com/xylem-careers",
     "page": "https://xylem.wd5.myworkdayjobs.com/wday/cxs/xylem/xylem-careers/jobs",
     "urls": [
+      "https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Clackamas/AI-and-Automation-Solutions-Analyst---Entry-Level_R52250",
       "https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/Charlotte-North-Carolina/SAP-S-4-HANA-Service-Management-Systems-Analyst_R48799",
       "https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/Guadalupe/Supplier-Master-Data-Analyst_R48866",
       "https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/Guadalupe/Supplier-Master-Data-Analyst_R49822",
