@@ -16277,7 +16277,9 @@
     "identifier": "careers.twosigma.com",
     "domain": "https://careers.twosigma.com",
     "page": "",
-    "urls": []
+    "urls": [
+      "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Software-Engineering-Full-Time-Campus-Hire-NYC/14014"
+    ]
   },
   {
     "name": "careers.united.com",
@@ -35137,6 +35139,7 @@
       "https://leidos.wd5.myworkdayjobs.com/External/job/Chantilly-VA/Linux-Systems-Engineer---TS-SCI-with-Polygraph_R-00192226",
       "https://leidos.wd5.myworkdayjobs.com/External/job/Chantilly-VA/Linux-Systems-Engineer_R-00195201",
       "https://leidos.wd5.myworkdayjobs.com/External/job/Chantilly-VA/Software-Developer_R-00197973",
+      "https://leidos.wd5.myworkdayjobs.com/External/job/Clarksburg-WV/Junior-Software-Engineer_R-00197937-1",
       "https://leidos.wd5.myworkdayjobs.com/External/job/Fort-Worth-TX/Data-Analyst_R-00188862",
       "https://leidos.wd5.myworkdayjobs.com/External/job/Gaithersburg-MD/AI-Software-Developer---All-Levels-Remote_R-00193677",
       "https://leidos.wd5.myworkdayjobs.com/External/job/Gaithersburg-MD/Software-Development-Intern_R-00193103",
@@ -43973,6 +43976,16 @@
     ]
   },
   {
+    "name": "oddball",
+    "ats": "greenhouse",
+    "identifier": "oddball",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/oddball/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/oddball/jobs/8241644003"
+    ]
+  },
+  {
     "name": "offerup",
     "ats": "greenhouse",
     "identifier": "offerup",
@@ -48682,6 +48695,16 @@
     "domain": "https://jobs.ashbyhq.com",
     "page": "https://api.ashbyhq.com/posting-api/job-board/red-gate",
     "urls": []
+  },
+  {
+    "name": "reddit",
+    "ats": "greenhouse",
+    "identifier": "reddit",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/reddit/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/reddit/jobs/8415139"
+    ]
   },
   {
     "name": "redhat",
@@ -62089,6 +62112,16 @@
     ]
   },
   {
+    "name": "wealthbox",
+    "ats": "ashby",
+    "identifier": "wealthbox",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/wealthbox",
+    "urls": [
+      "https://jobs.ashbyhq.com/wealthbox/90ff39fb-c6de-4b6f-bef5-9012f0453daf"
+    ]
+  },
+  {
     "name": "wealthsimple",
     "ats": "ashby",
     "identifier": "wealthsimple",
@@ -63630,6 +63663,16 @@
     "urls": []
   },
   {
+    "name": "zillow",
+    "ats": "workday",
+    "identifier": "zillow-zillow_group_external",
+    "domain": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External",
+    "page": "https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs",
+    "urls": [
+      "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Software-Development-Engineer_P748929-1"
+    ]
+  },
+  {
     "name": "zionsbancorp.taleo.net",
     "ats": "none",
     "identifier": "zionsbancorp.taleo.net",
@@ -63841,6 +63884,16 @@
     "domain": "https://jobs.lever.co",
     "page": "https://api.lever.co/v0/postings/zushealth?mode=json",
     "urls": []
+  },
+  {
+    "name": "zwift",
+    "ats": "greenhouse",
+    "identifier": "zwift",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/zwift/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/zwift/jobs/8929390002"
+    ]
   },
   {
     "name": "zyngaearlycareers",
