@@ -2253,6 +2253,16 @@
     "urls": []
   },
   {
+    "name": "altis",
+    "ats": "ashby",
+    "identifier": "altis",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/altis",
+    "urls": [
+      "https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true"
+    ]
+  },
+  {
     "name": "altruist",
     "ats": "greenhouse",
     "identifier": "altruist",
@@ -9906,7 +9916,11 @@
     "urls": [
       "https://bmo.wd3.myworkdayjobs.com/External/job/Berkeley-Heights-NJ-USA/Software-Developer_R260023733",
       "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-1",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-1",
       "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-1",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132-1",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260035130",
+      "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1",
       "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-1",
       "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1",
       "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-1",
@@ -32262,6 +32276,7 @@
     "page": "",
     "urls": [
       "https://jackhenry.avature.net/careers/JobDetail/17462",
+      "https://jackhenry.avature.net/careers/JobDetail/17712",
       "https://jackhenry.avature.net/careers/JobDetail/17794"
     ]
   },
@@ -32930,6 +32945,8 @@
     "domain": "https://jobs.dayforcehcm.com",
     "page": "",
     "urls": [
+      "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073",
+      "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085",
       "https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780"
     ]
   },
@@ -32947,6 +32964,7 @@
       "https://jobs.dover.com/grey-state-apparel/ec95c560-8644-4762-89a3-5049c4f2f68f",
       "https://jobs.dover.com/headstarter/3eade93e-3f1c-403f-a3a0-1040814af77e",
       "https://jobs.dover.com/ixana/1d90e999-8916-42de-b135-78031b8fc187",
+      "https://jobs.dover.com/magma-space/60e64621-6a88-4c54-93dc-1807ee72b69b",
       "https://jobs.dover.com/mindsmith/e0ca8149-6811-4de9-ba38-65a0244a2b7e",
       "https://jobs.dover.com/natoma/3a5f50e6-e2b2-4247-b5de-9ec3fe6b5258",
       "https://jobs.dover.com/natoma/9a776960-6ee5-4650-9362-70e37ff01af8",
@@ -41655,6 +41673,7 @@
       "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Business-Systems-Analyst-I_JR-126867",
       "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Business-Systems-Analyst-I_JR-129373",
       "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Business-Systems-Analyst-Supervisor_JR-129767",
+      "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Cloud-System-Engineer---EHRA---Early-Career_JR-131116",
       "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Data-Engineer-Analyst_JR-127789",
       "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Mainframe-Systems-Programmer---EHRA_JR-127241",
       "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Quality-Assurance-and-Data-Analyst_JR-130459",
@@ -44016,6 +44035,18 @@
       "https://jobs.ashbyhq.com/olix/065b264f-7815-428b-8ccf-aef2aeb3d233",
       "https://jobs.ashbyhq.com/olix/1dfe5f74-f411-49fd-94c9-672daad0952d",
       "https://jobs.ashbyhq.com/olix/637bdddf-c941-4863-84b9-22ce62e2bd71"
+    ]
+  },
+  {
+    "name": "omers",
+    "ats": "workday",
+    "identifier": "omers-omers_external",
+    "domain": "https://omers.wd3.myworkdayjobs.com/omers_external",
+    "page": "https://omers.wd3.myworkdayjobs.com/wday/cxs/omers/omers_external/jobs",
+    "urls": [
+      "https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654",
+      "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653",
+      "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655"
     ]
   },
   {
@@ -47983,7 +48014,8 @@
       "https://qualcomm.eightfold.ai/careers/job/446721898983?domain=qualcomm.com&8fold_id=446721898983",
       "https://qualcomm.eightfold.ai/careers/job/446722005254",
       "https://qualcomm.eightfold.ai/careers/job/446722176432",
-      "https://qualcomm.eightfold.ai/careers/job/446722433802"
+      "https://qualcomm.eightfold.ai/careers/job/446722433802",
+      "https://qualcomm.eightfold.ai/careers/job/446723037891"
     ]
   },
   {
@@ -48557,6 +48589,7 @@
       "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f9b67716-a1c1-489e-8c95-ed52ab2ca846",
       "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=0e5ea52f-9c4b-45f8-9a60-86678d8e3fd8",
       "https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e",
+      "https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb",
       "https://recruiting.ultipro.com/FIN1008FICT/JobBoard/c0ae7303-ee90-41c6-b44a-abf63303ceb4/OpportunityDetail?opportunityId=cf27351e-5100-4731-8882-c7bf9ba1451f",
       "https://recruiting.ultipro.com/GCI1000GCI/JobBoard/09636f6c-2fa1-4a76-adb9-57dea469416b/OpportunityDetail?opportunityId=561ce011-a9e5-4635-b991-2c8abd3d88bf",
       "https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e",
@@ -50799,6 +50832,7 @@
       "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620186",
       "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620212",
       "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620230",
+      "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251",
       "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620265",
       "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620273",
       "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620287",
@@ -58843,6 +58877,26 @@
       "https://careers.trccompanies.com/jobs/26840?icims=1",
       "https://careers.trccompanies.com/jobs/27019?icims=1",
       "https://careers.trccompanies.com/jobs/27382?icims=1"
+    ]
+  },
+  {
+    "name": "Treatspace, Inc.",
+    "ats": "jazzhr",
+    "identifier": "jobs.treatspace.com",
+    "domain": "https://jobs.treatspace.com",
+    "page": "https://jobs.treatspace.com/apply/jobs",
+    "urls": [
+      "https://jobs.treatspace.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward"
+    ]
+  },
+  {
+    "name": "Treatspace, Inc.",
+    "ats": "jazzhr",
+    "identifier": "treatspace.applytojob.com",
+    "domain": "https://treatspace.applytojob.com",
+    "page": "https://treatspace.applytojob.com/apply/jobs",
+    "urls": [
+      "https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward"
     ]
   },
   {
