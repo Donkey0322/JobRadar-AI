@@ -89,9 +89,9 @@
 
 Each category page shows up to 300 of the latest opportunities.
 
-- [2027 Summer Intern](./job-postings/summer-intern.md) — 2,250 opportunities
-- [Off Season Intern](./job-postings/off-season-intern.md) — 1,575 opportunities
-- [Entry Level](./job-postings/entry-level.md) — 3,595 opportunities
+- [2027 Summer Intern](./job-postings/summer-intern.md) — 2,191 opportunities
+- [Off Season Intern](./job-postings/off-season-intern.md) — 1,514 opportunities
+- [Entry Level](./job-postings/entry-level.md) — 3,503 opportunities
 
 ## The List 🚴‍♂️
 
@@ -322,7 +322,7 @@ Each category page shows up to 300 of the latest opportunities.
     </tr>
   </tbody>
 </table>
-<p><sub>Showing 30 of 2,250 opportunities in this section.</sub></p>
+<p><sub>Showing 30 of 2,191 opportunities in this section.</sub></p>
 
 ### Off Season Intern
 
@@ -549,7 +549,7 @@ Each category page shows up to 300 of the latest opportunities.
     </tr>
   </tbody>
 </table>
-<p><sub>Showing 30 of 1,575 opportunities in this section.</sub></p>
+<p><sub>Showing 30 of 1,514 opportunities in this section.</sub></p>
 
 ### Entry Level
 
@@ -776,7 +776,7 @@ Each category page shows up to 300 of the latest opportunities.
     </tr>
   </tbody>
 </table>
-<p><sub>Showing 30 of 3,595 opportunities in this section.</sub></p>
+<p><sub>Showing 30 of 3,503 opportunities in this section.</sub></p>
 
 <!-- TABLE_END -->
 
@@ -795,7 +795,7 @@ Each category page shows up to 300 of the latest opportunities.
     <span style="color:#374151;">
       📦 Generated from <code>jobs.json</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-29T05:03:07.463Z</code>
+      🕒 Last updated <code>2026-12-29T06:51:17.770Z</code>
     </span>
   </p>
 </div>
