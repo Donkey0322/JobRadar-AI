@@ -20019,6 +20019,16 @@
     ]
   },
   {
+    "name": "cologix",
+    "ats": "lever",
+    "identifier": "cologix",
+    "domain": "https://jobs.lever.co",
+    "page": "https://api.lever.co/v0/postings/cologix?mode=json",
+    "urls": [
+      "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9"
+    ]
+  },
+  {
     "name": "color-health",
     "ats": "ashby",
     "identifier": "color-health",
@@ -42990,6 +43000,16 @@
     ]
   },
   {
+    "name": "Murata America",
+    "ats": "successfactors",
+    "identifier": "jobs.murata.com",
+    "domain": "https://jobs.murata.com",
+    "page": "https://jobs.murata.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235500/?ats=successfactors"
+    ]
+  },
+  {
     "name": "mwinternshipprogram",
     "ats": "greenhouse",
     "identifier": "mwinternshipprogram",
@@ -54722,6 +54742,8 @@
     "domain": "https://sjobs.brassring.com",
     "page": "",
     "urls": [
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236877",
+      "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347",
       "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26336&siteid=5014&PageType=JobDetails&jobid=1855141",
       "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762"
     ]
