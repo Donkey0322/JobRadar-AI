@@ -565,6 +565,13 @@ Each category page shows up to 300 of the latest opportunities.
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">L3harris</td>
+      <td width="420" align="left" valign="top">Associate, Systems Engineering<br /><img height="18" alt="reopen" src="https://img.shields.io/badge/reopen-eab308?style=plastic" /> <img height="18" alt="citizen only" src="https://img.shields.io/badge/citizen%20only-ff6b6b?style=plastic" /></td>
+      <td width="180" align="left" valign="top">Waco, TX</td>
+      <td width="120" align="left" valign="top"><a href="https://careers.l3harris.com/job/waco/associate-systems-engineering/4832/101647400256"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top">Dec 30</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">JB Harris Group</td>
       <td width="420" align="left" valign="top">Junior Business &amp; Data Analyst</td>
       <td width="180" align="left" valign="top">Newnan, GA</td>
@@ -767,13 +774,6 @@ Each category page shows up to 300 of the latest opportunities.
       <td width="120" align="left" valign="top"><a href="https://www.google.com/about/careers/applications/jobs/results/74757914387980998-data-engineer-users-and-products-engineering?sort_by=date&amp;page=3"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Dec 29</td>
     </tr>
-    <tr>
-      <td width="180" align="left" valign="top">HII&#39;s Mission Technologies division</td>
-      <td width="420" align="left" valign="top">Cleared Systems Engineer I - Navy Training Systems (Travel Required) - 31287<br /><img height="18" alt="citizen only" src="https://img.shields.io/badge/citizen%20only-ff6b6b?style=plastic" /></td>
-      <td width="180" align="left" valign="top">Virginia Beach, VA</td>
-      <td width="120" align="left" valign="top"><a href="https://jobs.hii-tsd.com/job/Virginia-Beach%2C-VA-Cleared-Systems-Engineer-I-Navy-Training-Systems-%28Travel-Required%29-31287-Virg/1454249200/"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="120" align="left" valign="top">Dec 29</td>
-    </tr>
   </tbody>
 </table>
 <p><sub>Showing 30 of 3,536 opportunities in this section.</sub></p>
@@ -795,7 +795,7 @@ Each category page shows up to 300 of the latest opportunities.
     <span style="color:#374151;">
       📦 Generated from <code>jobs.json</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2026-12-30T20:37:35.979Z</code>
+      🕒 Last updated <code>2026-12-30T22:06:08.705Z</code>
     </span>
   </p>
 </div>
