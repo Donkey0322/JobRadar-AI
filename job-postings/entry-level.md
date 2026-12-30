@@ -14,6 +14,20 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">JB Harris Group</td>
+      <td width="420" align="left" valign="top">Junior Business &amp; Data Analyst</td>
+      <td width="180" align="left" valign="top">Newnan, GA</td>
+      <td width="120" align="left" valign="top"><a href="https://jbh.bamboohr.com/careers/265/"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top">Dec 30</td>
+    </tr>
+    <tr>
+      <td width="180" align="left" valign="top">Mujin</td>
+      <td width="420" align="left" valign="top">Robotics Software Engineer I, Integration (Master&#39;s)</td>
+      <td width="180" align="left" valign="top">Suwanee, GA</td>
+      <td width="120" align="left" valign="top"><a href="https://mujin.bamboohr.com/careers/219"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top">Dec 30</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">TSMC</td>
       <td width="420" align="left" valign="top">HR Systems Forward Deployed Engineer</td>
       <td width="180" align="left" valign="top">Phoenix, AZ</td>
@@ -2099,24 +2113,10 @@
       <td width="120" align="left" valign="top"><a href="https://peraton.jibeapply.com/jobs/184572?icims=1&amp;lang=en-us"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Dec 15</td>
     </tr>
-    <tr>
-      <td width="180" align="left" valign="top">MiniMed</td>
-      <td width="420" align="left" valign="top">Software Engineer 1, Mobile Apps</td>
-      <td width="180" align="left" valign="top">San Diego, CA</td>
-      <td width="120" align="left" valign="top"><a href="https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="120" align="left" valign="top">Dec 15</td>
-    </tr>
-    <tr>
-      <td width="180" align="left" valign="top">Capgemini</td>
-      <td width="420" align="left" valign="top">Junior AI-Native Software Engineer</td>
-      <td width="180" align="left" valign="top">New York, NY</td>
-      <td width="120" align="left" valign="top"><a href="https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/?ats=successfactors"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="120" align="left" valign="top">Dec 15</td>
-    </tr>
   </tbody>
 </table>
-<p><sub>Showing 300 of 3,534 opportunities in this section.</sub></p>
+<p><sub>Showing 300 of 3,536 opportunities in this section.</sub></p>
 
 ---
 
-<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-30T20:35:23.577Z</code></sub>
+<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-30T20:37:35.979Z</code></sub>
