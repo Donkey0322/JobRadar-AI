@@ -27313,6 +27313,16 @@
     ]
   },
   {
+    "name": "glydways",
+    "ats": "greenhouse",
+    "identifier": "glydways",
+    "domain": "https://job-boards.greenhouse.io",
+    "page": "https://boards-api.greenhouse.io/v1/boards/glydways/jobs",
+    "urls": [
+      "https://job-boards.greenhouse.io/glydways/jobs/5340331007"
+    ]
+  },
+  {
     "name": "GM Financial United States",
     "ats": "oraclecloud",
     "identifier": "fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com",
@@ -34744,6 +34754,7 @@
       "https://jobs.l3harris.com/job/Londonderry-Specialist%2C-Software-Engineer-LabVIEW-NH-03053/1435229100/",
       "https://jobs.l3harris.com/job/Lynchburg-Software-Engineer-Intern-VA-24501-6952/1428447300/?ats=successfactors",
       "https://jobs.l3harris.com/job/Lynchburg-Software-Engineer-Intern-VA-24501-6952/1428447700/?ats=successfactors",
+      "https://jobs.l3harris.com/job/Lynchburg-Software-Engineering-Intern-VA-24501-6952/1413299200/?ats=successfactors",
       "https://jobs.l3harris.com/job/Lynchburg-Systems-Engineering-Intern-VA-24501-6952/1413305500/",
       "https://jobs.l3harris.com/job/Melbourne-Associate%2C-Software-Engineering-FL-32904/1410865700/",
       "https://jobs.l3harris.com/job/Melbourne-Associate,-Software-Engineer-1-FL-32934/1422829700/?ats=successfactors",
@@ -37302,6 +37313,18 @@
     "page": "https://boards-api.greenhouse.io/v1/boards/logicgate/jobs",
     "urls": [
       "https://www.logicgate.ai/company/careers/?gh_jid=4749952005"
+    ]
+  },
+  {
+    "name": "loop",
+    "ats": "rippling",
+    "identifier": "loop",
+    "domain": "https://ats.rippling.com",
+    "page": "https://api.rippling.com/platform/api/ats/v1/board/loop/jobs",
+    "urls": [
+      "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1",
+      "https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706",
+      "https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe"
     ]
   },
   {
@@ -56553,6 +56576,7 @@
       "https://jobs.teradyne.com/Teradyne/job/Alajuela-Systems-Security-Engineer-%28Teradyne%2C-Costa-Rica%29/1454605300/",
       "https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800/?ats=successfactors",
       "https://jobs.teradyne.com/Teradyne/job/North-Reading-R&D-Applications-and-NPI-Engineer-BERT-Systems-%28Teradyne%2C-North-Reading%29-MA/1454537200/",
+      "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors",
       "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Quality-and-Sustaining-Engineer-%28MLTP%2C-North-Reading%29-MA/1454553700/",
       "https://jobs.teradyne.com/Teradyne/job/San-Jose-Software-Engineer-Embedded-Firmware-%28LitePoint%2C-San-Jose%2C-CA%29-CA-95101/1446583300/",
       "https://jobs.teradyne.com/Teradyne/job/Science-Park-Software-Engineer-%28Teradyne%2C-Singapore%29/1436107300/"
@@ -60749,6 +60773,16 @@
     "domain": "https://jobs.ashbyhq.com",
     "page": "https://api.ashbyhq.com/posting-api/job-board/vendelux",
     "urls": []
+  },
+  {
+    "name": "Ventura Foods",
+    "ats": "successfactors",
+    "identifier": "jobs.venturafoods.com",
+    "domain": "https://jobs.venturafoods.com",
+    "page": "https://jobs.venturafoods.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.venturafoods.com/job/Irvine-Associate-AI-Engineer-CA-92618/1452644800/?ats=successfactors"
+    ]
   },
   {
     "name": "Veolia",
