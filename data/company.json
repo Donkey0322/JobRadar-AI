@@ -645,7 +645,8 @@
     "domain": "https://jobs.lever.co",
     "page": "https://api.lever.co/v0/postings/achievers?mode=json",
     "urls": [
-      "https://jobs.lever.co/achievers/0e61d23f-5b1a-42b8-a385-fc3da0e5eeb5"
+      "https://jobs.lever.co/achievers/0e61d23f-5b1a-42b8-a385-fc3da0e5eeb5",
+      "https://jobs.lever.co/achievers/fce30ae7-2bfc-4853-862b-fe6ab337feed/apply"
     ]
   },
   {
@@ -20335,6 +20336,16 @@
     ]
   },
   {
+    "name": "DC Water",
+    "ats": "oraclecloud",
+    "identifier": "elxb.fa.us2.oraclecloud.com",
+    "domain": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job",
+    "page": "https://elxb.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DCX%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412"
+    ]
+  },
+  {
     "name": "decagon",
     "ats": "ashby",
     "identifier": "decagon",
@@ -28746,6 +28757,16 @@
     ]
   },
   {
+    "name": "haemonetics",
+    "ats": "workday",
+    "identifier": "haemonetics-hae",
+    "domain": "https://haemonetics.wd5.myworkdayjobs.com/HAE",
+    "page": "https://haemonetics.wd5.myworkdayjobs.com/wday/cxs/haemonetics/HAE/jobs",
+    "urls": [
+      "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359"
+    ]
+  },
+  {
     "name": "haier",
     "ats": "workday",
     "identifier": "haier-ge_appliances",
@@ -32471,6 +32492,16 @@
       "https://www.janestreet.com/join-jane-street/position/8599644002/",
       "https://www.janestreet.com/join-jane-street/position/8611307002/",
       "https://www.janestreet.com/join-jane-street/position/8631973002/"
+    ]
+  },
+  {
+    "name": "JB Harris Group",
+    "ats": "bamboohr",
+    "identifier": "jbh",
+    "domain": "https://jbh.bamboohr.com",
+    "page": "https://jbh.bamboohr.com/careers/list",
+    "urls": [
+      "https://jbh.bamboohr.com/careers/265/"
     ]
   },
   {
@@ -37397,7 +37428,10 @@
     "urls": [
       "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1",
       "https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706",
-      "https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe"
+      "https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2",
+      "https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe",
+      "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
+      "https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c"
     ]
   },
   {
@@ -40860,6 +40894,7 @@
       "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Santa-Barbara-CA/Embedded-Software-Engineer_R-26-17229",
       "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Santa-Barbara-CA/Systems-Engineer_R-26-19767-1",
       "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-19948",
+      "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102",
       "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Systems-Engineering_R-26-19820-1",
       "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Software-Engineering-Supervisor---Test-Systems_R-26-20630",
       "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Systems-Engineer_R-26-19517",
@@ -41431,7 +41466,9 @@
     "identifier": "mujin",
     "domain": "https://mujin.bamboohr.com",
     "page": "https://mujin.bamboohr.com/careers/list",
-    "urls": []
+    "urls": [
+      "https://mujin.bamboohr.com/careers/219"
+    ]
   },
   {
     "name": "multiplylabs",
@@ -53102,6 +53139,7 @@
       "https://jobs.ashbyhq.com/skydio/50c27762-20cb-4ca7-83e4-50e2720d8538",
       "https://jobs.ashbyhq.com/skydio/60a46f73-4cde-4a78-b39e-650c31b3ff57",
       "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c/application?embed=true",
+      "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
       "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
       "https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52",
       "https://jobs.ashbyhq.com/skydio/90bc9a71-6e4d-438f-af69-ccc522cc144d",
