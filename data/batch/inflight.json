@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "name": "batches/sgs5c8w9dq8cf1rbyvrco1gz763agbq0hxc1",
+    "submittedAt": "2026-12-30T20:35:19.781Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "DC Water",
+        "role": "Project Management Information Systems Analyst Intern",
+        "link": "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412",
+        "location": "Washington, DC",
+        "postedAt": "2026-12-30T20:33:42.042Z",
+        "workId": "1d3b6c2d-ca54-4543-9866-fa3326557cec"
+      },
+      {
+        "company": "Mujin",
+        "role": "Robotics Software Engineer I, Integration (Master's)",
+        "link": "https://mujin.bamboohr.com/careers/219",
+        "location": "Suwanee, GA",
+        "postedAt": "2026-12-30T20:33:42.043Z",
+        "workId": "2a787729-16e2-4a71-9ae5-173167d77247"
+      },
+      {
+        "company": "Achievers",
+        "role": "Junior Software Engineer",
+        "link": "https://jobs.lever.co/achievers/fce30ae7-2bfc-4853-862b-fe6ab337feed/apply",
+        "location": "Toronto, ON, Canada",
+        "postedAt": "2026-12-30T20:33:42.043Z",
+        "workId": "7257647e-72bd-4bea-b127-2938923ca03a"
+      },
+      {
+        "company": "JB Harris Group",
+        "role": "Junior Business & Data Analyst",
+        "link": "https://jbh.bamboohr.com/careers/265/",
+        "location": "Newnan, GA",
+        "postedAt": "2026-12-30T20:33:42.043Z",
+        "workId": "aa1eaf3b-a7ce-4ba9-8857-251a91a82cbb"
+      }
+    ]
+  }
+]
