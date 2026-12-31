@@ -1,1 +1,218 @@
-[]
+[
+  {
+    "name": "batches/6nxl9is6gvq1wtn62i149v2syf6r97p5k2i0",
+    "submittedAt": "2026-12-31T22:42:02.672Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Akuna Capital",
+        "role": "Software Engineer - C++",
+        "link": "https://www.akunacapital.com/careers/job/8521561/?gh_jid=8521561",
+        "location": "Chicago, IL",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.892Z",
+        "workId": "5622634c-d547-40a6-acfb-702fb292825a"
+      },
+      {
+        "company": "Akuna Capital",
+        "role": "Software Engineer - C++, Trading Strategies",
+        "link": "https://www.akunacapital.com/careers/job/8521669/?gh_jid=8521669",
+        "location": "Chicago, IL",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.892Z",
+        "workId": "14ec483b-9cc5-4671-a93e-a34057a56876"
+      },
+      {
+        "company": "Akuna Capital",
+        "role": "Software Engineer - Data Engineering",
+        "link": "https://www.akunacapital.com/careers/job/8521673/?gh_jid=8521673",
+        "location": "Chicago, IL",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.892Z",
+        "workId": "ffddb7f2-d8f6-455d-9417-3838a294d84e"
+      },
+      {
+        "company": "Amazon",
+        "role": "Software Development Engineer, ADC2S",
+        "link": "https://amazon.jobs/en/jobs/10632127",
+        "location": "US, CO, Denver",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.892Z",
+        "workId": "6619581d-8d24-4c57-b1cb-0cc1f79c231e"
+      },
+      {
+        "company": "Amazon",
+        "role": "Systems Development Engineer, ADC2S - USACO",
+        "link": "https://amazon.jobs/en/jobs/10481527",
+        "location": "US, WA, Seattle",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.892Z",
+        "workId": "1de40442-087f-480e-97b8-4bb114f163f7"
+      },
+      {
+        "company": "Capitalone",
+        "role": "Full-stack Engineer 4",
+        "link": "https://www.capitalonecareers.com/job/cambridge/full-stack-engineer-4/1732/100950227936",
+        "location": "Cambridge, MA",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.892Z",
+        "workId": "6e40ba44-bb02-423f-9669-b68ad0f61f3c"
+      },
+      {
+        "company": "Serco NA",
+        "role": "Security Engineer Robins AFB",
+        "link": "https://careers.serco-na.com/us/en/job/36820?ph_id=36820",
+        "location": "Robins AFB, Georgia, US, 31098",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.893Z",
+        "workId": "9ff5b013-4f6d-426e-9a75-bcbb2638e675"
+      },
+      {
+        "company": "Clera",
+        "role": "Founding Engineer, Recommender Systems",
+        "link": "https://jobs.ashbyhq.com/Clera/0c8aef8f-4eef-4462-a11f-16fa9cd7bb47",
+        "location": "San Francisco",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.893Z",
+        "workId": "9054db85-4270-47f2-8982-9d8a655ca2d8"
+      },
+      {
+        "company": "Clera",
+        "role": "Machine Learning Engineer",
+        "link": "https://jobs.ashbyhq.com/Clera/9ad6e983-e9bd-48e0-998b-521488ab70ca",
+        "location": "United States (Remote)",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.893Z",
+        "workId": "fd7cbbfe-d616-4ca0-bf51-13d854fd239b"
+      },
+      {
+        "company": "Clera",
+        "role": "Data Infrastructure Engineer, Query Engine",
+        "link": "https://jobs.ashbyhq.com/Clera/6089413a-ba3a-4e12-9984-69a740cb7ca8",
+        "location": "San Mateo",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.893Z",
+        "workId": "b64b594c-954a-48a9-b2bb-e63e40a1facf"
+      },
+      {
+        "company": "Clera",
+        "role": "Platform Engineer (Kubernetes)",
+        "link": "https://jobs.ashbyhq.com/Clera/ca1bca04-699f-4d45-9ff2-772800890a48",
+        "location": "San Francisco",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.893Z",
+        "workId": "8c9fee42-e6c9-436b-a8d9-a5d970fbecd2"
+      },
+      {
+        "company": "Dropbox",
+        "role": "Infrastructure Software Engineer, Fleet Automation",
+        "link": "https://jobs.dropbox.com/listing/8522670?gh_jid=8522670",
+        "location": "Remote - US: Select locations",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.893Z",
+        "workId": "e11cf2e3-27f3-4eb9-9a64-6f63d7b20dd5"
+      },
+      {
+        "company": "Firstnational",
+        "role": "Software Engineer, Salesforce (Omaha, NE)",
+        "link": "https://firstnational.wd12.myworkdayjobs.com/fnbocareers/job/Omaha---FN-Tower/Software-Engineer--Salesforce--Omaha--NE-_R-20262283-1",
+        "location": "Omaha - FN Tower, Kansas City, MO - 1 Ward Parkway, Minneapolis, MN - Northland Securities Office",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.893Z",
+        "workId": "b95a3dfa-84f6-48ea-a009-d0b43f6d2888"
+      },
+      {
+        "company": "Fortinet",
+        "role": "Early Careers: Applied AI Engineer",
+        "link": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
+        "location": "Sunnyvale, CA, United States",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.893Z",
+        "workId": "5626dfeb-7802-4b33-b8d4-4829aace49f0"
+      },
+      {
+        "company": "Rocket Lab Corporation",
+        "role": "Systems Engineer I",
+        "link": "https://job-boards.greenhouse.io/rocketlab/jobs/8055035003",
+        "location": "Long Beach, CA",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.893Z",
+        "workId": "a5f1728d-57c1-4817-aa9e-67076cc51d36"
+      },
+      {
+        "company": "SAIC",
+        "role": "Software Engineer Associate",
+        "link": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620255",
+        "location": "Houston, TX, United States",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.893Z",
+        "workId": "01f0d4f9-9c98-440b-a8ef-8d10e768cdaf"
+      },
+      {
+        "company": "SpaceX",
+        "role": "Fluid Systems Engineer, Production (Starship)",
+        "link": "https://boards.greenhouse.io/spacex/jobs/9003094002?gh_jid=9003094002",
+        "location": "Cape Canaveral, FL",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.893Z",
+        "workId": "5b27e4b9-8f86-4b2c-a67d-18ed7acef272"
+      },
+      {
+        "company": "Synopsys",
+        "role": "Summer 2027: EDA AI Engineering Internship",
+        "link": "https://careers.synopsys.com/job/sunnyvale/summer-2027-eda-ai-engineering-internship/44408/105297099008",
+        "location": "Sunnyvale, California",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.893Z",
+        "workId": "4eab2bb8-057c-4340-96ab-3c7dea87e84d"
+      },
+      {
+        "company": "Synopsys",
+        "role": "Summer 2027: Applied AI Engineering Internship",
+        "link": "https://careers.synopsys.com/job/morrisville/summer-2027-applied-ai-engineering-internship/44408/105297098992",
+        "location": "Morrisville, North Carolina",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2026-12-31T22:40:29.893Z",
+        "workId": "3c94169e-3880-454a-a592-ab47703b42b1"
+      }
+    ]
+  }
+]
