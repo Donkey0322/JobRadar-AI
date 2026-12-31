@@ -14,6 +14,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Jobgether</td>
+      <td width="420" align="left" valign="top">Infrastructure Engineer I</td>
+      <td width="180" align="left" valign="top">USA</td>
+      <td width="120" align="left" valign="top"><a href="https://jobs.lever.co/jobgether/baf32fb5-fa04-4dce-ab31-c77044307155"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top">Dec 31</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">L3Harris</td>
       <td width="420" align="left" valign="top">Associate, Systems Engineering</td>
       <td width="180" align="left" valign="top">Waco, TX</td>
@@ -2106,17 +2113,10 @@
       <td width="120" align="left" valign="top"><a href="https://careers.huntingtoningalls.com/job/Newport-News-ENGINEER-SYSTEMS-1-Virg/1450179300/"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Dec 15</td>
     </tr>
-    <tr>
-      <td width="180" align="left" valign="top">Ice</td>
-      <td width="420" align="left" valign="top">Platform Engineering Analyst</td>
-      <td width="180" align="left" valign="top">Atlanta, GA</td>
-      <td width="120" align="left" valign="top"><a href="https://careers-ice.icims.com/jobs/14137/platform-engineering-analyst/job"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="120" align="left" valign="top">Dec 15</td>
-    </tr>
   </tbody>
 </table>
-<p><sub>Showing 300 of 3,543 opportunities in this section.</sub></p>
+<p><sub>Showing 300 of 3,544 opportunities in this section.</sub></p>
 
 ---
 
-<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-31T16:24:05.702Z</code></sub>
+<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2026-12-31T16:26:23.488Z</code></sub>
