@@ -15672,6 +15672,16 @@
     ]
   },
   {
+    "name": "careers.genmab.com",
+    "ats": "none",
+    "identifier": "careers.genmab.com",
+    "domain": "https://careers.genmab.com",
+    "page": "",
+    "urls": [
+      "https://careers.genmab.com/global/en/job/R18979"
+    ]
+  },
+  {
     "name": "careers.gulfstream.com",
     "ats": "none",
     "identifier": "careers.gulfstream.com",
@@ -16132,6 +16142,16 @@
     ]
   },
   {
+    "name": "careers.phenom.com",
+    "ats": "none",
+    "identifier": "careers.phenom.com",
+    "domain": "https://careers.phenom.com",
+    "page": "",
+    "urls": [
+      "https://careers.phenom.com/global/en/job/P-104781"
+    ]
+  },
+  {
     "name": "careers.pnc.com",
     "ats": "phenom",
     "identifier": "careers.pnc.com",
@@ -16331,6 +16351,16 @@
     ]
   },
   {
+    "name": "careers.univerahealthcare.com",
+    "ats": "none",
+    "identifier": "careers.univerahealthcare.com",
+    "domain": "https://careers.univerahealthcare.com",
+    "page": "",
+    "urls": [
+      "https://careers.univerahealthcare.com/us/en/job/JR104463"
+    ]
+  },
+  {
     "name": "careers.usbank.com",
     "ats": "phenom",
     "identifier": "careers.usbank.com",
@@ -16349,6 +16379,16 @@
       "https://careers.usbank.com/global/en/job/2026-0038306?ph_id=2026-0038306",
       "https://careers.usbank.com/global/en/job/2026-0038308?ph_id=2026-0038308",
       "https://careers.usbank.com/global/en/job/2026-0038931?ph_id=2026-0038931"
+    ]
+  },
+  {
+    "name": "careers.usventure.com",
+    "ats": "none",
+    "identifier": "careers.usventure.com",
+    "domain": "https://careers.usventure.com",
+    "page": "",
+    "urls": [
+      "https://careers.usventure.com/us/en/job/R8572"
     ]
   },
   {
@@ -22227,6 +22267,17 @@
       "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90",
       "https://jobs.ashbyhq.com/ElevenLabs/e53c5be6-5c1a-4870-ad85-8397a1f201de",
       "https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df"
+    ]
+  },
+  {
+    "name": "elhe.fa.us8.oraclecloud.com",
+    "ats": "oraclecloud",
+    "identifier": "elhe.fa.us8.oraclecloud.com",
+    "domain": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job",
+    "page": "https://elhe.fa.us8.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3Dpro%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517",
+      "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544"
     ]
   },
   {
@@ -28377,6 +28428,16 @@
     "domain": "https://goto.wd5.myworkdayjobs.com/GoToCareers",
     "page": "https://goto.wd5.myworkdayjobs.com/wday/cxs/goto/GoToCareers/jobs",
     "urls": []
+  },
+  {
+    "name": "governmentjobs.com",
+    "ats": "none",
+    "identifier": "governmentjobs.com",
+    "domain": "https://www.governmentjobs.com",
+    "page": "",
+    "urls": [
+      "https://www.governmentjobs.com/careers/iowa/jobs/5593990-0"
+    ]
   },
   {
     "name": "graco",
@@ -48270,6 +48331,16 @@
     "urls": []
   },
   {
+    "name": "QualityAI",
+    "ats": "successfactors",
+    "identifier": "careers.quality-ai.com",
+    "domain": "https://careers.quality-ai.com",
+    "page": "https://careers.quality-ai.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors"
+    ]
+  },
+  {
     "name": "qualtrics",
     "ats": "greenhouse",
     "identifier": "qualtrics",
@@ -63089,10 +63160,12 @@
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9200752546061_1&requisitionId=9200752546061_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9205256829872_72&requisitionId=9205256829872_72",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321465565_1&requisitionId=9201321465565_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1",
+      "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0&jobId=9201943634243_28&requisitionId=9201943634243_28",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=555080",
       "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?jobId=560273"
     ]
