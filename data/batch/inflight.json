@@ -1,1 +1,75 @@
-[]
+[
+  {
+    "name": "batches/38kegg9cticsshn9xujdi4h7dv1qzo788uuc",
+    "submittedAt": "2027-01-01T03:48:47.449Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Apple",
+        "role": "Graphics Software Engineer - Personas, Vision Products Software",
+        "link": "https://jobs.apple.com/en-us/details/200702332-3956/graphics-software-engineer-personas-vision-products-software?team=SFTWR",
+        "location": "Sunnyvale",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2027-01-01T03:47:17.641Z",
+        "workId": "c21c0f22-d7b8-4eee-b781-e7a6fb8b16a9"
+      },
+      {
+        "company": "ASSA ABLOY",
+        "role": "Contract Engineer, Software IoT",
+        "link": "https://assaabloy.jobs2web.com/job/Carrollton-Contract-Engineer%2C-Software-IoT-TX-75006/1463216133/",
+        "location": "Carrollton, TX, US, 75006",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2027-01-01T03:47:17.641Z",
+        "workId": "5a0d536e-1680-4200-bdb3-f7fc5ffb38b6"
+      },
+      {
+        "company": "Cisco",
+        "role": "Software Engineering Technical Leader, Account Management - ThousandEyes (Hybrid)",
+        "link": "https://careers.cisco.com/global/en/job/2032824?ph_id=2032824",
+        "location": "Austin, Texas, United States of America",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2027-01-01T03:47:17.641Z",
+        "workId": "b932bf31-d87b-4f6f-ae45-30e5abe7ba5f"
+      },
+      {
+        "company": "Lam Research Corporation",
+        "role": "Data Scientist 5",
+        "link": "https://opportunities.lamresearch.com/job/Fremont-Data-Scientist-5-CA-94538/1447412600/",
+        "location": "Fremont, CA, US, 94538",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2027-01-01T03:47:17.641Z",
+        "workId": "939c118d-4d07-4fc6-a6fc-b56d704cfaba"
+      },
+      {
+        "company": "SpaceX",
+        "role": "Data Engineer, Ground Network Engineering (Gateway)",
+        "link": "https://boards.greenhouse.io/spacex/jobs/9004109002?gh_jid=9004109002",
+        "location": "Redmond, WA",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2027-01-01T03:47:17.641Z",
+        "workId": "973eee12-5e78-4e37-9a46-91a985d172c4"
+      },
+      {
+        "company": "Zurich Insurance Company Ltd.",
+        "role": "*Security Engineering Consultant",
+        "link": "https://www.careers.zurich.com/job/Schaumburg-Security-Engineering-Consultant-IL-60159/1379237257/",
+        "location": "Schaumburg, IL, US",
+        "countries": [
+          "USA"
+        ],
+        "postedAt": "2027-01-01T03:47:17.641Z",
+        "workId": "d81652b9-cffe-4f24-a921-972812a19d96"
+      }
+    ]
+  }
+]
