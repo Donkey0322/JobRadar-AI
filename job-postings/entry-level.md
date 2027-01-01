@@ -14,6 +14,13 @@
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">NEW YORK POWER AUTHORITY</td>
+      <td width="420" align="left" valign="top">Associate Project Engineer (Waterway Infrastructure) - Provisional</td>
+      <td width="180" align="left" valign="top">White Plains, NY</td>
+      <td width="120" align="left" valign="top"><a href="https://careers.nypa.gov/job/White-Plains-Associate-Project-Engineer-%28Waterway-Infrastructure%29-Provisional-NY-10601/1399452100/"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top">Jan 1</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">HII&#39;s Mission Technologies division</td>
       <td width="420" align="left" valign="top">Systems Engineer I - Navy Training Systems - 31319<br /><img height="18" alt="citizen only" src="https://img.shields.io/badge/citizen%20only-ff6b6b?style=plastic" /></td>
       <td width="180" align="left" valign="top">Virginia Beach, VA</td>
@@ -2106,17 +2113,10 @@
       <td width="120" align="left" valign="top"><a href="https://peraton.jibeapply.com/jobs/184207?icims=1"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Dec 15</td>
     </tr>
-    <tr>
-      <td width="180" align="left" valign="top">Ensono</td>
-      <td width="420" align="left" valign="top">Associate Mainframe Systems Programmer - z/OS</td>
-      <td width="180" align="left" valign="top">USA</td>
-      <td width="120" align="left" valign="top"><a href="https://ensono.com/company/careers/jobs-board/?gh_jid=4757095005"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="120" align="left" valign="top">Dec 15</td>
-    </tr>
   </tbody>
 </table>
-<p><sub>Showing 300 of 3,458 opportunities in this section.</sub></p>
+<p><sub>Showing 300 of 3,459 opportunities in this section.</sub></p>
 
 ---
 
-<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2027-01-01T15:51:21.563Z</code></sub>
+<sub>Generated from <code>data/jobs.json</code> · Last updated <code>2027-01-01T15:53:20.406Z</code></sub>
