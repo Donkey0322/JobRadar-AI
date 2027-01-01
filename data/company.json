@@ -7464,7 +7464,10 @@
       "https://avathon.com/company/careers-job-listing/?gh_jid=4747499005",
       "https://avathon.com/company/careers-job-listing/?gh_jid=4754539005",
       "https://avathon.com/company/careers-job-listing/?gh_jid=4757047005",
-      "https://avathon.com/company/careers-job-listing/?gh_jid=4767296005"
+      "https://avathon.com/company/careers-job-listing/?gh_jid=4767296005",
+      "https://avathon.com/company/careers-job-listing/?gh_jid=4767763005",
+      "https://avathon.com/company/careers-job-listing/?gh_jid=4767765005",
+      "https://avathon.com/company/careers-job-listing/?gh_jid=4767766005"
     ]
   },
   {
@@ -17569,6 +17572,7 @@
     "urls": [
       "https://jobs.citi.com/job/amsterdam/infrastructure-intermediate-systems-analyst/287/105161235424",
       "https://jobs.citi.com/job/belfast/front-end-web-developer-officer/287/104651842672",
+      "https://jobs.citi.com/job/bengaluru/data-analyst-sas-and-sql/287/104722402048",
       "https://jobs.citi.com/job/bengaluru/generative-ai-validation-analyst/287/103983612848",
       "https://jobs.citi.com/job/boston/banking-investment-banking-summer-analyst-boston-technology-software-us-2028/287/104034765216",
       "https://jobs.citi.com/job/budapest/forward-deployed-ai-engineer-for-cyber-security/287/102193206448",
@@ -29299,23 +29303,30 @@
     "urls": [
       "https://jobs.hii-tsd.com/job/Annapolis-Junction%2C-MD-Cyber-Software-Engineer-Mary/1447265100/",
       "https://jobs.hii-tsd.com/job/Annapolis-Junction,-MD-Early-Career-Software-Engineer-30877-Mary/1444226200/?ats=successfactors",
+      "https://jobs.hii-tsd.com/job/Augusta%2C-GA-Data-Engineer-%28Skillbridge-Intern%29-28499-Geor/1390994800/",
       "https://jobs.hii-tsd.com/job/Augusta%2C-GA-DevOps-Engineer-%2420K-Sign-On-Bonus-30969-Geor/1446871100/",
       "https://jobs.hii-tsd.com/job/Augusta%2C-GA-DevOps-Engineer-%2420K-Sign-On-Bonus-30971-Geor/1446886400/",
       "https://jobs.hii-tsd.com/job/Augusta%2C-GA-DevOps-Engineer-%2420K-Sign-On-Bonus-30977-Geor/1446938600/",
       "https://jobs.hii-tsd.com/job/Augusta%2C-GA-DevOps-Engineer-%28Skillbridge-Intern%29-28114-Geor/1381473600/",
+      "https://jobs.hii-tsd.com/job/Columbia%2C-MD-DevOps-Engineer-%28Hybrid%29-31007-Mary/1447635900/",
       "https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer,-Associate-(Engineer-Software-1)-31585-Mary/1460423800/?ats=successfactors",
       "https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000/?ats=successfactors",
       "https://jobs.hii-tsd.com/job/Crane,-IN-Software-Engineer,-Intern-Summer-2027-30942-Indi/1445119200/?ats=successfactors",
+      "https://jobs.hii-tsd.com/job/Dayton-Wright-Patterson-AFB%2C-O-Data-Scientist-WPAFB-Clearance-31014-Ohio/1447662500/",
       "https://jobs.hii-tsd.com/job/Fort-Belvoir%2C-VA-DevOps-Engineer-%2420K-Sign-On-Bonus-30876-Virg/1446753100/",
       "https://jobs.hii-tsd.com/job/Fort-Belvoir%2C-VA-DevOps-Engineer-%2420K-Sign-On-Bonus-30970-Virg/1446880400/",
       "https://jobs.hii-tsd.com/job/Fort-Meade%2C-MD-DevOps-Engineer-%2420K-Sign-On-Bonus-30121-Mary/1427022900/",
+      "https://jobs.hii-tsd.com/job/Fort-Meade%2C-MD-DevOps-Engineer-%28Hybrid%29-31013-Mary/1447661600/",
       "https://jobs.hii-tsd.com/job/Fort-Meade%2C-MD-Software-Engineer-%28Hybrid%29-30861-Mary/1446965100/",
+      "https://jobs.hii-tsd.com/job/Grapevine%2C-TX-Platform-Engineer-%28Hybrid%29-28479-Texa/1390970500/",
       "https://jobs.hii-tsd.com/job/Hanover%2C-MD-DevOps-Engineer-%28Hybrid%29-30968-Mary/1446863000/",
       "https://jobs.hii-tsd.com/job/Huntsville%2C-AL-Environmental-Control-Systems-SME-%28Engineer-Aeronautical-5%29-29594-Alab/1416863100/",
+      "https://jobs.hii-tsd.com/job/Lackland-AFB%2C-TX-DevOps-Engineer-%28Hybrid%29-31023-Texa/1447698900/",
       "https://jobs.hii-tsd.com/job/Lackland-AFB%2C-TX-DevOps-Engineer-30149-Texa/1426928500/",
       "https://jobs.hii-tsd.com/job/Nellis-AFB%2C-NV-Dev-Lab-Software-Developer-%28Cleared%29-31331-Neva/1455398800/",
       "https://jobs.hii-tsd.com/job/Newport-News%2C-VA-Cybersecurity-Program-Analyst-%28Computer-Sys-Security-Anlyst-4%29-29948-Miss/1436885700/",
       "https://jobs.hii-tsd.com/job/Roanoke%2C-VA-Software-Engineer-Virg/1407732600/",
+      "https://jobs.hii-tsd.com/job/San-Antonio%2C-TX-DevOps-Engineer-%28Hybrid%29-31008-Texa/1447637500/",
       "https://jobs.hii-tsd.com/job/Springfield%2C-VA-Edge-Information-Systems-Security-Engineer-%28ISSE%29-Virg/1397749400/",
       "https://jobs.hii-tsd.com/job/Syracuse%2C-NY-Engineer-Software-New/1405868500/",
       "https://jobs.hii-tsd.com/job/Syracuse%2C-NY-Software-Systems-Field-Support-EngineerRepresentative-New/1446944200/",
@@ -34631,6 +34642,7 @@
       "https://jobs.l3harris.com/job/Fort-Wayne-Intern,-Software-Engineer-IN-46818/1422838400/?ats=successfactors",
       "https://jobs.l3harris.com/job/Fort-Wayne-Intern-D,-Software-Engineer-IN-46818/1422797900/?ats=successfactors",
       "https://jobs.l3harris.com/job/Fort-Wayne-Scientist%2C-Systems-Engineering-%28Chief-Systems-Engineer%29-Sign-on-bonus-%28%2450k-max%29-IN-46818/1426724600/",
+      "https://jobs.l3harris.com/job/Fort-Wayne-Specialist%2C-Software-Engineering-1-IN-46818/1455709800/",
       "https://jobs.l3harris.com/job/Fort-Wayne-Specialist%2C-Systems-Engineering-IN-46818/1455041700/",
       "https://jobs.l3harris.com/job/Greenville-%28DoW-SkillBridge%29%2C-Associate%2C-Systems-Engineering-TX-75402/1422681500/",
       "https://jobs.l3harris.com/job/Greenville-Specialist%2C-Systems-Engineering-TX-75402/1436734800/",
@@ -34683,6 +34695,7 @@
       "https://jobs.l3harris.com/job/Palm-Bay-Intern,-Software-Engineer-FL-32905/1423105900/?ats=successfactors",
       "https://jobs.l3harris.com/job/Palm-Bay-Intern-D,-Software-Engineer-FL-32905/1422806300/?ats=successfactors",
       "https://jobs.l3harris.com/job/Palm-Bay-Intern-D,-Software-Engineer-FL-32905/1422837000/?ats=successfactors",
+      "https://jobs.l3harris.com/job/Palm-Bay-Scientist%2C-Software-Engineering-FL-32905/1455838800/",
       "https://jobs.l3harris.com/job/Palm-Bay-Scientist%2C-Systems-Integration-and-Test-Engineering-FL-32905/1459808100/",
       "https://jobs.l3harris.com/job/Palm-Bay-Specialist%2C-Software-Engineering-FL-32905/1437070200/",
       "https://jobs.l3harris.com/job/Palm-Bay-Specialist%2C-Software-Engineering-FL-32905/1454312900/",
@@ -42289,6 +42302,7 @@
     "page": "https://careers.nypa.gov/services/rss/job/?locale=en_US",
     "urls": [
       "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors",
+      "https://careers.nypa.gov/job/White-Plains-Associate-Project-Engineer-%28Waterway-Infrastructure%29-Provisional-NY-10601/1399452100/",
       "https://careers.nypa.gov/job/White-Plains-Real-Time-Systems-Engineer-I-NY-10601/1454582400/"
     ]
   },
@@ -56383,13 +56397,16 @@
       "https://jobs.teradyne.com/Teradyne/job/Alajuela-Software-Verification-Engineer-%28Teradyne-CR%29/1455367600/",
       "https://jobs.teradyne.com/Teradyne/job/Alajuela-Systems-Security-Engineer-%28Teradyne%2C-Costa-Rica%29/1454605300/",
       "https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800/?ats=successfactors",
+      "https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-%28Mil-Aero-Software-Development%2C-System-Design-&-Integration%29-MA/1382431600/",
+      "https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer-%28Integrated-System-Test-North-Reading%2C-MA%29-MA/1399396500/",
       "https://jobs.teradyne.com/Teradyne/job/North-Reading-R&D-Applications-and-NPI-Engineer-BERT-Systems-%28Teradyne%2C-North-Reading%29-MA/1454537200/",
       "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors",
       "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Quality-and-Sustaining-Engineer-%28MLTP%2C-North-Reading%29-MA/1454553700/",
       "https://jobs.teradyne.com/Teradyne/job/San-Jose-Software-Engineer-Embedded-Firmware-%28LitePoint%2C-San-Jose%2C-CA%29-CA-95101/1446583300/",
       "https://jobs.teradyne.com/Teradyne/job/Science-Park-Software-Engineer-%28Teradyne%2C-Singapore%29/1436107300/",
       "https://jobs.teradyne.com/Teradyne/job/Science-Park-Software-Engineering-Intern-%28Teradyne%2CSingapore%29/1461782100/",
-      "https://jobs.teradyne.com/Teradyne/job/Science-Park-Software-Engineering-Intern-%28Teradyne%2CSingapore%29/1461782200/"
+      "https://jobs.teradyne.com/Teradyne/job/Science-Park-Software-Engineering-Intern-%28Teradyne%2CSingapore%29/1461782200/",
+      "https://jobs.teradyne.com/Universal-Robots/job/Bangalore-ML-Engineer-Simulation-%28Universal-Robots%2C-Bangalore-India%29/1447572400/"
     ]
   },
   {
@@ -59198,6 +59215,7 @@
     "domain": "https://ro.careers.tsmc.com",
     "page": "https://ro.careers.tsmc.com/services/rss/job/?locale=en_US",
     "urls": [
+      "https://ro.careers.tsmc.com/job/Kumamoto-JASM-Fab23-CIM-System-Engineer-%286295%29-43/1058015366/",
       "https://ro.careers.tsmc.com/job/Phoenix-Fullstack-Software-Engineer-AZ-85083/1210813601/",
       "https://ro.careers.tsmc.com/job/Phoenix-HR-Systems-Forward-Deployed-Engineer-AZ-85083/1369803566/"
     ]
@@ -60555,7 +60573,8 @@
     "domain": "https://jobs.smartrecruiters.com",
     "page": "https://api.smartrecruiters.com/v1/companies/Veolia/postings",
     "urls": [
-      "https://jobs.smartrecruiters.com/Veolia/744000168774989"
+      "https://jobs.smartrecruiters.com/Veolia/744000168774989",
+      "https://jobs.smartrecruiters.com/Veolia/744000169632359"
     ]
   },
   {
@@ -63598,6 +63617,7 @@
       "https://zoom.wd5.myworkdayjobs.com/Zoom/job/San-Jose-CA/Full-Stack-Developer_R19731-1",
       "https://zoom.wd5.myworkdayjobs.com/Zoom/job/San-Jose-CA/Software-Development-Engineer_R19815-2",
       "https://zoom.wd5.myworkdayjobs.com/Zoom/job/San-Jose-CA/Software-Engineer_R19747-1",
+      "https://zoom.wd5.myworkdayjobs.com/Zoom/job/San-Jose-CA/Video-AI-engineer_R19918-1",
       "https://zoom.wd5.myworkdayjobs.com/Zoom/job/Seattle-WA/AI-Engineer_R19823-1",
       "https://zoom.wd5.myworkdayjobs.com/Zoom/job/Seattle-WA/AI-Scientist---Agentic-Verticals_R19851-1",
       "https://zoom.wd5.myworkdayjobs.com/Zoom/job/Singapore-SGP/Audio-AI-Engineer_R18878-1"
