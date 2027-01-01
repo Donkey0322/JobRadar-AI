@@ -782,6 +782,16 @@
     ]
   },
   {
+    "name": "adidas",
+    "ats": "successfactors",
+    "identifier": "jobs.adidas-group.com",
+    "domain": "https://jobs.adidas-group.com",
+    "page": "https://jobs.adidas-group.com/services/rss/job/?locale=en_US",
+    "urls": [
+      "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors"
+    ]
+  },
+  {
     "name": "adobe",
     "ats": "workday",
     "identifier": "adobe-external_experienced",
@@ -1772,6 +1782,16 @@
       "https://jobs.ashbyhq.com/airspace-intelligence.com/e73bc055-8563-4199-b895-678ccf6b0372",
       "https://jobs.ashbyhq.com/airspace-intelligence.com/f1dd4170-dc60-493e-8207-ce40995ae35d",
       "https://jobs.ashbyhq.com/airspace-intelligence.com/fac87867-517e-4452-9d41-c74c7ccab3e9"
+    ]
+  },
+  {
+    "name": "airtable.com",
+    "ats": "none",
+    "identifier": "airtable.com",
+    "domain": "https://airtable.com",
+    "page": "",
+    "urls": [
+      "https://airtable.com/appI91wOcp27EW2gi/pagW5Q8nqyGzNefQE/form"
     ]
   },
   {
@@ -22539,6 +22559,16 @@
     ]
   },
   {
+    "name": "epej.fa.us2.oraclecloud.com",
+    "ats": "oraclecloud",
+    "identifier": "epej.fa.us2.oraclecloud.com",
+    "domain": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job",
+    "page": "https://epej.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs%3BsiteNumber%3DChurchEmployment%2Climit%3D25%2CsortBy%3DPOSTING_DATES_DESC&expand=requisitionList.secondaryLocations%2CrequisitionList.otherWorkLocations",
+    "urls": [
+      "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280"
+    ]
+  },
+  {
     "name": "epicgames",
     "ats": "greenhouse",
     "identifier": "epicgames",
@@ -38610,6 +38640,16 @@
       "https://medline.wd5.myworkdayjobs.com/medline/job/Pune/Associate-Developer-SAP-Development-Integration---2047_R2609471",
       "https://medline.wd5.myworkdayjobs.com/medline/job/Pune/Ld-Analyst-Systems-IT_R2616066",
       "https://medline.wd5.myworkdayjobs.com/medline/job/Pune/Sr-Assoc-Developer-IT_R2615946"
+    ]
+  },
+  {
+    "name": "medmutual.rec.pro.ukg.net",
+    "ats": "none",
+    "identifier": "medmutual.rec.pro.ukg.net",
+    "domain": "https://medmutual.rec.pro.ukg.net",
+    "page": "",
+    "urls": [
+      "https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42"
     ]
   },
   {
