@@ -788,6 +788,7 @@
     "domain": "https://jobs.adidas-group.com",
     "page": "https://jobs.adidas-group.com/services/rss/job/?locale=en_US",
     "urls": [
+      "https://jobs.adidas-group.com/job/Bogota-Software-Engineer-Dist/1454482933/",
       "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors"
     ]
   },
@@ -16038,6 +16039,7 @@
     "urls": [
       "https://careers.oshkoshcorp.com/us/en/job/R46972?ph_id=R46972",
       "https://careers.oshkoshcorp.com/us/en/job/R47821?ph_id=R47821",
+      "https://careers.oshkoshcorp.com/us/en/job/R49026?ph_id=R49026",
       "https://careers.oshkoshcorp.com/us/en/job/R50362?ph_id=R50362",
       "https://careers.oshkoshcorp.com/us/en/job/R50645?ph_id=R50645",
       "https://careers.oshkoshcorp.com/us/en/job/R51542?ph_id=R51542",
@@ -18075,6 +18077,7 @@
       "https://jobs.ashbyhq.com/Clera/6089413a-ba3a-4e12-9984-69a740cb7ca8",
       "https://jobs.ashbyhq.com/Clera/60a4bbd3-9777-4312-b17d-1a402254e492",
       "https://jobs.ashbyhq.com/Clera/72cb9cb1-2fd0-4f8b-ac64-bd1408b6370c",
+      "https://jobs.ashbyhq.com/Clera/8a7ea26d-b412-447b-9f22-263ea1fb6a66",
       "https://jobs.ashbyhq.com/Clera/9a033205-5355-4454-9efc-4ab474d024d9",
       "https://jobs.ashbyhq.com/Clera/9ad6e983-e9bd-48e0-998b-521488ab70ca",
       "https://jobs.ashbyhq.com/Clera/b3c237d3-53e2-431c-aac3-817d991ccf54",
@@ -18090,6 +18093,7 @@
       "https://jobs.ashbyhq.com/Clera/ebcd7873-9f98-4100-8088-bd92c10b9b02",
       "https://jobs.ashbyhq.com/Clera/ef7478e0-78fc-4734-a365-cbf27f3432c5",
       "https://jobs.ashbyhq.com/Clera/f00face0-0366-4970-b76f-25a04ffd0728",
+      "https://jobs.ashbyhq.com/Clera/f209efd7-5300-48ca-8958-19ef50cbc91d",
       "https://jobs.ashbyhq.com/Clera/f4fa16bf-3e43-409d-9720-ad8311f9df2f"
     ]
   },
@@ -19753,6 +19757,7 @@
       "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2442843",
       "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2442946",
       "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443113",
+      "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443154",
       "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443207",
       "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443238",
       "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443293",
@@ -34891,6 +34896,7 @@
     "urls": [
       "https://opportunities.lamresearch.com/job/Austin-Install-Base-Data-Analyst-TX-78753/1417292800/",
       "https://opportunities.lamresearch.com/job/Fremont-Data-Scientist-5-CA-94538/1447412600/",
+      "https://opportunities.lamresearch.com/job/Fremont-Systems-Engineer-5-CA-94538/1455657600/",
       "https://opportunities.lamresearch.com/job/Hsinchu-TW-Sr-Engineer-FS%2C-AI-TW-H-30076/1426237600/",
       "https://opportunities.lamresearch.com/job/Tualatin-Business-Systems-Analyst-5-Oreg/1390781900/",
       "https://opportunities.lamresearch.com/job/Tualatin-Systems-Engineer-4-OR-97062/1427117300/",
@@ -63548,7 +63554,9 @@
       "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155491_2",
       "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155527",
       "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155563",
-      "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155570"
+      "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155570",
+      "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155570_3",
+      "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155570_4"
     ]
   },
   {
