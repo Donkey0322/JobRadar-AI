@@ -7813,6 +7813,7 @@
       "https://internal-careers.allianz.com/job/Munich-AI-Engineer-80333/1461042433/",
       "https://internal-careers.allianz.com/job/Munich-Back-End-Engineer-%28Python%29-80333/1449322333/",
       "https://internal-careers.allianz.com/job/PUTEAUX-Data-Scientist-Exp%C3%A9riment%C3%A9-%28HF%29-92-92800/1460781433/",
+      "https://internal-careers.allianz.com/job/Pune-DevOps-Engineer-Claude-Enterprise_3238-MH/1463332833/",
       "https://internal-careers.allianz.com/job/Remote-Engineer-Surveyor-Pressure-Systems-Banbury-ENG-HOME-BASED/1436827433/",
       "https://internal-careers.allianz.com/job/Saint-Ouen-Stagiaire-Data-Analyst-93400/1451781433/",
       "https://internal-careers.allianz.com/job/Sofia-Srebarna-16-Application-Security-&-Observability-Engineer/1428629933/",
@@ -10189,6 +10190,7 @@
       "https://jobs.bombardier.com/job/Dorval-Analyst%2C-Data-Science-&-AI-developper-Qu%C3%A9b-H4S-1Y9/1420955833/",
       "https://jobs.bombardier.com/job/Dorval-Analyst%2C-Human-Resources-Information-System-Qu%C3%A9b-H4S-1Y9/1460041433/",
       "https://jobs.bombardier.com/job/Dorval-HR-Data-Analyst-Qu%C3%A9b-H4S-1Y9/1460040033/",
+      "https://jobs.bombardier.com/job/Dorval-Professional%2C-Engineering-Aerospace-CFD-Software-Developer-Advanced-Aerodynamics-&-HPC-Qu%C3%A9b-H4S-1Y9/1424833233/",
       "https://jobs.bombardier.com/job/Dorval-Professional-Engineering-Air-SystemsPneumatics-Pool-Posting-Qu%C3%A9b-H4S-1Y9/1408083633/",
       "https://jobs.bombardier.com/job/Dorval-Professional-Engineering-Air-SystemsPneumatics-Qu%C3%A9b-H4S-1Y9/1391517133/",
       "https://jobs.bombardier.com/job/Dorval-Professional-Sr%2C-Engineering-Avionics-Systems-%28Pool-Posting%29-Qu%C3%A9b-H4S-1Y9/1389665133/",
@@ -13736,6 +13738,8 @@
       "https://careers.capgemini.com/job/Dallas%2C-TX-Software-Engineer-TX-75201/1435901533/",
       "https://careers.capgemini.com/job/Dallas%2C-TX-Software-Engineer-TX-75201/1462775533/",
       "https://careers.capgemini.com/job/Dallas%2C-TX-Software-Engineer-in-Test-TX-75201/1447766233/",
+      "https://careers.capgemini.com/job/Diegem-Applied-AI-Engineer/1463558033/",
+      "https://careers.capgemini.com/job/Diegem-Embedded-Edge-AI-Engineer/1463361233/",
       "https://careers.capgemini.com/job/Dijon-AI-Software-Engineer-Java/1242232001/",
       "https://careers.capgemini.com/job/Gurgaon-Software-Engineer/1450380733/",
       "https://careers.capgemini.com/job/Houston%2C-TX-AI-Engineer-Data-Scientist-TX-77001/1450526733/",
@@ -15399,6 +15403,8 @@
       "https://careers.cisco.com/global/en/job/2031089?ph_id=2031089",
       "https://careers.cisco.com/global/en/job/2031092?ph_id=2031092",
       "https://careers.cisco.com/global/en/job/2031093?ph_id=2031093",
+      "https://careers.cisco.com/global/en/job/2031102?ph_id=2031102",
+      "https://careers.cisco.com/global/en/job/2031106?ph_id=2031106",
       "https://careers.cisco.com/global/en/job/2031151?ph_id=2031151",
       "https://careers.cisco.com/global/en/job/2031177?ph_id=2031177",
       "https://careers.cisco.com/global/en/job/2031207?ph_id=2031207",
@@ -15410,6 +15416,7 @@
       "https://careers.cisco.com/global/en/job/2031259?ph_id=2031259",
       "https://careers.cisco.com/global/en/job/2031305?ph_id=2031305",
       "https://careers.cisco.com/global/en/job/2031313?ph_id=2031313",
+      "https://careers.cisco.com/global/en/job/2031347?ph_id=2031347",
       "https://careers.cisco.com/global/en/job/2031354?ph_id=2031354",
       "https://careers.cisco.com/global/en/job/2031357?ph_id=2031357",
       "https://careers.cisco.com/global/en/job/2031359?ph_id=2031359",
@@ -15448,6 +15455,7 @@
       "https://careers.cisco.com/global/en/job/2032304?ph_id=2032304",
       "https://careers.cisco.com/global/en/job/2032394?ph_id=2032394",
       "https://careers.cisco.com/global/en/job/2032439?ph_id=2032439",
+      "https://careers.cisco.com/global/en/job/2032449?ph_id=2032449",
       "https://careers.cisco.com/global/en/job/2032491?ph_id=2032491",
       "https://careers.cisco.com/global/en/job/2032494?ph_id=2032494",
       "https://careers.cisco.com/global/en/job/2032521?ph_id=2032521",
@@ -15489,6 +15497,7 @@
       "https://careers.cisco.com/global/en/job/2034298?ph_id=2034298",
       "https://careers.cisco.com/global/en/job/2034327?ph_id=2034327",
       "https://careers.cisco.com/global/en/job/2034337?ph_id=2034337",
+      "https://careers.cisco.com/global/en/job/2034476?ph_id=2034476",
       "https://careers.cisco.com/global/en/job/2034667?ph_id=2034667",
       "https://careers.cisco.com/global/en/job/2034672?ph_id=2034672",
       "https://careers.cisco.com/global/en/job/2034686?ph_id=2034686",
@@ -22116,6 +22125,16 @@
     "domain": "https://jobs.ashbyhq.com",
     "page": "https://api.ashbyhq.com/posting-api/job-board/eliseai",
     "urls": []
+  },
+  {
+    "name": "EliseAI",
+    "ats": "ashby",
+    "identifier": "EliseAI",
+    "domain": "https://jobs.ashbyhq.com",
+    "page": "https://api.ashbyhq.com/posting-api/job-board/EliseAI",
+    "urls": [
+      "https://jobs.ashbyhq.com/EliseAI/d0f56380-d10a-4774-a6f0-5c6edadf72ce"
+    ]
   },
   {
     "name": "elkay",
@@ -35408,6 +35427,7 @@
     "domain": "https://jobs.lincolnelectric.com",
     "page": "https://jobs.lincolnelectric.com/services/rss/job/?locale=en_US",
     "urls": [
+      "https://jobs.lincolnelectric.com/job/Bielawa-Analyst%2C-Data-Engineer-Wroc-58-263/1463501233/",
       "https://jobs.lincolnelectric.com/job/Hamilton-Industrial-Automation-Software-Developer-ON-L9H-7L8/1422962633/",
       "https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-(Remote-Canada)-ON-L9H-7L8/1458131633/?ats=successfactors"
     ]
@@ -47068,6 +47088,7 @@
       "https://premera.wd5.myworkdayjobs.com/premera/job/Mountlake-Terrace-WA/Software-Development-Engineer-IV--React-Native_R28989",
       "https://premera.wd5.myworkdayjobs.com/premera/job/Mountlake-Terrace-WA/Software-Development-Engineer-IV_R28857-1",
       "https://premera.wd5.myworkdayjobs.com/premera/job/Telecommuter/AI-Engineer-IV_R28501",
+      "https://premera.wd5.myworkdayjobs.com/premera/job/Telecommuter/Data-Scientist-IV_R29299",
       "https://premera.wd5.myworkdayjobs.com/premera/job/Telecommuter/Software-Development-Engineer-IV_R28922",
       "https://premera.wd5.myworkdayjobs.com/premera/job/Telecommuter/Software-Development-Engineer-IV_R29090"
     ]
@@ -47616,12 +47637,14 @@
     "domain": "https://careers.qinetiq.com",
     "page": "https://careers.qinetiq.com/services/rss/job/?locale=en_US",
     "urls": [
+      "https://careers.qinetiq.com/job/Amesbury-Systems-Engineer-Engl/1445176233/",
       "https://careers.qinetiq.com/job/Bristol-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1467742733/?ats=successfactors",
       "https://careers.qinetiq.com/job/Farnborough-Software-Engineering-Year-In-Industry-UKI-2027-Engl/1466750133/?ats=successfactors",
       "https://careers.qinetiq.com/job/Farnborough-Software-Test-Engineer-Engl/1463089633/",
       "https://careers.qinetiq.com/job/Farnborough-System-Test-Engineer-Engl/1463090333/",
       "https://careers.qinetiq.com/job/Malvern-Data-Scientist-Year-in-Industry-Placement-Malvern-UKI-2027-Engl/1466766633/?ats=successfactors",
       "https://careers.qinetiq.com/job/Malvern-Software-Engineering-Apprentice-(Level-6)-Malvern-UKI-2027-Engl/1466758433/?ats=successfactors",
+      "https://careers.qinetiq.com/job/Medicine-Hat-Software-Engineer-Albe/1463524333/",
       "https://careers.qinetiq.com/job/Portsmouth-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1466767833/?ats=successfactors"
     ]
   },
@@ -51789,6 +51812,7 @@
       "https://jobs.scotiabank.com/job/Toronto-Software-Developer-ON-M5A-3X5/607183517/",
       "https://jobs.scotiabank.com/job/Toronto-Software-Engineer%2C-Java%2C-Global-Payments-Engineering-%28Future-Opportunities%29-ON/605706517/",
       "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-%28Angular%29-ON-M5C2V9/608435517/",
+      "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-%28Python%29-ON-M5H4A6/606840217/",
       "https://jobs.scotiabank.com/job/Toronto-Technical-Analyst-Tandem-%28HPE-NonStop%29-Infrastructure-ON-M1L-4S2/608261017/"
     ]
   },
@@ -56444,6 +56468,7 @@
     "domain": "https://jobs.teradyne.com",
     "page": "https://jobs.teradyne.com/services/rss/job/?locale=en_US",
     "urls": [
+      "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Software-Engineer-%28Compute-Test%2C-Agoura-Hills%2C-CA%29-CA-91301/1437521900/",
       "https://jobs.teradyne.com/Teradyne/job/Alajuela-DevOps-Engineering-Co-op-Intern-%28Teradyne-Costa-Rica%29/1461504500/",
       "https://jobs.teradyne.com/Teradyne/job/Alajuela-Software-Engineer-%28Teradyne%2C-Costa-Rica%29/1461953200/",
       "https://jobs.teradyne.com/Teradyne/job/Alajuela-Software-Verification-Engineer-%28Teradyne-CR%29/1455367600/",
@@ -58683,6 +58708,7 @@
       "https://toyota.wd503.myworkdayjobs.com/tmna/job/Liberty-North-Carolina/Full-Stack-Developer_10341888",
       "https://toyota.wd503.myworkdayjobs.com/tmna/job/Liberty-North-Carolina/Safety-Control-Systems-Engineer_10337700",
       "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-North/AI-ML-Platform-Engineer_10337203",
+      "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Analyst--Privacy-Rights---Systems-Onboarding_10341735",
       "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Cloud-Engineer_10320492",
       "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Data-Scientist_10334425",
       "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Master-Data-Governance-Analyst_10339420",
@@ -61352,6 +61378,7 @@
     "page": "https://jobs.voith.com/services/rss/job/?locale=en_US",
     "urls": [
       "https://jobs.voith.com/job/Hawkesbury,-Ontario-(CA)-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors",
+      "https://jobs.voith.com/job/York%2C-Pennsylvania-%28US%29-Automation-Engineer%2C-Governor-&-Control-Systems-PA/1453565533/",
       "https://jobs.voith.com/job/York%2C-Pennsylvania-%28US%29-Engineer%2C-HPU-&-Hydraulic-Governor-Systems-PA/1453566433/"
     ]
   },
