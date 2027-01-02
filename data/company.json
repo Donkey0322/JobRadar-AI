@@ -48649,7 +48649,8 @@
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129",
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206",
       "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029",
-      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796"
+      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796",
+      "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765768"
     ]
   },
   {
@@ -62574,6 +62575,16 @@
     "page": "https://boards-api.greenhouse.io/v1/boards/wing/jobs",
     "urls": [
       "https://wing.com/careers/8780936002?gh_jid=8780936002"
+    ]
+  },
+  {
+    "name": "WingSwept",
+    "ats": "bamboohr",
+    "identifier": "wingswept",
+    "domain": "https://wingswept.bamboohr.com",
+    "page": "https://wingswept.bamboohr.com/careers/list",
+    "urls": [
+      "https://wingswept.bamboohr.com/careers/10"
     ]
   },
   {
