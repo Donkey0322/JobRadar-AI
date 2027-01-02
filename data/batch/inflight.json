@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "batches/y5e4pkuieqlbdt6ybpmszwc1phicp5ehh9ok",
+    "submittedAt": "2027-01-02T03:59:12.367Z",
+    "phase": "screen",
+    "jobs": [
+      {
+        "company": "Flexi Software",
+        "role": "Junior Full-Stack Software Engineer",
+        "link": "https://flexisoftware.applytojob.com/apply/BYaRf7Kn1m/Junior-FullStack-Software-Engineer",
+        "location": "Atlanta, GA",
+        "postedAt": "2027-01-02T03:57:57.403Z",
+        "workId": "6a23ac23-8bd6-4e90-9016-2f5c78221213"
+      }
+    ]
+  }
+]
