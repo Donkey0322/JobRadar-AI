@@ -91,7 +91,7 @@ Each category page shows up to 300 of the latest opportunities.
 
 - [2027 Summer Intern](./job-postings/summer-intern.md) — 2,160 opportunities
 - [Off Season Intern](./job-postings/off-season-intern.md) — 1,444 opportunities
-- [Entry Level](./job-postings/entry-level.md) — 3,462 opportunities
+- [Entry Level](./job-postings/entry-level.md) — 3,463 opportunities
 
 ## The List 🚴‍♂️
 
@@ -565,6 +565,13 @@ Each category page shows up to 300 of the latest opportunities.
   </thead>
   <tbody>
     <tr>
+      <td width="180" align="left" valign="top">Flexi Software</td>
+      <td width="420" align="left" valign="top">Junior Full-Stack Software Engineer</td>
+      <td width="180" align="left" valign="top">Atlanta, GA</td>
+      <td width="120" align="left" valign="top"><a href="https://flexisoftware.applytojob.com/apply/BYaRf7Kn1m/Junior-FullStack-Software-Engineer"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top">Jan 1</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">JANSON</td>
       <td width="420" align="left" valign="top">Junior Data Analyst/Developer<br /><img height="18" alt="citizen only" src="https://img.shields.io/badge/citizen%20only-ff6b6b?style=plastic" /></td>
       <td width="180" align="left" valign="top">Fort Cavazos, TX</td>
@@ -767,16 +774,9 @@ Each category page shows up to 300 of the latest opportunities.
       <td width="120" align="left" valign="top"><a href="https://www.metacareers.com/profile/job_details/1957352641897209"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Dec 29</td>
     </tr>
-    <tr>
-      <td width="180" align="left" valign="top">Citi</td>
-      <td width="420" align="left" valign="top">Intermediate Agentic AI Engineer (C11)</td>
-      <td width="180" align="left" valign="top">Irving, TX</td>
-      <td width="120" align="left" valign="top"><a href="https://jobs.citi.com/job/irving/intermediate-agentic-ai-engineer-c11/287/105218989472"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
-      <td width="120" align="left" valign="top">Dec 29</td>
-    </tr>
   </tbody>
 </table>
-<p><sub>Showing 30 of 3,462 opportunities in this section.</sub></p>
+<p><sub>Showing 30 of 3,463 opportunities in this section.</sub></p>
 
 <!-- TABLE_END -->
 
@@ -795,7 +795,7 @@ Each category page shows up to 300 of the latest opportunities.
     <span style="color:#374151;">
       📦 Generated from <code>jobs.json</code>
       &nbsp;•&nbsp;
-      🕒 Last updated <code>2027-01-02T03:59:06.889Z</code>
+      🕒 Last updated <code>2027-01-02T04:01:41.346Z</code>
     </span>
   </p>
 </div>
