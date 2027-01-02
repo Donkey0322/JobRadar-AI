@@ -24662,6 +24662,16 @@
     ]
   },
   {
+    "name": "Flexi Software",
+    "ats": "jazzhr",
+    "identifier": "flexisoftware.applytojob.com",
+    "domain": "https://flexisoftware.applytojob.com",
+    "page": "https://flexisoftware.applytojob.com/apply/jobs",
+    "urls": [
+      "https://flexisoftware.applytojob.com/apply/BYaRf7Kn1m/Junior-FullStack-Software-Engineer"
+    ]
+  },
+  {
     "name": "flir",
     "ats": "workday",
     "identifier": "flir-flircareers",
